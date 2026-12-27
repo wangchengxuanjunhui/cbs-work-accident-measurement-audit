@@ -1,0 +1,7678 @@
+{
+  "source": "CBS StatLine OData v4, 8 tables, cached 2026-12-27",
+  "tables": [
+    "83158NED",
+    "84433NED",
+    "83052NED",
+    "85568NED",
+    "84030NED",
+    "84031NED",
+    "83731NED",
+    "83732NED"
+  ],
+  "employee_annual": [
+    {
+      "year": 2014,
+      "total": 3.4,
+      "no_absence": 1.8,
+      "one_day_plus": 1.7,
+      "four_day_plus": 1.1,
+      "physical": 2.2,
+      "mental": 0.5,
+      "undistinguished": 0.5,
+      "unknown_injury": 0.3,
+      "total_lo": 3.2,
+      "total_hi": 3.7,
+      "four_day_lo": 1.0,
+      "four_day_hi": 1.2,
+      "component_sum_absence": 3.5,
+      "component_sum_injury": 3.5,
+      "gap_absence_vs_total": 0.1,
+      "gap_injury_vs_total": 0.1
+    },
+    {
+      "year": 2015,
+      "total": 3.0,
+      "no_absence": 1.7,
+      "one_day_plus": 1.4,
+      "four_day_plus": 0.9,
+      "physical": 2.0,
+      "mental": 0.4,
+      "undistinguished": 0.4,
+      "unknown_injury": 0.2,
+      "total_lo": 2.8,
+      "total_hi": 3.2,
+      "four_day_lo": 0.9,
+      "four_day_hi": 1.0,
+      "component_sum_absence": 3.1,
+      "component_sum_injury": 3.0,
+      "gap_absence_vs_total": 0.1,
+      "gap_injury_vs_total": 0.0
+    },
+    {
+      "year": 2016,
+      "total": 3.0,
+      "no_absence": 1.6,
+      "one_day_plus": 1.4,
+      "four_day_plus": 1.0,
+      "physical": 1.8,
+      "mental": 0.4,
+      "undistinguished": 0.5,
+      "unknown_injury": 0.2,
+      "total_lo": 2.8,
+      "total_hi": 3.1,
+      "four_day_lo": 0.9,
+      "four_day_hi": 1.1,
+      "component_sum_absence": 3.0,
+      "component_sum_injury": 2.9,
+      "gap_absence_vs_total": 0.0,
+      "gap_injury_vs_total": -0.1
+    },
+    {
+      "year": 2017,
+      "total": 3.4,
+      "no_absence": 1.8,
+      "one_day_plus": 1.6,
+      "four_day_plus": 1.2,
+      "physical": 2.3,
+      "mental": 0.5,
+      "undistinguished": 0.4,
+      "unknown_injury": 0.2,
+      "total_lo": 3.2,
+      "total_hi": 3.5,
+      "four_day_lo": 1.1,
+      "four_day_hi": 1.3,
+      "component_sum_absence": 3.4,
+      "component_sum_injury": 3.4,
+      "gap_absence_vs_total": 0.0,
+      "gap_injury_vs_total": 0.0
+    },
+    {
+      "year": 2018,
+      "total": 3.1,
+      "no_absence": 1.7,
+      "one_day_plus": 1.5,
+      "four_day_plus": 1.1,
+      "physical": 2.0,
+      "mental": 0.5,
+      "undistinguished": 0.4,
+      "unknown_injury": 0.1,
+      "total_lo": 3.0,
+      "total_hi": 3.3,
+      "four_day_lo": 1.0,
+      "four_day_hi": 1.2,
+      "component_sum_absence": 3.2,
+      "component_sum_injury": 3.0,
+      "gap_absence_vs_total": 0.1,
+      "gap_injury_vs_total": -0.1
+    },
+    {
+      "year": 2019,
+      "total": 3.3,
+      "no_absence": 1.8,
+      "one_day_plus": 1.5,
+      "four_day_plus": 1.1,
+      "physical": 2.2,
+      "mental": 0.5,
+      "undistinguished": 0.3,
+      "unknown_injury": 0.1,
+      "total_lo": 3.1,
+      "total_hi": 3.4,
+      "four_day_lo": 1.0,
+      "four_day_hi": 1.2,
+      "component_sum_absence": 3.3,
+      "component_sum_injury": 3.1,
+      "gap_absence_vs_total": 0.0,
+      "gap_injury_vs_total": -0.2
+    },
+    {
+      "year": 2020,
+      "total": 2.5,
+      "no_absence": 1.3,
+      "one_day_plus": 1.2,
+      "four_day_plus": 0.9,
+      "physical": 1.7,
+      "mental": 0.4,
+      "undistinguished": 0.3,
+      "unknown_injury": 0.1,
+      "total_lo": 2.4,
+      "total_hi": 2.7,
+      "four_day_lo": 0.8,
+      "four_day_hi": 1.0,
+      "component_sum_absence": 2.5,
+      "component_sum_injury": 2.5,
+      "gap_absence_vs_total": 0.0,
+      "gap_injury_vs_total": 0.0
+    },
+    {
+      "year": 2021,
+      "total": 2.6,
+      "no_absence": 1.3,
+      "one_day_plus": 1.3,
+      "four_day_plus": 1.0,
+      "physical": 1.6,
+      "mental": 0.5,
+      "undistinguished": 0.4,
+      "unknown_injury": 0.1,
+      "total_lo": 2.4,
+      "total_hi": 2.8,
+      "four_day_lo": 0.9,
+      "four_day_hi": 1.1,
+      "component_sum_absence": 2.6,
+      "component_sum_injury": 2.6,
+      "gap_absence_vs_total": 0.0,
+      "gap_injury_vs_total": 0.0
+    },
+    {
+      "year": 2022,
+      "total": 2.6,
+      "no_absence": 1.3,
+      "one_day_plus": 1.3,
+      "four_day_plus": 1.0,
+      "physical": 1.7,
+      "mental": 0.5,
+      "undistinguished": 0.3,
+      "unknown_injury": 0.1,
+      "total_lo": 2.5,
+      "total_hi": 2.7,
+      "four_day_lo": 0.9,
+      "four_day_hi": 1.1,
+      "component_sum_absence": 2.6,
+      "component_sum_injury": 2.6,
+      "gap_absence_vs_total": 0.0,
+      "gap_injury_vs_total": 0.0
+    },
+    {
+      "year": 2023,
+      "total": 2.7,
+      "no_absence": 1.4,
+      "one_day_plus": 1.3,
+      "four_day_plus": 0.9,
+      "physical": 1.7,
+      "mental": 0.5,
+      "undistinguished": 0.3,
+      "unknown_injury": 0.1,
+      "total_lo": 2.5,
+      "total_hi": 2.8,
+      "four_day_lo": 0.9,
+      "four_day_hi": 1.0,
+      "component_sum_absence": 2.7,
+      "component_sum_injury": 2.6,
+      "gap_absence_vs_total": 0.0,
+      "gap_injury_vs_total": -0.1
+    },
+    {
+      "year": 2024,
+      "total": 2.4,
+      "no_absence": 1.3,
+      "one_day_plus": 1.2,
+      "four_day_plus": 0.9,
+      "physical": 1.5,
+      "mental": 0.5,
+      "undistinguished": 0.2,
+      "unknown_injury": 0.1,
+      "total_lo": 2.3,
+      "total_hi": 2.6,
+      "four_day_lo": 0.8,
+      "four_day_hi": 1.0,
+      "component_sum_absence": 2.5,
+      "component_sum_injury": 2.3,
+      "gap_absence_vs_total": 0.1,
+      "gap_injury_vs_total": -0.1
+    },
+    {
+      "year": 2025,
+      "total": 2.5,
+      "no_absence": 1.3,
+      "one_day_plus": 1.2,
+      "four_day_plus": 0.9,
+      "physical": 1.7,
+      "mental": 0.5,
+      "undistinguished": 0.2,
+      "unknown_injury": 0.1,
+      "total_lo": 2.4,
+      "total_hi": 2.7,
+      "four_day_lo": 0.8,
+      "four_day_hi": 1.0,
+      "component_sum_absence": 2.5,
+      "component_sum_injury": 2.5,
+      "gap_absence_vs_total": 0.0,
+      "gap_injury_vs_total": 0.0
+    }
+  ],
+  "employee_yoy": [
+    {
+      "pair": "2014-2015",
+      "from": 2014,
+      "to": 2015,
+      "total_from": 3.4,
+      "total_to": 3.0,
+      "abs_change": -0.4,
+      "pct_change": -11.76,
+      "overlap_total_ci": true
+    },
+    {
+      "pair": "2015-2016",
+      "from": 2015,
+      "to": 2016,
+      "total_from": 3.0,
+      "total_to": 3.0,
+      "abs_change": 0.0,
+      "pct_change": 0.0,
+      "overlap_total_ci": true
+    },
+    {
+      "pair": "2016-2017",
+      "from": 2016,
+      "to": 2017,
+      "total_from": 3.0,
+      "total_to": 3.4,
+      "abs_change": 0.4,
+      "pct_change": 13.33,
+      "overlap_total_ci": false
+    },
+    {
+      "pair": "2017-2018",
+      "from": 2017,
+      "to": 2018,
+      "total_from": 3.4,
+      "total_to": 3.1,
+      "abs_change": -0.3,
+      "pct_change": -8.82,
+      "overlap_total_ci": true
+    },
+    {
+      "pair": "2018-2019",
+      "from": 2018,
+      "to": 2019,
+      "total_from": 3.1,
+      "total_to": 3.3,
+      "abs_change": 0.2,
+      "pct_change": 6.45,
+      "overlap_total_ci": true
+    },
+    {
+      "pair": "2019-2020",
+      "from": 2019,
+      "to": 2020,
+      "total_from": 3.3,
+      "total_to": 2.5,
+      "abs_change": -0.8,
+      "pct_change": -24.24,
+      "overlap_total_ci": false
+    },
+    {
+      "pair": "2020-2021",
+      "from": 2020,
+      "to": 2021,
+      "total_from": 2.5,
+      "total_to": 2.6,
+      "abs_change": 0.1,
+      "pct_change": 4.0,
+      "overlap_total_ci": true
+    },
+    {
+      "pair": "2021-2022",
+      "from": 2021,
+      "to": 2022,
+      "total_from": 2.6,
+      "total_to": 2.6,
+      "abs_change": 0.0,
+      "pct_change": 0.0,
+      "overlap_total_ci": true
+    },
+    {
+      "pair": "2022-2023",
+      "from": 2022,
+      "to": 2023,
+      "total_from": 2.6,
+      "total_to": 2.7,
+      "abs_change": 0.1,
+      "pct_change": 3.85,
+      "overlap_total_ci": true
+    },
+    {
+      "pair": "2023-2024",
+      "from": 2023,
+      "to": 2024,
+      "total_from": 2.7,
+      "total_to": 2.4,
+      "abs_change": -0.3,
+      "pct_change": -11.11,
+      "overlap_total_ci": true
+    },
+    {
+      "pair": "2024-2025",
+      "from": 2024,
+      "to": 2025,
+      "total_from": 2.4,
+      "total_to": 2.5,
+      "abs_change": 0.1,
+      "pct_change": 4.17,
+      "overlap_total_ci": true
+    }
+  ],
+  "employee_key_pairs": [
+    {
+      "pair": "2014-2015",
+      "from": 2014,
+      "to": 2015,
+      "from_total": 3.4,
+      "to_total": 3.0,
+      "abs_change": -0.4,
+      "pct_change": -11.76,
+      "from_ci": [
+        3.2,
+        3.7
+      ],
+      "to_ci": [
+        2.8,
+        3.2
+      ],
+      "overlap_total_ci": true
+    },
+    {
+      "pair": "2014-2025",
+      "from": 2014,
+      "to": 2025,
+      "from_total": 3.4,
+      "to_total": 2.5,
+      "abs_change": -0.9,
+      "pct_change": -26.47,
+      "from_ci": [
+        3.2,
+        3.7
+      ],
+      "to_ci": [
+        2.4,
+        2.7
+      ],
+      "overlap_total_ci": false
+    },
+    {
+      "pair": "2015-2025",
+      "from": 2015,
+      "to": 2025,
+      "from_total": 3.0,
+      "to_total": 2.5,
+      "abs_change": -0.5,
+      "pct_change": -16.67,
+      "from_ci": [
+        2.8,
+        3.2
+      ],
+      "to_ci": [
+        2.4,
+        2.7
+      ],
+      "overlap_total_ci": false
+    },
+    {
+      "pair": "2019-2020",
+      "from": 2019,
+      "to": 2020,
+      "from_total": 3.3,
+      "to_total": 2.5,
+      "abs_change": -0.8,
+      "pct_change": -24.24,
+      "from_ci": [
+        3.1,
+        3.4
+      ],
+      "to_ci": [
+        2.4,
+        2.7
+      ],
+      "overlap_total_ci": false
+    },
+    {
+      "pair": "2021-2022",
+      "from": 2021,
+      "to": 2022,
+      "from_total": 2.6,
+      "to_total": 2.6,
+      "abs_change": 0.0,
+      "pct_change": 0.0,
+      "from_ci": [
+        2.4,
+        2.8
+      ],
+      "to_ci": [
+        2.5,
+        2.7
+      ],
+      "overlap_total_ci": true
+    },
+    {
+      "pair": "2022-2023",
+      "from": 2022,
+      "to": 2023,
+      "from_total": 2.6,
+      "to_total": 2.7,
+      "abs_change": 0.1,
+      "pct_change": 3.85,
+      "from_ci": [
+        2.5,
+        2.7
+      ],
+      "to_ci": [
+        2.5,
+        2.8
+      ],
+      "overlap_total_ci": true
+    },
+    {
+      "pair": "2023-2024",
+      "from": 2023,
+      "to": 2024,
+      "from_total": 2.7,
+      "to_total": 2.4,
+      "abs_change": -0.3,
+      "pct_change": -11.11,
+      "from_ci": [
+        2.5,
+        2.8
+      ],
+      "to_ci": [
+        2.3,
+        2.6
+      ],
+      "overlap_total_ci": true
+    },
+    {
+      "pair": "2024-2025",
+      "from": 2024,
+      "to": 2025,
+      "from_total": 2.4,
+      "to_total": 2.5,
+      "abs_change": 0.1,
+      "pct_change": 4.17,
+      "from_ci": [
+        2.3,
+        2.6
+      ],
+      "to_ci": [
+        2.4,
+        2.7
+      ],
+      "overlap_total_ci": true
+    },
+    {
+      "pair": "2014-2019",
+      "from": 2014,
+      "to": 2019,
+      "from_total": 3.4,
+      "to_total": 3.3,
+      "abs_change": -0.1,
+      "pct_change": -2.94,
+      "from_ci": [
+        3.2,
+        3.7
+      ],
+      "to_ci": [
+        3.1,
+        3.4
+      ],
+      "overlap_total_ci": true
+    },
+    {
+      "pair": "2015-2019",
+      "from": 2015,
+      "to": 2019,
+      "from_total": 3.0,
+      "to_total": 3.3,
+      "abs_change": 0.3,
+      "pct_change": 10.0,
+      "from_ci": [
+        2.8,
+        3.2
+      ],
+      "to_ci": [
+        3.1,
+        3.4
+      ],
+      "overlap_total_ci": true
+    },
+    {
+      "pair": "2021-2025",
+      "from": 2021,
+      "to": 2025,
+      "from_total": 2.6,
+      "to_total": 2.5,
+      "abs_change": -0.1,
+      "pct_change": -3.85,
+      "from_ci": [
+        2.4,
+        2.8
+      ],
+      "to_ci": [
+        2.4,
+        2.7
+      ],
+      "overlap_total_ci": true
+    }
+  ],
+  "employee_log_decomposition_2014_2015_2025": {
+    "log_2014_2015": -0.125163,
+    "log_2015_2025": -0.182322,
+    "log_2014_2025": -0.307485,
+    "share_2014_2015_of_log_decline_pct": 40.71,
+    "share_2015_2025_of_log_decline_pct": 59.29,
+    "abs_2014_2015_pp": -0.4,
+    "abs_2015_2025_pp": -0.5,
+    "abs_2014_2025_pp": -0.9,
+    "abs_share_2014_2015_of_total_decline_pct": 44.44
+  },
+  "employee_period_means": {
+    "mean_2015_2019": 3.16,
+    "mean_2021_2025": 2.56,
+    "mean_2014_2021": 3.04,
+    "mean_2022_2025": 2.55,
+    "mean_excl_2020_2014_2025": 2.91,
+    "pct_mean_2021_2025_vs_2015_2019": -18.99,
+    "pct_mean_2022_2025_vs_2014_2021": -16.12
+  },
+  "missingness": {
+    "83158NED_industry": {
+      "2014": {
+        "n_missing": 3,
+        "n_categories": 30,
+        "missing_keys": [
+          "305700 ",
+          "440000 ",
+          "440900 "
+        ]
+      },
+      "2015": {
+        "n_missing": 2,
+        "n_categories": 30,
+        "missing_keys": [
+          "440000 ",
+          "440900 "
+        ]
+      },
+      "2016": {
+        "n_missing": 2,
+        "n_categories": 30,
+        "missing_keys": [
+          "440000 ",
+          "440900 "
+        ]
+      },
+      "2017": {
+        "n_missing": 2,
+        "n_categories": 30,
+        "missing_keys": [
+          "440000 ",
+          "440900 "
+        ]
+      },
+      "2018": {
+        "n_missing": 2,
+        "n_categories": 30,
+        "missing_keys": [
+          "440000 ",
+          "440900 "
+        ]
+      },
+      "2019": {
+        "n_missing": 2,
+        "n_categories": 30,
+        "missing_keys": [
+          "440000 ",
+          "440900 "
+        ]
+      },
+      "2020": {
+        "n_missing": 2,
+        "n_categories": 30,
+        "missing_keys": [
+          "440000 ",
+          "440900 "
+        ]
+      },
+      "2021": {
+        "n_missing": 1,
+        "n_categories": 30,
+        "missing_keys": [
+          "440900 "
+        ]
+      },
+      "2022": {
+        "n_missing": 1,
+        "n_categories": 30,
+        "missing_keys": [
+          "440900 "
+        ]
+      },
+      "2023": {
+        "n_missing": 1,
+        "n_categories": 30,
+        "missing_keys": [
+          "440900 "
+        ]
+      },
+      "2024": {
+        "n_missing": 1,
+        "n_categories": 30,
+        "missing_keys": [
+          "440900 "
+        ]
+      },
+      "2025": {
+        "n_missing": 1,
+        "n_categories": 30,
+        "missing_keys": [
+          "440900 "
+        ]
+      }
+    },
+    "84433NED_occupation": {
+      "2014": {
+        "n_missing": 10,
+        "n_categories": 150,
+        "missing_keys": [
+          "A000230",
+          "A000235",
+          "A000238",
+          "A000252",
+          "A000254",
+          "A000279",
+          "A000282",
+          "A000284",
+          "A000312",
+          "A000318"
+        ]
+      },
+      "2015": {
+        "n_missing": 5,
+        "n_categories": 150,
+        "missing_keys": [
+          "A000226",
+          "A000235",
+          "A000279",
+          "A000282",
+          "A000284"
+        ]
+      },
+      "2016": {
+        "n_missing": 6,
+        "n_categories": 150,
+        "missing_keys": [
+          "A000235",
+          "A000252",
+          "A000254",
+          "A000279",
+          "A000282",
+          "A000284"
+        ]
+      },
+      "2017": {
+        "n_missing": 8,
+        "n_categories": 150,
+        "missing_keys": [
+          "A000230",
+          "A000235",
+          "A000243",
+          "A000279",
+          "A000282",
+          "A000284",
+          "A000285",
+          "A000312"
+        ]
+      },
+      "2018": {
+        "n_missing": 5,
+        "n_categories": 150,
+        "missing_keys": [
+          "A000226",
+          "A000235",
+          "A000279",
+          "A000282",
+          "A000284"
+        ]
+      },
+      "2019": {
+        "n_missing": 5,
+        "n_categories": 150,
+        "missing_keys": [
+          "A000226",
+          "A000235",
+          "A000279",
+          "A000282",
+          "A000284"
+        ]
+      },
+      "2020": {
+        "n_missing": 5,
+        "n_categories": 150,
+        "missing_keys": [
+          "A000226",
+          "A000235",
+          "A000279",
+          "A000282",
+          "A000284"
+        ]
+      },
+      "2021": {
+        "n_missing": 11,
+        "n_categories": 150,
+        "missing_keys": [
+          "A000226",
+          "A000235",
+          "A000252",
+          "A000254",
+          "A000257",
+          "A000279",
+          "A000282",
+          "A000284",
+          "A000285",
+          "A000307",
+          "A000325"
+        ]
+      },
+      "2022": {
+        "n_missing": 6,
+        "n_categories": 150,
+        "missing_keys": [
+          "A000226",
+          "A000235",
+          "A000279",
+          "A000282",
+          "A000284",
+          "A000285"
+        ]
+      },
+      "2023": {
+        "n_missing": 5,
+        "n_categories": 150,
+        "missing_keys": [
+          "A000226",
+          "A000235",
+          "A000279",
+          "A000282",
+          "A000284"
+        ]
+      },
+      "2024": {
+        "n_missing": 6,
+        "n_categories": 150,
+        "missing_keys": [
+          "A000226",
+          "A000235",
+          "A000279",
+          "A000282",
+          "A000284",
+          "A000285"
+        ]
+      },
+      "2025": {
+        "n_missing": 6,
+        "n_categories": 150,
+        "missing_keys": [
+          "A000226",
+          "A000235",
+          "A000279",
+          "A000282",
+          "A000284",
+          "A000285"
+        ]
+      }
+    },
+    "83052NED_2d": {
+      "2014": {
+        "n_missing": 0,
+        "n_cells": 21
+      },
+      "2015": {
+        "n_missing": 0,
+        "n_cells": 21
+      },
+      "2016": {
+        "n_missing": 0,
+        "n_cells": 21
+      },
+      "2017": {
+        "n_missing": 0,
+        "n_cells": 21
+      },
+      "2018": {
+        "n_missing": 0,
+        "n_cells": 21
+      },
+      "2019": {
+        "n_missing": 0,
+        "n_cells": 21
+      },
+      "2020": {
+        "n_missing": 0,
+        "n_cells": 21
+      },
+      "2021": {
+        "n_missing": 0,
+        "n_cells": 21
+      },
+      "2022": {
+        "n_missing": 0,
+        "n_cells": 21
+      },
+      "2023": {
+        "n_missing": 0,
+        "n_cells": 21
+      },
+      "2024": {
+        "n_missing": 0,
+        "n_cells": 21
+      },
+      "2025": {
+        "n_missing": 0,
+        "n_cells": 21
+      }
+    },
+    "85568NED": {
+      "2014": {
+        "n_missing": 0,
+        "n_categories": 15,
+        "missing_keys": []
+      },
+      "2015": {
+        "n_missing": 0,
+        "n_categories": 15,
+        "missing_keys": []
+      },
+      "2016": {
+        "n_missing": 0,
+        "n_categories": 15,
+        "missing_keys": []
+      },
+      "2017": {
+        "n_missing": 0,
+        "n_categories": 15,
+        "missing_keys": []
+      },
+      "2018": {
+        "n_missing": 0,
+        "n_categories": 15,
+        "missing_keys": []
+      },
+      "2019": {
+        "n_missing": 0,
+        "n_categories": 15,
+        "missing_keys": []
+      },
+      "2020": {
+        "n_missing": 0,
+        "n_categories": 15,
+        "missing_keys": []
+      },
+      "2021": {
+        "n_missing": 0,
+        "n_categories": 15,
+        "missing_keys": []
+      },
+      "2022": {
+        "n_missing": 0,
+        "n_categories": 15,
+        "missing_keys": []
+      },
+      "2023": {
+        "n_missing": 0,
+        "n_categories": 15,
+        "missing_keys": []
+      },
+      "2024": {
+        "n_missing": 0,
+        "n_categories": 15,
+        "missing_keys": []
+      },
+      "2025": {
+        "n_missing": 0,
+        "n_categories": 15,
+        "missing_keys": []
+      }
+    },
+    "84030NED": {
+      "2014": {
+        "n_missing": 21,
+        "n_categories": 53,
+        "missing_keys": [
+          "A044310",
+          "A044311",
+          "A044312",
+          "A044313",
+          "A044314",
+          "A044315",
+          "A044316",
+          "A044317",
+          "A044318",
+          "A044319",
+          "A044320",
+          "A044321",
+          "A052998",
+          "A052999",
+          "A053000",
+          "A053001",
+          "A053002",
+          "A053003",
+          "A053004",
+          "A053005",
+          "A053006"
+        ]
+      },
+      "2015": {
+        "n_missing": 21,
+        "n_categories": 53,
+        "missing_keys": [
+          "A044310",
+          "A044311",
+          "A044312",
+          "A044313",
+          "A044314",
+          "A044315",
+          "A044316",
+          "A044317",
+          "A044318",
+          "A044319",
+          "A044320",
+          "A044321",
+          "A052998",
+          "A052999",
+          "A053000",
+          "A053001",
+          "A053002",
+          "A053003",
+          "A053004",
+          "A053005",
+          "A053006"
+        ]
+      },
+      "2016": {
+        "n_missing": 21,
+        "n_categories": 53,
+        "missing_keys": [
+          "A044310",
+          "A044311",
+          "A044312",
+          "A044313",
+          "A044314",
+          "A044315",
+          "A044316",
+          "A044317",
+          "A044318",
+          "A044319",
+          "A044320",
+          "A044321",
+          "A052998",
+          "A052999",
+          "A053000",
+          "A053001",
+          "A053002",
+          "A053003",
+          "A053004",
+          "A053005",
+          "A053006"
+        ]
+      },
+      "2017": {
+        "n_missing": 9,
+        "n_categories": 53,
+        "missing_keys": [
+          "A052998",
+          "A052999",
+          "A053000",
+          "A053001",
+          "A053002",
+          "A053003",
+          "A053004",
+          "A053005",
+          "A053006"
+        ]
+      },
+      "2018": {
+        "n_missing": 9,
+        "n_categories": 53,
+        "missing_keys": [
+          "A052998",
+          "A052999",
+          "A053000",
+          "A053001",
+          "A053002",
+          "A053003",
+          "A053004",
+          "A053005",
+          "A053006"
+        ]
+      },
+      "2019": {
+        "n_missing": 9,
+        "n_categories": 53,
+        "missing_keys": [
+          "A052998",
+          "A052999",
+          "A053000",
+          "A053001",
+          "A053002",
+          "A053003",
+          "A053004",
+          "A053005",
+          "A053006"
+        ]
+      },
+      "2020": {
+        "n_missing": 9,
+        "n_categories": 53,
+        "missing_keys": [
+          "A052998",
+          "A052999",
+          "A053000",
+          "A053001",
+          "A053002",
+          "A053003",
+          "A053004",
+          "A053005",
+          "A053006"
+        ]
+      },
+      "2021": {
+        "n_missing": 9,
+        "n_categories": 53,
+        "missing_keys": [
+          "A052998",
+          "A052999",
+          "A053000",
+          "A053001",
+          "A053002",
+          "A053003",
+          "A053004",
+          "A053005",
+          "A053006"
+        ]
+      },
+      "2022": {
+        "n_missing": 9,
+        "n_categories": 53,
+        "missing_keys": [
+          "A052998",
+          "A052999",
+          "A053000",
+          "A053001",
+          "A053002",
+          "A053003",
+          "A053004",
+          "A053005",
+          "A053006"
+        ]
+      },
+      "2023": {
+        "n_missing": 6,
+        "n_categories": 53,
+        "missing_keys": [
+          "A044342",
+          "A044343",
+          "A044344",
+          "A044345",
+          "A044346",
+          "A044347"
+        ]
+      },
+      "2024": {
+        "n_missing": 6,
+        "n_categories": 53,
+        "missing_keys": [
+          "A044342",
+          "A044343",
+          "A044344",
+          "A044345",
+          "A044346",
+          "A044347"
+        ]
+      }
+    },
+    "84031NED": {
+      "2014": {
+        "n_missing": 2,
+        "n_categories": 36,
+        "missing_keys": [
+          "440000 ",
+          "440900 "
+        ]
+      },
+      "2015": {
+        "n_missing": 2,
+        "n_categories": 36,
+        "missing_keys": [
+          "440000 ",
+          "440900 "
+        ]
+      },
+      "2016": {
+        "n_missing": 2,
+        "n_categories": 36,
+        "missing_keys": [
+          "440000 ",
+          "440900 "
+        ]
+      },
+      "2017": {
+        "n_missing": 2,
+        "n_categories": 36,
+        "missing_keys": [
+          "440000 ",
+          "440900 "
+        ]
+      },
+      "2018": {
+        "n_missing": 2,
+        "n_categories": 36,
+        "missing_keys": [
+          "440000 ",
+          "440900 "
+        ]
+      },
+      "2019": {
+        "n_missing": 2,
+        "n_categories": 36,
+        "missing_keys": [
+          "440000 ",
+          "440900 "
+        ]
+      },
+      "2020": {
+        "n_missing": 2,
+        "n_categories": 36,
+        "missing_keys": [
+          "440000 ",
+          "440900 "
+        ]
+      },
+      "2021": {
+        "n_missing": 1,
+        "n_categories": 36,
+        "missing_keys": [
+          "440900 "
+        ]
+      },
+      "2022": {
+        "n_missing": 1,
+        "n_categories": 36,
+        "missing_keys": [
+          "440900 "
+        ]
+      },
+      "2023": {
+        "n_missing": 1,
+        "n_categories": 36,
+        "missing_keys": [
+          "440900 "
+        ]
+      },
+      "2024": {
+        "n_missing": 1,
+        "n_categories": 36,
+        "missing_keys": [
+          "440900 "
+        ]
+      }
+    },
+    "83731NED": {
+      "2015": {
+        "n_missing": 1,
+        "n_categories": 7,
+        "missing_keys": [
+          "53050"
+        ]
+      },
+      "2017": {
+        "n_missing": 1,
+        "n_categories": 7,
+        "missing_keys": [
+          "53050"
+        ]
+      },
+      "2019": {
+        "n_missing": 1,
+        "n_categories": 7,
+        "missing_keys": [
+          "53050"
+        ]
+      },
+      "2021": {
+        "n_missing": 0,
+        "n_categories": 7,
+        "missing_keys": []
+      },
+      "2023": {
+        "n_missing": 0,
+        "n_categories": 7,
+        "missing_keys": []
+      },
+      "2025": {
+        "n_missing": 1,
+        "n_categories": 7,
+        "missing_keys": [
+          "53050"
+        ]
+      }
+    },
+    "83732NED": {
+      "2015": {
+        "n_missing": 0,
+        "n_categories": 5,
+        "missing_keys": []
+      },
+      "2017": {
+        "n_missing": 0,
+        "n_categories": 5,
+        "missing_keys": []
+      },
+      "2019": {
+        "n_missing": 0,
+        "n_categories": 5,
+        "missing_keys": []
+      },
+      "2021": {
+        "n_missing": 0,
+        "n_categories": 5,
+        "missing_keys": []
+      },
+      "2023": {
+        "n_missing": 0,
+        "n_categories": 5,
+        "missing_keys": []
+      },
+      "2025": {
+        "n_missing": 0,
+        "n_categories": 5,
+        "missing_keys": []
+      }
+    }
+  },
+  "industry": {
+    "rows": [
+      {
+        "key": "301000",
+        "title": "A Landbouw, bosbouw en visserij",
+        "gid": 3,
+        "total_2014": 6.6,
+        "lo_2014": 4.5,
+        "hi_2014": 9.4,
+        "total_2015": 3.0,
+        "lo_2015": 1.7,
+        "hi_2015": 5.2,
+        "total_2016": 3.1,
+        "lo_2016": 1.9,
+        "hi_2016": 5.0,
+        "total_2017": 3.9,
+        "lo_2017": 2.4,
+        "hi_2017": 6.4,
+        "total_2018": 5.0,
+        "lo_2018": 3.4,
+        "hi_2018": 7.2,
+        "total_2019": 4.5,
+        "lo_2019": 3.0,
+        "hi_2019": 6.5,
+        "total_2020": 2.9,
+        "lo_2020": 1.7,
+        "hi_2020": 4.9,
+        "total_2021": 2.3,
+        "lo_2021": 1.3,
+        "hi_2021": 4.2,
+        "total_2022": 2.7,
+        "lo_2022": 1.6,
+        "hi_2022": 4.5,
+        "total_2023": 4.4,
+        "lo_2023": 3.0,
+        "hi_2023": 6.5,
+        "total_2024": 5.2,
+        "lo_2024": 3.5,
+        "hi_2024": 7.6,
+        "total_2025": 2.2,
+        "lo_2025": 1.3,
+        "hi_2025": 3.8
+      },
+      {
+        "key": "305700",
+        "title": "B Delfstoffenwinning",
+        "gid": 3,
+        "total_2014": null,
+        "lo_2014": null,
+        "hi_2014": null,
+        "total_2015": 0.5,
+        "lo_2015": 0.1,
+        "hi_2015": 2.1,
+        "total_2016": 1.3,
+        "lo_2016": 0.4,
+        "hi_2016": 4.1,
+        "total_2017": 2.0,
+        "lo_2017": 0.4,
+        "hi_2017": 9.3,
+        "total_2018": 2.0,
+        "lo_2018": 0.8,
+        "hi_2018": 5.4,
+        "total_2019": 2.4,
+        "lo_2019": 1.0,
+        "hi_2019": 5.7,
+        "total_2020": 0.4,
+        "lo_2020": 0.1,
+        "hi_2020": 1.6,
+        "total_2021": 2.3,
+        "lo_2021": 0.9,
+        "hi_2021": 5.7,
+        "total_2022": 2.6,
+        "lo_2022": 0.6,
+        "hi_2022": 10.4,
+        "total_2023": 2.5,
+        "lo_2023": 0.8,
+        "hi_2023": 7.8,
+        "total_2024": 2.4,
+        "lo_2024": 0.9,
+        "hi_2024": 6.2,
+        "total_2025": 1.0,
+        "lo_2025": 0.3,
+        "hi_2025": 3.0
+      },
+      {
+        "key": "300002",
+        "title": "B-E Nijverheid (geen bouw) en energie",
+        "gid": 4,
+        "total_2014": 4.0,
+        "lo_2014": 3.4,
+        "hi_2014": 4.6,
+        "total_2015": 3.8,
+        "lo_2015": 3.3,
+        "hi_2015": 4.4,
+        "total_2016": 3.6,
+        "lo_2016": 3.1,
+        "hi_2016": 4.1,
+        "total_2017": 4.5,
+        "lo_2017": 3.9,
+        "hi_2017": 5.1,
+        "total_2018": 3.6,
+        "lo_2018": 3.2,
+        "hi_2018": 4.1,
+        "total_2019": 3.9,
+        "lo_2019": 3.4,
+        "hi_2019": 4.4,
+        "total_2020": 2.7,
+        "lo_2020": 2.2,
+        "hi_2020": 3.1,
+        "total_2021": 3.2,
+        "lo_2021": 2.7,
+        "hi_2021": 3.8,
+        "total_2022": 3.0,
+        "lo_2022": 2.6,
+        "hi_2022": 3.5,
+        "total_2023": 3.2,
+        "lo_2023": 2.8,
+        "hi_2023": 3.8,
+        "total_2024": 2.3,
+        "lo_2024": 2.0,
+        "hi_2024": 2.8,
+        "total_2025": 2.7,
+        "lo_2025": 2.3,
+        "hi_2025": 3.2
+      },
+      {
+        "key": "300003",
+        "title": "B-F Nijverheid en energie",
+        "gid": 4,
+        "total_2014": 4.5,
+        "lo_2014": 3.9,
+        "hi_2014": 5.1,
+        "total_2015": 4.0,
+        "lo_2015": 3.5,
+        "hi_2015": 4.5,
+        "total_2016": 3.7,
+        "lo_2016": 3.2,
+        "hi_2016": 4.2,
+        "total_2017": 4.1,
+        "lo_2017": 3.6,
+        "hi_2017": 4.6,
+        "total_2018": 3.6,
+        "lo_2018": 3.2,
+        "hi_2018": 4.0,
+        "total_2019": 4.0,
+        "lo_2019": 3.6,
+        "hi_2019": 4.5,
+        "total_2020": 2.9,
+        "lo_2020": 2.5,
+        "hi_2020": 3.3,
+        "total_2021": 3.2,
+        "lo_2021": 2.8,
+        "hi_2021": 3.7,
+        "total_2022": 3.1,
+        "lo_2022": 2.7,
+        "hi_2022": 3.5,
+        "total_2023": 3.1,
+        "lo_2023": 2.7,
+        "hi_2023": 3.5,
+        "total_2024": 2.7,
+        "lo_2024": 2.3,
+        "hi_2024": 3.0,
+        "total_2025": 2.9,
+        "lo_2025": 2.5,
+        "hi_2025": 3.3
+      },
+      {
+        "key": "307500",
+        "title": "C Industrie",
+        "gid": 3,
+        "total_2014": 4.2,
+        "lo_2014": 3.6,
+        "hi_2014": 4.9,
+        "total_2015": 4.0,
+        "lo_2015": 3.4,
+        "hi_2015": 4.6,
+        "total_2016": 3.6,
+        "lo_2016": 3.1,
+        "hi_2016": 4.2,
+        "total_2017": 4.6,
+        "lo_2017": 4.0,
+        "hi_2017": 5.3,
+        "total_2018": 3.7,
+        "lo_2018": 3.3,
+        "hi_2018": 4.3,
+        "total_2019": 3.9,
+        "lo_2019": 3.4,
+        "hi_2019": 4.5,
+        "total_2020": 2.8,
+        "lo_2020": 2.3,
+        "hi_2020": 3.3,
+        "total_2021": 3.3,
+        "lo_2021": 2.8,
+        "hi_2021": 3.9,
+        "total_2022": 3.0,
+        "lo_2022": 2.6,
+        "hi_2022": 3.5,
+        "total_2023": 3.4,
+        "lo_2023": 2.9,
+        "hi_2023": 4.0,
+        "total_2024": 2.3,
+        "lo_2024": 1.9,
+        "hi_2024": 2.7,
+        "total_2025": 2.7,
+        "lo_2025": 2.2,
+        "hi_2025": 3.2
+      },
+      {
+        "key": "346600",
+        "title": "D Energievoorziening",
+        "gid": 3,
+        "total_2014": 0.7,
+        "lo_2014": 0.1,
+        "hi_2014": 4.9,
+        "total_2015": 1.1,
+        "lo_2015": 0.3,
+        "hi_2015": 4.3,
+        "total_2016": 1.3,
+        "lo_2016": 0.4,
+        "hi_2016": 4.1,
+        "total_2017": 0.7,
+        "lo_2017": 0.2,
+        "hi_2017": 2.9,
+        "total_2018": 0.5,
+        "lo_2018": 0.1,
+        "hi_2018": 3.2,
+        "total_2019": 1.7,
+        "lo_2019": 0.7,
+        "hi_2019": 4.2,
+        "total_2020": 0.4,
+        "lo_2020": 0.1,
+        "hi_2020": 3.1,
+        "total_2021": 1.9,
+        "lo_2021": 0.7,
+        "hi_2021": 4.9,
+        "total_2022": 1.8,
+        "lo_2022": 0.6,
+        "hi_2022": 4.9,
+        "total_2023": 1.4,
+        "lo_2023": 0.5,
+        "hi_2023": 3.7,
+        "total_2024": 1.5,
+        "lo_2024": 0.6,
+        "hi_2024": 4.1,
+        "total_2025": 1.1,
+        "lo_2025": 0.3,
+        "hi_2025": 3.5
+      },
+      {
+        "key": "348000",
+        "title": "E Waterbedrijven en afvalbeheer",
+        "gid": 3,
+        "total_2014": 3.3,
+        "lo_2014": 1.9,
+        "hi_2014": 5.7,
+        "total_2015": 3.5,
+        "lo_2015": 1.7,
+        "hi_2015": 7.4,
+        "total_2016": 4.9,
+        "lo_2016": 2.7,
+        "hi_2016": 8.8,
+        "total_2017": 5.7,
+        "lo_2017": 3.2,
+        "hi_2017": 9.9,
+        "total_2018": 3.9,
+        "lo_2018": 2.4,
+        "hi_2018": 6.4,
+        "total_2019": 5.2,
+        "lo_2019": 2.9,
+        "hi_2019": 9.0,
+        "total_2020": 2.5,
+        "lo_2020": 1.2,
+        "hi_2020": 5.3,
+        "total_2021": 3.5,
+        "lo_2021": 1.6,
+        "hi_2021": 7.4,
+        "total_2022": 4.5,
+        "lo_2022": 2.8,
+        "hi_2022": 7.2,
+        "total_2023": 2.7,
+        "lo_2023": 1.3,
+        "hi_2023": 5.5,
+        "total_2024": 4.6,
+        "lo_2024": 2.6,
+        "hi_2024": 8.0,
+        "total_2025": 5.4,
+        "lo_2025": 3.3,
+        "hi_2025": 8.7
+      },
+      {
+        "key": "350000",
+        "title": "F Bouwnijverheid",
+        "gid": 3,
+        "total_2014": 5.7,
+        "lo_2014": 4.5,
+        "hi_2014": 7.3,
+        "total_2015": 4.4,
+        "lo_2015": 3.5,
+        "hi_2015": 5.6,
+        "total_2016": 4.0,
+        "lo_2016": 3.1,
+        "hi_2016": 5.2,
+        "total_2017": 2.9,
+        "lo_2017": 2.2,
+        "hi_2017": 3.8,
+        "total_2018": 3.5,
+        "lo_2018": 2.8,
+        "hi_2018": 4.3,
+        "total_2019": 4.5,
+        "lo_2019": 3.7,
+        "hi_2019": 5.5,
+        "total_2020": 3.4,
+        "lo_2020": 2.7,
+        "hi_2020": 4.3,
+        "total_2021": 3.3,
+        "lo_2021": 2.5,
+        "hi_2021": 4.3,
+        "total_2022": 3.3,
+        "lo_2022": 2.6,
+        "hi_2022": 4.2,
+        "total_2023": 2.7,
+        "lo_2023": 2.1,
+        "hi_2023": 3.4,
+        "total_2024": 3.4,
+        "lo_2024": 2.7,
+        "hi_2024": 4.3,
+        "total_2025": 3.3,
+        "lo_2025": 2.6,
+        "hi_2025": 4.1
+      },
+      {
+        "key": "300006",
+        "title": "G-I Handel, vervoer en horeca",
+        "gid": 4,
+        "total_2014": 4.0,
+        "lo_2014": 3.6,
+        "hi_2014": 4.4,
+        "total_2015": 3.8,
+        "lo_2015": 3.4,
+        "hi_2015": 4.1,
+        "total_2016": 3.5,
+        "lo_2016": 3.1,
+        "hi_2016": 3.8,
+        "total_2017": 4.2,
+        "lo_2017": 3.8,
+        "hi_2017": 4.6,
+        "total_2018": 3.6,
+        "lo_2018": 3.3,
+        "hi_2018": 3.9,
+        "total_2019": 4.0,
+        "lo_2019": 3.6,
+        "hi_2019": 4.3,
+        "total_2020": 3.1,
+        "lo_2020": 2.8,
+        "hi_2020": 3.4,
+        "total_2021": 3.5,
+        "lo_2021": 3.2,
+        "hi_2021": 3.9,
+        "total_2022": 3.6,
+        "lo_2022": 3.3,
+        "hi_2022": 4.0,
+        "total_2023": 3.6,
+        "lo_2023": 3.3,
+        "hi_2023": 3.9,
+        "total_2024": 3.2,
+        "lo_2024": 2.9,
+        "hi_2024": 3.5,
+        "total_2025": 3.6,
+        "lo_2025": 3.3,
+        "hi_2025": 4.0
+      },
+      {
+        "key": "300007",
+        "title": "G-N Commerciële dienstverlening",
+        "gid": 4,
+        "total_2014": 3.0,
+        "lo_2014": 2.7,
+        "hi_2014": 3.3,
+        "total_2015": 2.8,
+        "lo_2015": 2.6,
+        "hi_2015": 3.1,
+        "total_2016": 2.8,
+        "lo_2016": 2.6,
+        "hi_2016": 3.0,
+        "total_2017": 3.2,
+        "lo_2017": 2.9,
+        "hi_2017": 3.4,
+        "total_2018": 2.9,
+        "lo_2018": 2.7,
+        "hi_2018": 3.1,
+        "total_2019": 3.1,
+        "lo_2019": 2.9,
+        "hi_2019": 3.3,
+        "total_2020": 2.5,
+        "lo_2020": 2.3,
+        "hi_2020": 2.7,
+        "total_2021": 2.6,
+        "lo_2021": 2.4,
+        "hi_2021": 2.8,
+        "total_2022": 2.7,
+        "lo_2022": 2.5,
+        "hi_2022": 2.9,
+        "total_2023": 2.7,
+        "lo_2023": 2.5,
+        "hi_2023": 3.0,
+        "total_2024": 2.4,
+        "lo_2024": 2.2,
+        "hi_2024": 2.6,
+        "total_2025": 2.7,
+        "lo_2025": 2.5,
+        "hi_2025": 2.9
+      },
+      {
+        "key": "354200",
+        "title": "G Handel",
+        "gid": 3,
+        "total_2014": 3.2,
+        "lo_2014": 2.8,
+        "hi_2014": 3.7,
+        "total_2015": 3.1,
+        "lo_2015": 2.7,
+        "hi_2015": 3.5,
+        "total_2016": 3.0,
+        "lo_2016": 2.6,
+        "hi_2016": 3.5,
+        "total_2017": 3.5,
+        "lo_2017": 3.0,
+        "hi_2017": 4.0,
+        "total_2018": 2.6,
+        "lo_2018": 2.2,
+        "hi_2018": 2.9,
+        "total_2019": 3.1,
+        "lo_2019": 2.7,
+        "hi_2019": 3.5,
+        "total_2020": 2.4,
+        "lo_2020": 2.1,
+        "hi_2020": 2.7,
+        "total_2021": 2.8,
+        "lo_2021": 2.4,
+        "hi_2021": 3.3,
+        "total_2022": 2.8,
+        "lo_2022": 2.4,
+        "hi_2022": 3.2,
+        "total_2023": 2.5,
+        "lo_2023": 2.2,
+        "hi_2023": 2.9,
+        "total_2024": 2.7,
+        "lo_2024": 2.4,
+        "hi_2024": 3.1,
+        "total_2025": 2.6,
+        "lo_2025": 2.3,
+        "hi_2025": 3.0
+      },
+      {
+        "key": "383100",
+        "title": "H Vervoer en opslag",
+        "gid": 3,
+        "total_2014": 4.6,
+        "lo_2014": 3.7,
+        "hi_2014": 5.8,
+        "total_2015": 4.2,
+        "lo_2015": 3.5,
+        "hi_2015": 5.2,
+        "total_2016": 3.3,
+        "lo_2016": 2.6,
+        "hi_2016": 4.1,
+        "total_2017": 4.3,
+        "lo_2017": 3.5,
+        "hi_2017": 5.3,
+        "total_2018": 5.2,
+        "lo_2018": 4.4,
+        "hi_2018": 6.1,
+        "total_2019": 5.1,
+        "lo_2019": 4.3,
+        "hi_2019": 6.1,
+        "total_2020": 3.7,
+        "lo_2020": 3.0,
+        "hi_2020": 4.5,
+        "total_2021": 4.7,
+        "lo_2021": 3.8,
+        "hi_2021": 5.7,
+        "total_2022": 4.5,
+        "lo_2022": 3.7,
+        "hi_2022": 5.4,
+        "total_2023": 4.9,
+        "lo_2023": 4.1,
+        "hi_2023": 5.8,
+        "total_2024": 3.3,
+        "lo_2024": 2.6,
+        "hi_2024": 4.1,
+        "total_2025": 4.8,
+        "lo_2025": 4.0,
+        "hi_2025": 5.8
+      },
+      {
+        "key": "389100",
+        "title": "I Horeca",
+        "gid": 3,
+        "total_2014": 6.1,
+        "lo_2014": 4.9,
+        "hi_2014": 7.5,
+        "total_2015": 5.9,
+        "lo_2015": 4.9,
+        "hi_2015": 7.1,
+        "total_2016": 5.3,
+        "lo_2016": 4.3,
+        "hi_2016": 6.4,
+        "total_2017": 6.8,
+        "lo_2017": 5.7,
+        "hi_2017": 8.1,
+        "total_2018": 5.4,
+        "lo_2018": 4.5,
+        "hi_2018": 6.3,
+        "total_2019": 5.7,
+        "lo_2019": 4.8,
+        "hi_2019": 6.7,
+        "total_2020": 5.1,
+        "lo_2020": 4.2,
+        "hi_2020": 6.2,
+        "total_2021": 4.9,
+        "lo_2021": 3.9,
+        "hi_2021": 6.2,
+        "total_2022": 5.6,
+        "lo_2022": 4.7,
+        "hi_2022": 6.6,
+        "total_2023": 5.5,
+        "lo_2023": 4.7,
+        "hi_2023": 6.5,
+        "total_2024": 4.5,
+        "lo_2024": 3.8,
+        "hi_2024": 5.4,
+        "total_2025": 5.4,
+        "lo_2025": 4.5,
+        "hi_2025": 6.3
+      },
+      {
+        "key": "391600",
+        "title": "J Informatie en communicatie",
+        "gid": 3,
+        "total_2014": 0.8,
+        "lo_2014": 0.5,
+        "hi_2014": 1.4,
+        "total_2015": 0.7,
+        "lo_2015": 0.3,
+        "hi_2015": 1.4,
+        "total_2016": 0.9,
+        "lo_2016": 0.5,
+        "hi_2016": 1.6,
+        "total_2017": 0.7,
+        "lo_2017": 0.3,
+        "hi_2017": 1.4,
+        "total_2018": 1.0,
+        "lo_2018": 0.6,
+        "hi_2018": 1.8,
+        "total_2019": 0.8,
+        "lo_2019": 0.5,
+        "hi_2019": 1.4,
+        "total_2020": 0.9,
+        "lo_2020": 0.5,
+        "hi_2020": 1.6,
+        "total_2021": 0.3,
+        "lo_2021": 0.1,
+        "hi_2021": 0.8,
+        "total_2022": 0.7,
+        "lo_2022": 0.4,
+        "hi_2022": 1.2,
+        "total_2023": 1.1,
+        "lo_2023": 0.7,
+        "hi_2023": 1.7,
+        "total_2024": 1.2,
+        "lo_2024": 0.8,
+        "hi_2024": 1.9,
+        "total_2025": 0.7,
+        "lo_2025": 0.3,
+        "hi_2025": 1.3
+      },
+      {
+        "key": "396300",
+        "title": "K Financiële dienstverlening",
+        "gid": 3,
+        "total_2014": 0.6,
+        "lo_2014": 0.3,
+        "hi_2014": 1.2,
+        "total_2015": 0.7,
+        "lo_2015": 0.4,
+        "hi_2015": 1.3,
+        "total_2016": 0.5,
+        "lo_2016": 0.2,
+        "hi_2016": 1.0,
+        "total_2017": 1.0,
+        "lo_2017": 0.6,
+        "hi_2017": 1.6,
+        "total_2018": 0.6,
+        "lo_2018": 0.3,
+        "hi_2018": 1.3,
+        "total_2019": 0.8,
+        "lo_2019": 0.5,
+        "hi_2019": 1.4,
+        "total_2020": 0.6,
+        "lo_2020": 0.3,
+        "hi_2020": 1.0,
+        "total_2021": 0.5,
+        "lo_2021": 0.2,
+        "hi_2021": 1.3,
+        "total_2022": 0.7,
+        "lo_2022": 0.4,
+        "hi_2022": 1.2,
+        "total_2023": 0.7,
+        "lo_2023": 0.4,
+        "hi_2023": 1.3,
+        "total_2024": 0.3,
+        "lo_2024": 0.1,
+        "hi_2024": 0.8,
+        "total_2025": 0.6,
+        "lo_2025": 0.3,
+        "hi_2025": 1.3
+      },
+      {
+        "key": "402000",
+        "title": "L Verhuur en handel van onroerend goed",
+        "gid": 3,
+        "total_2014": 1.2,
+        "lo_2014": 0.4,
+        "hi_2014": 3.1,
+        "total_2015": 1.2,
+        "lo_2015": 0.5,
+        "hi_2015": 3.4,
+        "total_2016": 1.0,
+        "lo_2016": 0.4,
+        "hi_2016": 2.7,
+        "total_2017": 1.6,
+        "lo_2017": 0.6,
+        "hi_2017": 4.2,
+        "total_2018": 2.8,
+        "lo_2018": 1.6,
+        "hi_2018": 4.7,
+        "total_2019": 2.0,
+        "lo_2019": 0.9,
+        "hi_2019": 4.3,
+        "total_2020": 0.4,
+        "lo_2020": 0.1,
+        "hi_2020": 3.0,
+        "total_2021": 0.9,
+        "lo_2021": 0.3,
+        "hi_2021": 2.5,
+        "total_2022": 1.4,
+        "lo_2022": 0.6,
+        "hi_2022": 3.2,
+        "total_2023": 1.2,
+        "lo_2023": 0.5,
+        "hi_2023": 2.7,
+        "total_2024": 0.3,
+        "lo_2024": 0.1,
+        "hi_2024": 1.4,
+        "total_2025": 0.0,
+        "lo_2025": 0.0,
+        "hi_2025": null
+      },
+      {
+        "key": "300010",
+        "title": "M-N Zakelijke dienstverlening",
+        "gid": 4,
+        "total_2014": 2.3,
+        "lo_2014": 1.9,
+        "hi_2014": 2.8,
+        "total_2015": 2.3,
+        "lo_2015": 1.9,
+        "hi_2015": 2.7,
+        "total_2016": 2.7,
+        "lo_2016": 2.3,
+        "hi_2016": 3.2,
+        "total_2017": 2.4,
+        "lo_2017": 2.0,
+        "hi_2017": 2.8,
+        "total_2018": 2.6,
+        "lo_2018": 2.3,
+        "hi_2018": 3.1,
+        "total_2019": 2.6,
+        "lo_2019": 2.2,
+        "hi_2019": 3.0,
+        "total_2020": 2.2,
+        "lo_2020": 1.9,
+        "hi_2020": 2.7,
+        "total_2021": 2.1,
+        "lo_2021": 1.7,
+        "hi_2021": 2.6,
+        "total_2022": 2.0,
+        "lo_2022": 1.6,
+        "hi_2022": 2.3,
+        "total_2023": 2.2,
+        "lo_2023": 1.9,
+        "hi_2023": 2.6,
+        "total_2024": 1.9,
+        "lo_2024": 1.6,
+        "hi_2024": 2.3,
+        "total_2025": 2.1,
+        "lo_2025": 1.8,
+        "hi_2025": 2.5
+      },
+      {
+        "key": "403300",
+        "title": "M Specialistische zakelijke diensten",
+        "gid": 3,
+        "total_2014": 1.7,
+        "lo_2014": 1.2,
+        "hi_2014": 2.3,
+        "total_2015": 1.2,
+        "lo_2015": 0.8,
+        "hi_2015": 1.7,
+        "total_2016": 1.2,
+        "lo_2016": 0.8,
+        "hi_2016": 1.8,
+        "total_2017": 1.7,
+        "lo_2017": 1.2,
+        "hi_2017": 2.3,
+        "total_2018": 1.7,
+        "lo_2018": 1.3,
+        "hi_2018": 2.3,
+        "total_2019": 1.5,
+        "lo_2019": 1.1,
+        "hi_2019": 2.0,
+        "total_2020": 1.5,
+        "lo_2020": 1.1,
+        "hi_2020": 2.0,
+        "total_2021": 0.9,
+        "lo_2021": 0.6,
+        "hi_2021": 1.4,
+        "total_2022": 1.3,
+        "lo_2022": 0.9,
+        "hi_2022": 1.8,
+        "total_2023": 1.3,
+        "lo_2023": 1.0,
+        "hi_2023": 1.8,
+        "total_2024": 1.0,
+        "lo_2024": 0.7,
+        "hi_2024": 1.4,
+        "total_2025": 1.2,
+        "lo_2025": 0.8,
+        "hi_2025": 1.6
+      },
+      {
+        "key": "410200",
+        "title": "N Verhuur en overige zakelijke diensten",
+        "gid": 3,
+        "total_2014": 2.9,
+        "lo_2014": 2.3,
+        "hi_2014": 3.7,
+        "total_2015": 3.2,
+        "lo_2015": 2.6,
+        "hi_2015": 4.0,
+        "total_2016": 4.1,
+        "lo_2016": 3.4,
+        "hi_2016": 5.0,
+        "total_2017": 3.0,
+        "lo_2017": 2.4,
+        "hi_2017": 3.7,
+        "total_2018": 3.4,
+        "lo_2018": 2.9,
+        "hi_2018": 4.1,
+        "total_2019": 3.5,
+        "lo_2019": 2.9,
+        "hi_2019": 4.3,
+        "total_2020": 3.0,
+        "lo_2020": 2.4,
+        "hi_2020": 3.7,
+        "total_2021": 3.3,
+        "lo_2021": 2.6,
+        "hi_2021": 4.1,
+        "total_2022": 2.7,
+        "lo_2022": 2.2,
+        "hi_2022": 3.3,
+        "total_2023": 3.3,
+        "lo_2023": 2.7,
+        "hi_2023": 4.0,
+        "total_2024": 3.0,
+        "lo_2024": 2.4,
+        "hi_2024": 3.7,
+        "total_2025": 3.4,
+        "lo_2025": 2.7,
+        "hi_2025": 4.2
+      },
+      {
+        "key": "300013",
+        "title": "O-U Niet-commerciële dienstverlening",
+        "gid": 4,
+        "total_2014": 3.5,
+        "lo_2014": 3.2,
+        "hi_2014": 3.9,
+        "total_2015": 2.8,
+        "lo_2015": 2.5,
+        "hi_2015": 3.1,
+        "total_2016": 2.8,
+        "lo_2016": 2.6,
+        "hi_2016": 3.1,
+        "total_2017": 3.3,
+        "lo_2017": 3.0,
+        "hi_2017": 3.6,
+        "total_2018": 3.2,
+        "lo_2018": 2.9,
+        "hi_2018": 3.4,
+        "total_2019": 3.1,
+        "lo_2019": 2.8,
+        "hi_2019": 3.4,
+        "total_2020": 2.5,
+        "lo_2020": 2.2,
+        "hi_2020": 2.7,
+        "total_2021": 2.3,
+        "lo_2021": 2.1,
+        "hi_2021": 2.6,
+        "total_2022": 2.3,
+        "lo_2022": 2.1,
+        "hi_2022": 2.5,
+        "total_2023": 2.4,
+        "lo_2023": 2.2,
+        "hi_2023": 2.6,
+        "total_2024": 2.3,
+        "lo_2024": 2.1,
+        "hi_2024": 2.5,
+        "total_2025": 2.2,
+        "lo_2025": 2.0,
+        "hi_2025": 2.4
+      },
+      {
+        "key": "300012",
+        "title": "O-Q Overheid en zorg",
+        "gid": 4,
+        "total_2014": 3.5,
+        "lo_2014": 3.2,
+        "hi_2014": 3.9,
+        "total_2015": 2.8,
+        "lo_2015": 2.5,
+        "hi_2015": 3.1,
+        "total_2016": 2.9,
+        "lo_2016": 2.6,
+        "hi_2016": 3.2,
+        "total_2017": 3.3,
+        "lo_2017": 3.0,
+        "hi_2017": 3.6,
+        "total_2018": 3.2,
+        "lo_2018": 2.9,
+        "hi_2018": 3.5,
+        "total_2019": 3.1,
+        "lo_2019": 2.9,
+        "hi_2019": 3.4,
+        "total_2020": 2.5,
+        "lo_2020": 2.3,
+        "hi_2020": 2.8,
+        "total_2021": 2.4,
+        "lo_2021": 2.1,
+        "hi_2021": 2.7,
+        "total_2022": 2.3,
+        "lo_2022": 2.0,
+        "hi_2022": 2.5,
+        "total_2023": 2.3,
+        "lo_2023": 2.1,
+        "hi_2023": 2.5,
+        "total_2024": 2.2,
+        "lo_2024": 2.0,
+        "hi_2024": 2.5,
+        "total_2025": 2.2,
+        "lo_2025": 2.0,
+        "hi_2025": 2.4
+      },
+      {
+        "key": "417400",
+        "title": "O Openbaar bestuur en overheidsdiensten",
+        "gid": 3,
+        "total_2014": 2.9,
+        "lo_2014": 2.3,
+        "hi_2014": 3.8,
+        "total_2015": 2.3,
+        "lo_2015": 1.7,
+        "hi_2015": 3.0,
+        "total_2016": 2.4,
+        "lo_2016": 1.9,
+        "hi_2016": 3.1,
+        "total_2017": 3.2,
+        "lo_2017": 2.6,
+        "hi_2017": 4.0,
+        "total_2018": 2.5,
+        "lo_2018": 2.0,
+        "hi_2018": 3.1,
+        "total_2019": 2.2,
+        "lo_2019": 1.8,
+        "hi_2019": 2.8,
+        "total_2020": 2.0,
+        "lo_2020": 1.6,
+        "hi_2020": 2.6,
+        "total_2021": 1.7,
+        "lo_2021": 1.3,
+        "hi_2021": 2.3,
+        "total_2022": 2.0,
+        "lo_2022": 1.5,
+        "hi_2022": 2.6,
+        "total_2023": 1.7,
+        "lo_2023": 1.3,
+        "hi_2023": 2.2,
+        "total_2024": 2.0,
+        "lo_2024": 1.6,
+        "hi_2024": 2.6,
+        "total_2025": 1.1,
+        "lo_2025": 0.8,
+        "hi_2025": 1.5
+      },
+      {
+        "key": "419000",
+        "title": "P Onderwijs",
+        "gid": 3,
+        "total_2014": 2.0,
+        "lo_2014": 1.5,
+        "hi_2014": 2.7,
+        "total_2015": 1.7,
+        "lo_2015": 1.3,
+        "hi_2015": 2.3,
+        "total_2016": 1.3,
+        "lo_2016": 0.9,
+        "hi_2016": 1.8,
+        "total_2017": 1.9,
+        "lo_2017": 1.4,
+        "hi_2017": 2.4,
+        "total_2018": 1.8,
+        "lo_2018": 1.5,
+        "hi_2018": 2.1,
+        "total_2019": 2.0,
+        "lo_2019": 1.7,
+        "hi_2019": 2.3,
+        "total_2020": 1.2,
+        "lo_2020": 1.0,
+        "hi_2020": 1.5,
+        "total_2021": 1.1,
+        "lo_2021": 0.9,
+        "hi_2021": 1.4,
+        "total_2022": 1.4,
+        "lo_2022": 1.1,
+        "hi_2022": 1.7,
+        "total_2023": 1.6,
+        "lo_2023": 1.3,
+        "hi_2023": 1.9,
+        "total_2024": 1.1,
+        "lo_2024": 0.9,
+        "hi_2024": 1.3,
+        "total_2025": 1.8,
+        "lo_2025": 1.4,
+        "hi_2025": 2.3
+      },
+      {
+        "key": "422400",
+        "title": "Q Gezondheids- en welzijnszorg",
+        "gid": 3,
+        "total_2014": 4.4,
+        "lo_2014": 3.9,
+        "hi_2014": 5.0,
+        "total_2015": 3.5,
+        "lo_2015": 3.1,
+        "hi_2015": 4.0,
+        "total_2016": 3.8,
+        "lo_2016": 3.4,
+        "hi_2016": 4.3,
+        "total_2017": 3.9,
+        "lo_2017": 3.5,
+        "hi_2017": 4.4,
+        "total_2018": 4.1,
+        "lo_2018": 3.7,
+        "hi_2018": 4.5,
+        "total_2019": 4.0,
+        "lo_2019": 3.6,
+        "hi_2019": 4.4,
+        "total_2020": 3.3,
+        "lo_2020": 2.9,
+        "hi_2020": 3.7,
+        "total_2021": 3.2,
+        "lo_2021": 2.8,
+        "hi_2021": 3.6,
+        "total_2022": 2.7,
+        "lo_2022": 2.4,
+        "hi_2022": 3.1,
+        "total_2023": 2.9,
+        "lo_2023": 2.5,
+        "hi_2023": 3.2,
+        "total_2024": 2.8,
+        "lo_2024": 2.5,
+        "hi_2024": 3.2,
+        "total_2025": 2.8,
+        "lo_2025": 2.5,
+        "hi_2025": 3.2
+      },
+      {
+        "key": "300014",
+        "title": "R-U Cultuur, recreatie, overige diensten",
+        "gid": 4,
+        "total_2014": 3.0,
+        "lo_2014": 2.1,
+        "hi_2014": 4.3,
+        "total_2015": 2.7,
+        "lo_2015": 1.9,
+        "hi_2015": 3.7,
+        "total_2016": 2.3,
+        "lo_2016": 1.6,
+        "hi_2016": 3.2,
+        "total_2017": 2.9,
+        "lo_2017": 2.1,
+        "hi_2017": 4.1,
+        "total_2018": 2.8,
+        "lo_2018": 2.1,
+        "hi_2018": 3.9,
+        "total_2019": 2.7,
+        "lo_2019": 2.0,
+        "hi_2019": 3.6,
+        "total_2020": 1.6,
+        "lo_2020": 1.1,
+        "hi_2020": 2.3,
+        "total_2021": 1.5,
+        "lo_2021": 1.0,
+        "hi_2021": 2.3,
+        "total_2022": 2.5,
+        "lo_2022": 1.8,
+        "hi_2022": 3.4,
+        "total_2023": 3.3,
+        "lo_2023": 2.5,
+        "hi_2023": 4.3,
+        "total_2024": 2.8,
+        "lo_2024": 2.1,
+        "hi_2024": 3.8,
+        "total_2025": 2.1,
+        "lo_2025": 1.5,
+        "hi_2025": 2.9
+      },
+      {
+        "key": "428100",
+        "title": "R Cultuur, sport en recreatie",
+        "gid": 3,
+        "total_2014": 4.4,
+        "lo_2014": 2.9,
+        "hi_2014": 6.8,
+        "total_2015": 3.8,
+        "lo_2015": 2.5,
+        "hi_2015": 5.5,
+        "total_2016": 2.8,
+        "lo_2016": 1.8,
+        "hi_2016": 4.5,
+        "total_2017": 4.0,
+        "lo_2017": 2.6,
+        "hi_2017": 6.0,
+        "total_2018": 4.1,
+        "lo_2018": 2.9,
+        "hi_2018": 5.9,
+        "total_2019": 2.7,
+        "lo_2019": 1.8,
+        "hi_2019": 4.1,
+        "total_2020": 2.3,
+        "lo_2020": 1.4,
+        "hi_2020": 3.7,
+        "total_2021": 1.7,
+        "lo_2021": 0.9,
+        "hi_2021": 3.2,
+        "total_2022": 3.3,
+        "lo_2022": 2.2,
+        "hi_2022": 4.9,
+        "total_2023": 4.1,
+        "lo_2023": 2.8,
+        "hi_2023": 5.8,
+        "total_2024": 3.1,
+        "lo_2024": 2.1,
+        "hi_2024": 4.5,
+        "total_2025": 3.1,
+        "lo_2025": 2.0,
+        "hi_2025": 4.6
+      },
+      {
+        "key": "435500",
+        "title": "S Overige dienstverlening",
+        "gid": 3,
+        "total_2014": 1.9,
+        "lo_2014": 1.0,
+        "hi_2014": 3.5,
+        "total_2015": 1.7,
+        "lo_2015": 1.0,
+        "hi_2015": 3.1,
+        "total_2016": 2.1,
+        "lo_2016": 1.2,
+        "hi_2016": 3.4,
+        "total_2017": 2.1,
+        "lo_2017": 1.2,
+        "hi_2017": 3.6,
+        "total_2018": 1.7,
+        "lo_2018": 0.9,
+        "hi_2018": 3.0,
+        "total_2019": 2.6,
+        "lo_2019": 1.6,
+        "hi_2019": 4.0,
+        "total_2020": 1.3,
+        "lo_2020": 0.8,
+        "hi_2020": 2.4,
+        "total_2021": 1.5,
+        "lo_2021": 0.8,
+        "hi_2021": 2.7,
+        "total_2022": 1.8,
+        "lo_2022": 1.0,
+        "hi_2022": 3.1,
+        "total_2023": 2.8,
+        "lo_2023": 1.8,
+        "hi_2023": 4.5,
+        "total_2024": 2.9,
+        "lo_2024": 1.8,
+        "hi_2024": 4.5,
+        "total_2025": 0.9,
+        "lo_2025": 0.4,
+        "hi_2025": 2.0
+      },
+      {
+        "key": "440000",
+        "title": "T Huishoudens",
+        "gid": 3,
+        "total_2014": null,
+        "lo_2014": null,
+        "hi_2014": null,
+        "total_2015": null,
+        "lo_2015": null,
+        "hi_2015": null,
+        "total_2016": null,
+        "lo_2016": null,
+        "hi_2016": null,
+        "total_2017": null,
+        "lo_2017": null,
+        "hi_2017": null,
+        "total_2018": null,
+        "lo_2018": null,
+        "hi_2018": null,
+        "total_2019": null,
+        "lo_2019": null,
+        "hi_2019": null,
+        "total_2020": null,
+        "lo_2020": null,
+        "hi_2020": null,
+        "total_2021": 1.2,
+        "lo_2021": 0.3,
+        "hi_2021": 4.8,
+        "total_2022": 1.8,
+        "lo_2022": 0.6,
+        "hi_2022": 5.4,
+        "total_2023": 1.0,
+        "lo_2023": 0.2,
+        "hi_2023": 3.8,
+        "total_2024": 1.4,
+        "lo_2024": 0.3,
+        "hi_2024": 5.5,
+        "total_2025": 2.5,
+        "lo_2025": 1.0,
+        "hi_2025": 5.9
+      },
+      {
+        "key": "440900",
+        "title": "U Extraterritoriale organisaties",
+        "gid": 3,
+        "total_2014": null,
+        "lo_2014": null,
+        "hi_2014": null,
+        "total_2015": null,
+        "lo_2015": null,
+        "hi_2015": null,
+        "total_2016": null,
+        "lo_2016": null,
+        "hi_2016": null,
+        "total_2017": null,
+        "lo_2017": null,
+        "hi_2017": null,
+        "total_2018": null,
+        "lo_2018": null,
+        "hi_2018": null,
+        "total_2019": null,
+        "lo_2019": null,
+        "hi_2019": null,
+        "total_2020": null,
+        "lo_2020": null,
+        "hi_2020": null,
+        "total_2021": null,
+        "lo_2021": null,
+        "hi_2021": null,
+        "total_2022": null,
+        "lo_2022": null,
+        "hi_2022": null,
+        "total_2023": null,
+        "lo_2023": null,
+        "hi_2023": null,
+        "total_2024": null,
+        "lo_2024": null,
+        "hi_2024": null,
+        "total_2025": null,
+        "lo_2025": null,
+        "hi_2025": null
+      }
+    ],
+    "change_2024_2025": [
+      {
+        "key": "301000",
+        "title": "A Landbouw, bosbouw en visserij",
+        "gid": 3,
+        "v2024": 5.2,
+        "v2025": 2.2,
+        "ci2024": [
+          3.5,
+          7.6
+        ],
+        "ci2025": [
+          1.3,
+          3.8
+        ],
+        "abs_change": -3.0,
+        "pct_change": -57.69,
+        "overlap": true
+      },
+      {
+        "key": "305700",
+        "title": "B Delfstoffenwinning",
+        "gid": 3,
+        "v2024": 2.4,
+        "v2025": 1.0,
+        "ci2024": [
+          0.9,
+          6.2
+        ],
+        "ci2025": [
+          0.3,
+          3.0
+        ],
+        "abs_change": -1.4,
+        "pct_change": -58.33,
+        "overlap": true
+      },
+      {
+        "key": "300002",
+        "title": "B-E Nijverheid (geen bouw) en energie",
+        "gid": 4,
+        "v2024": 2.3,
+        "v2025": 2.7,
+        "ci2024": [
+          2.0,
+          2.8
+        ],
+        "ci2025": [
+          2.3,
+          3.2
+        ],
+        "abs_change": 0.4,
+        "pct_change": 17.39,
+        "overlap": true
+      },
+      {
+        "key": "300003",
+        "title": "B-F Nijverheid en energie",
+        "gid": 4,
+        "v2024": 2.7,
+        "v2025": 2.9,
+        "ci2024": [
+          2.3,
+          3.0
+        ],
+        "ci2025": [
+          2.5,
+          3.3
+        ],
+        "abs_change": 0.2,
+        "pct_change": 7.41,
+        "overlap": true
+      },
+      {
+        "key": "307500",
+        "title": "C Industrie",
+        "gid": 3,
+        "v2024": 2.3,
+        "v2025": 2.7,
+        "ci2024": [
+          1.9,
+          2.7
+        ],
+        "ci2025": [
+          2.2,
+          3.2
+        ],
+        "abs_change": 0.4,
+        "pct_change": 17.39,
+        "overlap": true
+      },
+      {
+        "key": "346600",
+        "title": "D Energievoorziening",
+        "gid": 3,
+        "v2024": 1.5,
+        "v2025": 1.1,
+        "ci2024": [
+          0.6,
+          4.1
+        ],
+        "ci2025": [
+          0.3,
+          3.5
+        ],
+        "abs_change": -0.4,
+        "pct_change": -26.67,
+        "overlap": true
+      },
+      {
+        "key": "348000",
+        "title": "E Waterbedrijven en afvalbeheer",
+        "gid": 3,
+        "v2024": 4.6,
+        "v2025": 5.4,
+        "ci2024": [
+          2.6,
+          8.0
+        ],
+        "ci2025": [
+          3.3,
+          8.7
+        ],
+        "abs_change": 0.8,
+        "pct_change": 17.39,
+        "overlap": true
+      },
+      {
+        "key": "350000",
+        "title": "F Bouwnijverheid",
+        "gid": 3,
+        "v2024": 3.4,
+        "v2025": 3.3,
+        "ci2024": [
+          2.7,
+          4.3
+        ],
+        "ci2025": [
+          2.6,
+          4.1
+        ],
+        "abs_change": -0.1,
+        "pct_change": -2.94,
+        "overlap": true
+      },
+      {
+        "key": "300006",
+        "title": "G-I Handel, vervoer en horeca",
+        "gid": 4,
+        "v2024": 3.2,
+        "v2025": 3.6,
+        "ci2024": [
+          2.9,
+          3.5
+        ],
+        "ci2025": [
+          3.3,
+          4.0
+        ],
+        "abs_change": 0.4,
+        "pct_change": 12.5,
+        "overlap": true
+      },
+      {
+        "key": "300007",
+        "title": "G-N Commerciële dienstverlening",
+        "gid": 4,
+        "v2024": 2.4,
+        "v2025": 2.7,
+        "ci2024": [
+          2.2,
+          2.6
+        ],
+        "ci2025": [
+          2.5,
+          2.9
+        ],
+        "abs_change": 0.3,
+        "pct_change": 12.5,
+        "overlap": true
+      },
+      {
+        "key": "354200",
+        "title": "G Handel",
+        "gid": 3,
+        "v2024": 2.7,
+        "v2025": 2.6,
+        "ci2024": [
+          2.4,
+          3.1
+        ],
+        "ci2025": [
+          2.3,
+          3.0
+        ],
+        "abs_change": -0.1,
+        "pct_change": -3.7,
+        "overlap": true
+      },
+      {
+        "key": "383100",
+        "title": "H Vervoer en opslag",
+        "gid": 3,
+        "v2024": 3.3,
+        "v2025": 4.8,
+        "ci2024": [
+          2.6,
+          4.1
+        ],
+        "ci2025": [
+          4.0,
+          5.8
+        ],
+        "abs_change": 1.5,
+        "pct_change": 45.45,
+        "overlap": true
+      },
+      {
+        "key": "389100",
+        "title": "I Horeca",
+        "gid": 3,
+        "v2024": 4.5,
+        "v2025": 5.4,
+        "ci2024": [
+          3.8,
+          5.4
+        ],
+        "ci2025": [
+          4.5,
+          6.3
+        ],
+        "abs_change": 0.9,
+        "pct_change": 20.0,
+        "overlap": true
+      },
+      {
+        "key": "391600",
+        "title": "J Informatie en communicatie",
+        "gid": 3,
+        "v2024": 1.2,
+        "v2025": 0.7,
+        "ci2024": [
+          0.8,
+          1.9
+        ],
+        "ci2025": [
+          0.3,
+          1.3
+        ],
+        "abs_change": -0.5,
+        "pct_change": -41.67,
+        "overlap": true
+      },
+      {
+        "key": "396300",
+        "title": "K Financiële dienstverlening",
+        "gid": 3,
+        "v2024": 0.3,
+        "v2025": 0.6,
+        "ci2024": [
+          0.1,
+          0.8
+        ],
+        "ci2025": [
+          0.3,
+          1.3
+        ],
+        "abs_change": 0.3,
+        "pct_change": 100.0,
+        "overlap": true
+      },
+      {
+        "key": "402000",
+        "title": "L Verhuur en handel van onroerend goed",
+        "gid": 3,
+        "v2024": 0.3,
+        "v2025": 0.0,
+        "ci2024": [
+          0.1,
+          1.4
+        ],
+        "ci2025": [
+          0.0,
+          null
+        ],
+        "abs_change": -0.3,
+        "pct_change": -100.0,
+        "overlap": null
+      },
+      {
+        "key": "300010",
+        "title": "M-N Zakelijke dienstverlening",
+        "gid": 4,
+        "v2024": 1.9,
+        "v2025": 2.1,
+        "ci2024": [
+          1.6,
+          2.3
+        ],
+        "ci2025": [
+          1.8,
+          2.5
+        ],
+        "abs_change": 0.2,
+        "pct_change": 10.53,
+        "overlap": true
+      },
+      {
+        "key": "403300",
+        "title": "M Specialistische zakelijke diensten",
+        "gid": 3,
+        "v2024": 1.0,
+        "v2025": 1.2,
+        "ci2024": [
+          0.7,
+          1.4
+        ],
+        "ci2025": [
+          0.8,
+          1.6
+        ],
+        "abs_change": 0.2,
+        "pct_change": 20.0,
+        "overlap": true
+      },
+      {
+        "key": "410200",
+        "title": "N Verhuur en overige zakelijke diensten",
+        "gid": 3,
+        "v2024": 3.0,
+        "v2025": 3.4,
+        "ci2024": [
+          2.4,
+          3.7
+        ],
+        "ci2025": [
+          2.7,
+          4.2
+        ],
+        "abs_change": 0.4,
+        "pct_change": 13.33,
+        "overlap": true
+      },
+      {
+        "key": "300013",
+        "title": "O-U Niet-commerciële dienstverlening",
+        "gid": 4,
+        "v2024": 2.3,
+        "v2025": 2.2,
+        "ci2024": [
+          2.1,
+          2.5
+        ],
+        "ci2025": [
+          2.0,
+          2.4
+        ],
+        "abs_change": -0.1,
+        "pct_change": -4.35,
+        "overlap": true
+      },
+      {
+        "key": "300012",
+        "title": "O-Q Overheid en zorg",
+        "gid": 4,
+        "v2024": 2.2,
+        "v2025": 2.2,
+        "ci2024": [
+          2.0,
+          2.5
+        ],
+        "ci2025": [
+          2.0,
+          2.4
+        ],
+        "abs_change": 0.0,
+        "pct_change": 0.0,
+        "overlap": true
+      },
+      {
+        "key": "417400",
+        "title": "O Openbaar bestuur en overheidsdiensten",
+        "gid": 3,
+        "v2024": 2.0,
+        "v2025": 1.1,
+        "ci2024": [
+          1.6,
+          2.6
+        ],
+        "ci2025": [
+          0.8,
+          1.5
+        ],
+        "abs_change": -0.9,
+        "pct_change": -45.0,
+        "overlap": false
+      },
+      {
+        "key": "419000",
+        "title": "P Onderwijs",
+        "gid": 3,
+        "v2024": 1.1,
+        "v2025": 1.8,
+        "ci2024": [
+          0.9,
+          1.3
+        ],
+        "ci2025": [
+          1.4,
+          2.3
+        ],
+        "abs_change": 0.7,
+        "pct_change": 63.64,
+        "overlap": false
+      },
+      {
+        "key": "422400",
+        "title": "Q Gezondheids- en welzijnszorg",
+        "gid": 3,
+        "v2024": 2.8,
+        "v2025": 2.8,
+        "ci2024": [
+          2.5,
+          3.2
+        ],
+        "ci2025": [
+          2.5,
+          3.2
+        ],
+        "abs_change": 0.0,
+        "pct_change": 0.0,
+        "overlap": true
+      },
+      {
+        "key": "300014",
+        "title": "R-U Cultuur, recreatie, overige diensten",
+        "gid": 4,
+        "v2024": 2.8,
+        "v2025": 2.1,
+        "ci2024": [
+          2.1,
+          3.8
+        ],
+        "ci2025": [
+          1.5,
+          2.9
+        ],
+        "abs_change": -0.7,
+        "pct_change": -25.0,
+        "overlap": true
+      },
+      {
+        "key": "428100",
+        "title": "R Cultuur, sport en recreatie",
+        "gid": 3,
+        "v2024": 3.1,
+        "v2025": 3.1,
+        "ci2024": [
+          2.1,
+          4.5
+        ],
+        "ci2025": [
+          2.0,
+          4.6
+        ],
+        "abs_change": 0.0,
+        "pct_change": 0.0,
+        "overlap": true
+      },
+      {
+        "key": "435500",
+        "title": "S Overige dienstverlening",
+        "gid": 3,
+        "v2024": 2.9,
+        "v2025": 0.9,
+        "ci2024": [
+          1.8,
+          4.5
+        ],
+        "ci2025": [
+          0.4,
+          2.0
+        ],
+        "abs_change": -2.0,
+        "pct_change": -68.97,
+        "overlap": true
+      },
+      {
+        "key": "440000",
+        "title": "T Huishoudens",
+        "gid": 3,
+        "v2024": 1.4,
+        "v2025": 2.5,
+        "ci2024": [
+          0.3,
+          5.5
+        ],
+        "ci2025": [
+          1.0,
+          5.9
+        ],
+        "abs_change": 1.1,
+        "pct_change": 78.57,
+        "overlap": true
+      }
+    ],
+    "summary_2024_2025": {
+      "n_comparable": 28,
+      "n_overlap": 25,
+      "n_nonoverlap": 2,
+      "n_increase": 14,
+      "n_decrease": 11,
+      "n_same": 3,
+      "top_increases": [
+        {
+          "key": "396300",
+          "title": "K Financiële dienstverlening",
+          "gid": 3,
+          "v2024": 0.3,
+          "v2025": 0.6,
+          "ci2024": [
+            0.1,
+            0.8
+          ],
+          "ci2025": [
+            0.3,
+            1.3
+          ],
+          "abs_change": 0.3,
+          "pct_change": 100.0,
+          "overlap": true
+        },
+        {
+          "key": "440000",
+          "title": "T Huishoudens",
+          "gid": 3,
+          "v2024": 1.4,
+          "v2025": 2.5,
+          "ci2024": [
+            0.3,
+            5.5
+          ],
+          "ci2025": [
+            1.0,
+            5.9
+          ],
+          "abs_change": 1.1,
+          "pct_change": 78.57,
+          "overlap": true
+        },
+        {
+          "key": "419000",
+          "title": "P Onderwijs",
+          "gid": 3,
+          "v2024": 1.1,
+          "v2025": 1.8,
+          "ci2024": [
+            0.9,
+            1.3
+          ],
+          "ci2025": [
+            1.4,
+            2.3
+          ],
+          "abs_change": 0.7,
+          "pct_change": 63.64,
+          "overlap": false
+        },
+        {
+          "key": "383100",
+          "title": "H Vervoer en opslag",
+          "gid": 3,
+          "v2024": 3.3,
+          "v2025": 4.8,
+          "ci2024": [
+            2.6,
+            4.1
+          ],
+          "ci2025": [
+            4.0,
+            5.8
+          ],
+          "abs_change": 1.5,
+          "pct_change": 45.45,
+          "overlap": true
+        },
+        {
+          "key": "403300",
+          "title": "M Specialistische zakelijke diensten",
+          "gid": 3,
+          "v2024": 1.0,
+          "v2025": 1.2,
+          "ci2024": [
+            0.7,
+            1.4
+          ],
+          "ci2025": [
+            0.8,
+            1.6
+          ],
+          "abs_change": 0.2,
+          "pct_change": 20.0,
+          "overlap": true
+        }
+      ],
+      "top_decreases": [
+        {
+          "key": "402000",
+          "title": "L Verhuur en handel van onroerend goed",
+          "gid": 3,
+          "v2024": 0.3,
+          "v2025": 0.0,
+          "ci2024": [
+            0.1,
+            1.4
+          ],
+          "ci2025": [
+            0.0,
+            null
+          ],
+          "abs_change": -0.3,
+          "pct_change": -100.0,
+          "overlap": null
+        },
+        {
+          "key": "435500",
+          "title": "S Overige dienstverlening",
+          "gid": 3,
+          "v2024": 2.9,
+          "v2025": 0.9,
+          "ci2024": [
+            1.8,
+            4.5
+          ],
+          "ci2025": [
+            0.4,
+            2.0
+          ],
+          "abs_change": -2.0,
+          "pct_change": -68.97,
+          "overlap": true
+        },
+        {
+          "key": "305700",
+          "title": "B Delfstoffenwinning",
+          "gid": 3,
+          "v2024": 2.4,
+          "v2025": 1.0,
+          "ci2024": [
+            0.9,
+            6.2
+          ],
+          "ci2025": [
+            0.3,
+            3.0
+          ],
+          "abs_change": -1.4,
+          "pct_change": -58.33,
+          "overlap": true
+        },
+        {
+          "key": "301000",
+          "title": "A Landbouw, bosbouw en visserij",
+          "gid": 3,
+          "v2024": 5.2,
+          "v2025": 2.2,
+          "ci2024": [
+            3.5,
+            7.6
+          ],
+          "ci2025": [
+            1.3,
+            3.8
+          ],
+          "abs_change": -3.0,
+          "pct_change": -57.69,
+          "overlap": true
+        },
+        {
+          "key": "417400",
+          "title": "O Openbaar bestuur en overheidsdiensten",
+          "gid": 3,
+          "v2024": 2.0,
+          "v2025": 1.1,
+          "ci2024": [
+            1.6,
+            2.6
+          ],
+          "ci2025": [
+            0.8,
+            1.5
+          ],
+          "abs_change": -0.9,
+          "pct_change": -45.0,
+          "overlap": false
+        }
+      ],
+      "largest_abs": [
+        {
+          "key": "301000",
+          "title": "A Landbouw, bosbouw en visserij",
+          "gid": 3,
+          "v2024": 5.2,
+          "v2025": 2.2,
+          "ci2024": [
+            3.5,
+            7.6
+          ],
+          "ci2025": [
+            1.3,
+            3.8
+          ],
+          "abs_change": -3.0,
+          "pct_change": -57.69,
+          "overlap": true
+        },
+        {
+          "key": "435500",
+          "title": "S Overige dienstverlening",
+          "gid": 3,
+          "v2024": 2.9,
+          "v2025": 0.9,
+          "ci2024": [
+            1.8,
+            4.5
+          ],
+          "ci2025": [
+            0.4,
+            2.0
+          ],
+          "abs_change": -2.0,
+          "pct_change": -68.97,
+          "overlap": true
+        },
+        {
+          "key": "383100",
+          "title": "H Vervoer en opslag",
+          "gid": 3,
+          "v2024": 3.3,
+          "v2025": 4.8,
+          "ci2024": [
+            2.6,
+            4.1
+          ],
+          "ci2025": [
+            4.0,
+            5.8
+          ],
+          "abs_change": 1.5,
+          "pct_change": 45.45,
+          "overlap": true
+        },
+        {
+          "key": "305700",
+          "title": "B Delfstoffenwinning",
+          "gid": 3,
+          "v2024": 2.4,
+          "v2025": 1.0,
+          "ci2024": [
+            0.9,
+            6.2
+          ],
+          "ci2025": [
+            0.3,
+            3.0
+          ],
+          "abs_change": -1.4,
+          "pct_change": -58.33,
+          "overlap": true
+        },
+        {
+          "key": "440000",
+          "title": "T Huishoudens",
+          "gid": 3,
+          "v2024": 1.4,
+          "v2025": 2.5,
+          "ci2024": [
+            0.3,
+            5.5
+          ],
+          "ci2025": [
+            1.0,
+            5.9
+          ],
+          "abs_change": 1.1,
+          "pct_change": 78.57,
+          "overlap": true
+        }
+      ]
+    },
+    "change_2014_2025": [
+      {
+        "key": "301000",
+        "title": "A Landbouw, bosbouw en visserij",
+        "v2014": 6.6,
+        "v2025": 2.2,
+        "pct_change": -66.67,
+        "overlap": false
+      },
+      {
+        "key": "300002",
+        "title": "B-E Nijverheid (geen bouw) en energie",
+        "v2014": 4.0,
+        "v2025": 2.7,
+        "pct_change": -32.5,
+        "overlap": false
+      },
+      {
+        "key": "300003",
+        "title": "B-F Nijverheid en energie",
+        "v2014": 4.5,
+        "v2025": 2.9,
+        "pct_change": -35.56,
+        "overlap": false
+      },
+      {
+        "key": "307500",
+        "title": "C Industrie",
+        "v2014": 4.2,
+        "v2025": 2.7,
+        "pct_change": -35.71,
+        "overlap": false
+      },
+      {
+        "key": "346600",
+        "title": "D Energievoorziening",
+        "v2014": 0.7,
+        "v2025": 1.1,
+        "pct_change": 57.14,
+        "overlap": true
+      },
+      {
+        "key": "348000",
+        "title": "E Waterbedrijven en afvalbeheer",
+        "v2014": 3.3,
+        "v2025": 5.4,
+        "pct_change": 63.64,
+        "overlap": true
+      },
+      {
+        "key": "350000",
+        "title": "F Bouwnijverheid",
+        "v2014": 5.7,
+        "v2025": 3.3,
+        "pct_change": -42.11,
+        "overlap": false
+      },
+      {
+        "key": "300006",
+        "title": "G-I Handel, vervoer en horeca",
+        "v2014": 4.0,
+        "v2025": 3.6,
+        "pct_change": -10.0,
+        "overlap": true
+      },
+      {
+        "key": "300007",
+        "title": "G-N Commerciële dienstverlening",
+        "v2014": 3.0,
+        "v2025": 2.7,
+        "pct_change": -10.0,
+        "overlap": true
+      },
+      {
+        "key": "354200",
+        "title": "G Handel",
+        "v2014": 3.2,
+        "v2025": 2.6,
+        "pct_change": -18.75,
+        "overlap": true
+      },
+      {
+        "key": "383100",
+        "title": "H Vervoer en opslag",
+        "v2014": 4.6,
+        "v2025": 4.8,
+        "pct_change": 4.35,
+        "overlap": true
+      },
+      {
+        "key": "389100",
+        "title": "I Horeca",
+        "v2014": 6.1,
+        "v2025": 5.4,
+        "pct_change": -11.48,
+        "overlap": true
+      },
+      {
+        "key": "391600",
+        "title": "J Informatie en communicatie",
+        "v2014": 0.8,
+        "v2025": 0.7,
+        "pct_change": -12.5,
+        "overlap": true
+      },
+      {
+        "key": "396300",
+        "title": "K Financiële dienstverlening",
+        "v2014": 0.6,
+        "v2025": 0.6,
+        "pct_change": 0.0,
+        "overlap": true
+      },
+      {
+        "key": "402000",
+        "title": "L Verhuur en handel van onroerend goed",
+        "v2014": 1.2,
+        "v2025": 0.0,
+        "pct_change": -100.0,
+        "overlap": null
+      },
+      {
+        "key": "300010",
+        "title": "M-N Zakelijke dienstverlening",
+        "v2014": 2.3,
+        "v2025": 2.1,
+        "pct_change": -8.7,
+        "overlap": true
+      },
+      {
+        "key": "403300",
+        "title": "M Specialistische zakelijke diensten",
+        "v2014": 1.7,
+        "v2025": 1.2,
+        "pct_change": -29.41,
+        "overlap": true
+      },
+      {
+        "key": "410200",
+        "title": "N Verhuur en overige zakelijke diensten",
+        "v2014": 2.9,
+        "v2025": 3.4,
+        "pct_change": 17.24,
+        "overlap": true
+      },
+      {
+        "key": "300013",
+        "title": "O-U Niet-commerciële dienstverlening",
+        "v2014": 3.5,
+        "v2025": 2.2,
+        "pct_change": -37.14,
+        "overlap": false
+      },
+      {
+        "key": "300012",
+        "title": "O-Q Overheid en zorg",
+        "v2014": 3.5,
+        "v2025": 2.2,
+        "pct_change": -37.14,
+        "overlap": false
+      },
+      {
+        "key": "417400",
+        "title": "O Openbaar bestuur en overheidsdiensten",
+        "v2014": 2.9,
+        "v2025": 1.1,
+        "pct_change": -62.07,
+        "overlap": false
+      },
+      {
+        "key": "419000",
+        "title": "P Onderwijs",
+        "v2014": 2.0,
+        "v2025": 1.8,
+        "pct_change": -10.0,
+        "overlap": true
+      },
+      {
+        "key": "422400",
+        "title": "Q Gezondheids- en welzijnszorg",
+        "v2014": 4.4,
+        "v2025": 2.8,
+        "pct_change": -36.36,
+        "overlap": false
+      },
+      {
+        "key": "300014",
+        "title": "R-U Cultuur, recreatie, overige diensten",
+        "v2014": 3.0,
+        "v2025": 2.1,
+        "pct_change": -30.0,
+        "overlap": true
+      },
+      {
+        "key": "428100",
+        "title": "R Cultuur, sport en recreatie",
+        "v2014": 4.4,
+        "v2025": 3.1,
+        "pct_change": -29.55,
+        "overlap": true
+      },
+      {
+        "key": "435500",
+        "title": "S Overige dienstverlening",
+        "v2014": 1.9,
+        "v2025": 0.9,
+        "pct_change": -52.63,
+        "overlap": true
+      }
+    ]
+  },
+  "occupation": {
+    "levels": [
+      {
+        "year": 2014,
+        "T001014": 3.4,
+        "T001014_lo": 3.2,
+        "T001014_hi": 3.7,
+        "A000335": 4.0,
+        "A000335_lo": 3.3,
+        "A000335_hi": 4.9,
+        "A000336": 4.6,
+        "A000336_lo": 4.3,
+        "A000336_hi": 5.0,
+        "A000337": 3.4,
+        "A000337_lo": 2.9,
+        "A000337_hi": 3.9,
+        "A000338": 1.8,
+        "A000338_lo": 1.5,
+        "A000338_hi": 2.0,
+        "A000339": 3.2,
+        "A000339_lo": 1.9,
+        "A000339_hi": 5.4
+      },
+      {
+        "year": 2015,
+        "T001014": 3.0,
+        "T001014_lo": 2.8,
+        "T001014_hi": 3.2,
+        "A000335": 4.0,
+        "A000335_lo": 3.4,
+        "A000335_hi": 4.8,
+        "A000336": 4.2,
+        "A000336_lo": 3.9,
+        "A000336_hi": 4.5,
+        "A000337": 2.5,
+        "A000337_lo": 2.2,
+        "A000337_hi": 2.9,
+        "A000338": 1.4,
+        "A000338_lo": 1.2,
+        "A000338_hi": 1.6,
+        "A000339": 4.4,
+        "A000339_lo": 2.7,
+        "A000339_hi": 7.1
+      },
+      {
+        "year": 2016,
+        "T001014": 3.0,
+        "T001014_lo": 2.8,
+        "T001014_hi": 3.1,
+        "A000335": 4.1,
+        "A000335_lo": 3.4,
+        "A000335_hi": 4.9,
+        "A000336": 3.9,
+        "A000336_lo": 3.6,
+        "A000336_hi": 4.2,
+        "A000337": 3.0,
+        "A000337_lo": 2.7,
+        "A000337_hi": 3.5,
+        "A000338": 1.3,
+        "A000338_lo": 1.1,
+        "A000338_hi": 1.5,
+        "A000339": 4.2,
+        "A000339_lo": 2.4,
+        "A000339_hi": 7.0
+      },
+      {
+        "year": 2017,
+        "T001014": 3.4,
+        "T001014_lo": 3.2,
+        "T001014_hi": 3.5,
+        "A000335": 4.1,
+        "A000335_lo": 3.5,
+        "A000335_hi": 4.9,
+        "A000336": 4.5,
+        "A000336_lo": 4.2,
+        "A000336_hi": 4.9,
+        "A000337": 3.4,
+        "A000337_lo": 3.0,
+        "A000337_hi": 3.9,
+        "A000338": 1.6,
+        "A000338_lo": 1.4,
+        "A000338_hi": 1.8,
+        "A000339": 2.1,
+        "A000339_lo": 1.2,
+        "A000339_hi": 3.7
+      },
+      {
+        "year": 2018,
+        "T001014": 3.1,
+        "T001014_lo": 3.0,
+        "T001014_hi": 3.3,
+        "A000335": 4.0,
+        "A000335_lo": 3.4,
+        "A000335_hi": 4.7,
+        "A000336": 4.0,
+        "A000336_lo": 3.7,
+        "A000336_hi": 4.3,
+        "A000337": 3.3,
+        "A000337_lo": 3.0,
+        "A000337_hi": 3.7,
+        "A000338": 1.5,
+        "A000338_lo": 1.4,
+        "A000338_hi": 1.7,
+        "A000339": 6.5,
+        "A000339_lo": 3.9,
+        "A000339_hi": 10.5
+      },
+      {
+        "year": 2019,
+        "T001014": 3.3,
+        "T001014_lo": 3.1,
+        "T001014_hi": 3.4,
+        "A000335": 4.4,
+        "A000335_lo": 3.8,
+        "A000335_hi": 5.2,
+        "A000336": 4.4,
+        "A000336_lo": 4.1,
+        "A000336_hi": 4.7,
+        "A000337": 3.3,
+        "A000337_lo": 2.9,
+        "A000337_hi": 3.6,
+        "A000338": 1.5,
+        "A000338_lo": 1.3,
+        "A000338_hi": 1.7,
+        "A000339": 3.1,
+        "A000339_lo": 1.4,
+        "A000339_hi": 6.5
+      },
+      {
+        "year": 2020,
+        "T001014": 2.5,
+        "T001014_lo": 2.4,
+        "T001014_hi": 2.7,
+        "A000335": 4.0,
+        "A000335_lo": 3.4,
+        "A000335_hi": 4.7,
+        "A000336": 3.4,
+        "A000336_lo": 3.1,
+        "A000336_hi": 3.7,
+        "A000337": 2.2,
+        "A000337_lo": 1.9,
+        "A000337_hi": 2.6,
+        "A000338": 1.3,
+        "A000338_lo": 1.1,
+        "A000338_hi": 1.5,
+        "A000339": 2.6,
+        "A000339_lo": 1.1,
+        "A000339_hi": 6.1
+      },
+      {
+        "year": 2021,
+        "T001014": 2.6,
+        "T001014_lo": 2.4,
+        "T001014_hi": 2.8,
+        "A000335": 4.5,
+        "A000335_lo": 3.8,
+        "A000335_hi": 5.4,
+        "A000336": 3.7,
+        "A000336_lo": 3.4,
+        "A000336_hi": 4.0,
+        "A000337": 2.4,
+        "A000337_lo": 2.1,
+        "A000337_hi": 2.8,
+        "A000338": 1.1,
+        "A000338_lo": 0.9,
+        "A000338_hi": 1.3,
+        "A000339": 2.1,
+        "A000339_lo": 0.9,
+        "A000339_hi": 4.7
+      },
+      {
+        "year": 2022,
+        "T001014": 2.6,
+        "T001014_lo": 2.5,
+        "T001014_hi": 2.7,
+        "A000335": 4.4,
+        "A000335_lo": 3.8,
+        "A000335_hi": 5.2,
+        "A000336": 3.6,
+        "A000336_lo": 3.3,
+        "A000336_hi": 3.9,
+        "A000337": 2.5,
+        "A000337_lo": 2.2,
+        "A000337_hi": 2.9,
+        "A000338": 1.1,
+        "A000338_lo": 1.0,
+        "A000338_hi": 1.3,
+        "A000339": 4.2,
+        "A000339_lo": 1.9,
+        "A000339_hi": 9.3
+      },
+      {
+        "year": 2023,
+        "T001014": 2.7,
+        "T001014_lo": 2.5,
+        "T001014_hi": 2.8,
+        "A000335": 4.1,
+        "A000335_lo": 3.5,
+        "A000335_hi": 4.8,
+        "A000336": 3.7,
+        "A000336_lo": 3.4,
+        "A000336_hi": 4.0,
+        "A000337": 2.6,
+        "A000337_lo": 2.3,
+        "A000337_hi": 3.0,
+        "A000338": 1.3,
+        "A000338_lo": 1.2,
+        "A000338_hi": 1.5,
+        "A000339": 6.8,
+        "A000339_lo": 3.6,
+        "A000339_hi": 12.3
+      },
+      {
+        "year": 2024,
+        "T001014": 2.4,
+        "T001014_lo": 2.3,
+        "T001014_hi": 2.6,
+        "A000335": 3.4,
+        "A000335_lo": 2.8,
+        "A000335_hi": 4.1,
+        "A000336": 3.5,
+        "A000336_lo": 3.2,
+        "A000336_hi": 3.8,
+        "A000337": 2.5,
+        "A000337_lo": 2.2,
+        "A000337_hi": 2.8,
+        "A000338": 1.2,
+        "A000338_lo": 1.0,
+        "A000338_hi": 1.3,
+        "A000339": 3.7,
+        "A000339_lo": 1.7,
+        "A000339_hi": 7.6
+      },
+      {
+        "year": 2025,
+        "T001014": 2.5,
+        "T001014_lo": 2.4,
+        "T001014_hi": 2.7,
+        "A000335": 4.0,
+        "A000335_lo": 3.3,
+        "A000335_hi": 4.7,
+        "A000336": 3.6,
+        "A000336_lo": 3.3,
+        "A000336_hi": 3.9,
+        "A000337": 2.3,
+        "A000337_lo": 2.0,
+        "A000337_hi": 2.7,
+        "A000338": 1.2,
+        "A000338_lo": 1.1,
+        "A000338_hi": 1.4,
+        "A000339": 3.9,
+        "A000339_lo": 1.8,
+        "A000339_hi": 8.0
+      }
+    ],
+    "level_changes": [
+      {
+        "pair": "2014-2025",
+        "T001014": {
+          "from": 3.4,
+          "to": 2.5,
+          "abs_change": -0.9,
+          "pct_change": -26.47,
+          "overlap": false
+        },
+        "A000335": {
+          "from": 4.0,
+          "to": 4.0,
+          "abs_change": 0.0,
+          "pct_change": 0.0,
+          "overlap": true
+        },
+        "A000336": {
+          "from": 4.6,
+          "to": 3.6,
+          "abs_change": -1.0,
+          "pct_change": -21.74,
+          "overlap": false
+        },
+        "A000337": {
+          "from": 3.4,
+          "to": 2.3,
+          "abs_change": -1.1,
+          "pct_change": -32.35,
+          "overlap": false
+        },
+        "A000338": {
+          "from": 1.8,
+          "to": 1.2,
+          "abs_change": -0.6,
+          "pct_change": -33.33,
+          "overlap": false
+        },
+        "A000339": {
+          "from": 3.2,
+          "to": 3.9,
+          "abs_change": 0.7,
+          "pct_change": 21.87,
+          "overlap": true
+        }
+      },
+      {
+        "pair": "2021-2022",
+        "T001014": {
+          "from": 2.6,
+          "to": 2.6,
+          "abs_change": 0.0,
+          "pct_change": 0.0,
+          "overlap": true
+        },
+        "A000335": {
+          "from": 4.5,
+          "to": 4.4,
+          "abs_change": -0.1,
+          "pct_change": -2.22,
+          "overlap": true
+        },
+        "A000336": {
+          "from": 3.7,
+          "to": 3.6,
+          "abs_change": -0.1,
+          "pct_change": -2.7,
+          "overlap": true
+        },
+        "A000337": {
+          "from": 2.4,
+          "to": 2.5,
+          "abs_change": 0.1,
+          "pct_change": 4.17,
+          "overlap": true
+        },
+        "A000338": {
+          "from": 1.1,
+          "to": 1.1,
+          "abs_change": 0.0,
+          "pct_change": 0.0,
+          "overlap": true
+        },
+        "A000339": {
+          "from": 2.1,
+          "to": 4.2,
+          "abs_change": 2.1,
+          "pct_change": 100.0,
+          "overlap": true
+        }
+      },
+      {
+        "pair": "2022-2023",
+        "T001014": {
+          "from": 2.6,
+          "to": 2.7,
+          "abs_change": 0.1,
+          "pct_change": 3.85,
+          "overlap": true
+        },
+        "A000335": {
+          "from": 4.4,
+          "to": 4.1,
+          "abs_change": -0.3,
+          "pct_change": -6.82,
+          "overlap": true
+        },
+        "A000336": {
+          "from": 3.6,
+          "to": 3.7,
+          "abs_change": 0.1,
+          "pct_change": 2.78,
+          "overlap": true
+        },
+        "A000337": {
+          "from": 2.5,
+          "to": 2.6,
+          "abs_change": 0.1,
+          "pct_change": 4.0,
+          "overlap": true
+        },
+        "A000338": {
+          "from": 1.1,
+          "to": 1.3,
+          "abs_change": 0.2,
+          "pct_change": 18.18,
+          "overlap": true
+        },
+        "A000339": {
+          "from": 4.2,
+          "to": 6.8,
+          "abs_change": 2.6,
+          "pct_change": 61.9,
+          "overlap": true
+        }
+      },
+      {
+        "pair": "2023-2024",
+        "T001014": {
+          "from": 2.7,
+          "to": 2.4,
+          "abs_change": -0.3,
+          "pct_change": -11.11,
+          "overlap": true
+        },
+        "A000335": {
+          "from": 4.1,
+          "to": 3.4,
+          "abs_change": -0.7,
+          "pct_change": -17.07,
+          "overlap": true
+        },
+        "A000336": {
+          "from": 3.7,
+          "to": 3.5,
+          "abs_change": -0.2,
+          "pct_change": -5.41,
+          "overlap": true
+        },
+        "A000337": {
+          "from": 2.6,
+          "to": 2.5,
+          "abs_change": -0.1,
+          "pct_change": -3.85,
+          "overlap": true
+        },
+        "A000338": {
+          "from": 1.3,
+          "to": 1.2,
+          "abs_change": -0.1,
+          "pct_change": -7.69,
+          "overlap": true
+        },
+        "A000339": {
+          "from": 6.8,
+          "to": 3.7,
+          "abs_change": -3.1,
+          "pct_change": -45.59,
+          "overlap": true
+        }
+      },
+      {
+        "pair": "2024-2025",
+        "T001014": {
+          "from": 2.4,
+          "to": 2.5,
+          "abs_change": 0.1,
+          "pct_change": 4.17,
+          "overlap": true
+        },
+        "A000335": {
+          "from": 3.4,
+          "to": 4.0,
+          "abs_change": 0.6,
+          "pct_change": 17.65,
+          "overlap": true
+        },
+        "A000336": {
+          "from": 3.5,
+          "to": 3.6,
+          "abs_change": 0.1,
+          "pct_change": 2.86,
+          "overlap": true
+        },
+        "A000337": {
+          "from": 2.5,
+          "to": 2.3,
+          "abs_change": -0.2,
+          "pct_change": -8.0,
+          "overlap": true
+        },
+        "A000338": {
+          "from": 1.2,
+          "to": 1.2,
+          "abs_change": 0.0,
+          "pct_change": 0.0,
+          "overlap": true
+        },
+        "A000339": {
+          "from": 3.7,
+          "to": 3.9,
+          "abs_change": 0.2,
+          "pct_change": 5.41,
+          "overlap": true
+        }
+      }
+    ],
+    "detail_2024_2025": [
+      {
+        "key": "A000161",
+        "title": "01 Pedagogische beroepen",
+        "v2024": 1.5,
+        "v2025": 2.2,
+        "pct_change": 46.67,
+        "overlap": true
+      },
+      {
+        "key": "A000162",
+        "title": "011 Docenten",
+        "v2024": 1.2,
+        "v2025": 2.1,
+        "pct_change": 75.0,
+        "overlap": true
+      },
+      {
+        "key": "A000163",
+        "title": "0111 Docenten hoger onderwijs en hoog...",
+        "v2024": 0.5,
+        "v2025": 1.7,
+        "pct_change": 240.0,
+        "overlap": true
+      },
+      {
+        "key": "A000164",
+        "title": "0112 Docenten beroepsgerichte vakken ...",
+        "v2024": 0.7,
+        "v2025": 0.8,
+        "pct_change": 14.29,
+        "overlap": true
+      },
+      {
+        "key": "A000165",
+        "title": "0113 Docenten algemene vakken secunda...",
+        "v2024": 1.7,
+        "v2025": 2.0,
+        "pct_change": 17.65,
+        "overlap": true
+      },
+      {
+        "key": "A000166",
+        "title": "0114 Leerkrachten basisonderwijs",
+        "v2024": 1.3,
+        "v2025": 2.8,
+        "pct_change": 115.38,
+        "overlap": false
+      },
+      {
+        "key": "A000167",
+        "title": "0115 Onderwijskundigen en overige doc...",
+        "v2024": 1.2,
+        "v2025": 1.4,
+        "pct_change": 16.67,
+        "overlap": true
+      },
+      {
+        "key": "A000168",
+        "title": "012 Sportinstructeurs",
+        "v2024": 1.5,
+        "v2025": 3.1,
+        "pct_change": 106.67,
+        "overlap": true
+      },
+      {
+        "key": "A000170",
+        "title": "013 Leidsters kinderopvang en onderwi.",
+        "v2024": 2.2,
+        "v2025": 2.6,
+        "pct_change": 18.18,
+        "overlap": true
+      },
+      {
+        "key": "A000171",
+        "title": "0131 Leidsters kinderopvang en onderw...",
+        "v2024": 2.2,
+        "v2025": 2.6,
+        "pct_change": 18.18,
+        "overlap": true
+      },
+      {
+        "key": "A000172",
+        "title": "02 Creatieve en taalkundige beroepen",
+        "v2024": 2.8,
+        "v2025": 2.0,
+        "pct_change": -28.57,
+        "overlap": true
+      },
+      {
+        "key": "A000173",
+        "title": "021 Auteurs en kunstenaars",
+        "v2024": 3.2,
+        "v2025": 1.8,
+        "pct_change": -43.75,
+        "overlap": true
+      },
+      {
+        "key": "A000179",
+        "title": "022 Vakspecialisten op artistiek en c.",
+        "v2024": 2.4,
+        "v2025": 2.1,
+        "pct_change": -12.5,
+        "overlap": true
+      },
+      {
+        "key": "A000182",
+        "title": "03 Commerciële beroepen",
+        "v2024": 1.8,
+        "v2025": 2.0,
+        "pct_change": 11.11,
+        "overlap": true
+      },
+      {
+        "key": "A000183",
+        "title": "031 Adviseurs marketing, public relat.",
+        "v2024": 0.5,
+        "v2025": 0.3,
+        "pct_change": -40.0,
+        "overlap": true
+      },
+      {
+        "key": "A000184",
+        "title": "0311 Adviseurs marketing, public rela...",
+        "v2024": 0.5,
+        "v2025": 0.3,
+        "pct_change": -40.0,
+        "overlap": true
+      },
+      {
+        "key": "A000185",
+        "title": "032 Vertegenwoordigers en inkopers",
+        "v2024": 0.8,
+        "v2025": 1.2,
+        "pct_change": 50.0,
+        "overlap": true
+      },
+      {
+        "key": "A000186",
+        "title": "0321 Vertegenwoordigers en inkopers",
+        "v2024": 0.8,
+        "v2025": 1.2,
+        "pct_change": 50.0,
+        "overlap": true
+      },
+      {
+        "key": "A000187",
+        "title": "033 Verkopers",
+        "v2024": 2.7,
+        "v2025": 3.1,
+        "pct_change": 14.81,
+        "overlap": true
+      },
+      {
+        "key": "A000188",
+        "title": "0331 Winkeliers en teamleiders detail...",
+        "v2024": 3.2,
+        "v2025": 2.4,
+        "pct_change": -25.0,
+        "overlap": true
+      },
+      {
+        "key": "A000189",
+        "title": "0332 Verkoopmedewerkers detailhandel",
+        "v2024": 2.7,
+        "v2025": 3.3,
+        "pct_change": 22.22,
+        "overlap": true
+      },
+      {
+        "key": "A000190",
+        "title": "0333 Kassamedewerkers",
+        "v2024": 3.6,
+        "v2025": 1.0,
+        "pct_change": -72.22,
+        "overlap": true
+      },
+      {
+        "key": "A000191",
+        "title": "0334 Callcentermedewerkers outbound e...",
+        "v2024": 1.9,
+        "v2025": 4.1,
+        "pct_change": 115.79,
+        "overlap": true
+      },
+      {
+        "key": "A000192",
+        "title": "04 Bedrijfseconomische en administrat...",
+        "v2024": 1.2,
+        "v2025": 1.0,
+        "pct_change": -16.67,
+        "overlap": true
+      },
+      {
+        "key": "A000193",
+        "title": "041 Specialisten bedrijfsbeheer en ad.",
+        "v2024": 0.7,
+        "v2025": 0.5,
+        "pct_change": -28.57,
+        "overlap": true
+      },
+      {
+        "key": "A000194",
+        "title": "0411 Accountants",
+        "v2024": 0.5,
+        "v2025": 0.2,
+        "pct_change": -60.0,
+        "overlap": true
+      },
+      {
+        "key": "A000195",
+        "title": "0412 Financieel specialisten en economen",
+        "v2024": 0.3,
+        "v2025": 0.5,
+        "pct_change": 66.67,
+        "overlap": true
+      },
+      {
+        "key": "A000196",
+        "title": "0413 Bedrijfskundigen en organisatiea.",
+        "v2024": 1.2,
+        "v2025": 0.6,
+        "pct_change": -50.0,
+        "overlap": true
+      },
+      {
+        "key": "A000197",
+        "title": "0414 Beleidsadviseurs",
+        "v2024": 0.3,
+        "v2025": 0.3,
+        "pct_change": 0.0,
+        "overlap": true
+      },
+      {
+        "key": "A000198",
+        "title": "0415 Specialisten personeels- en loop.",
+        "v2024": 0.8,
+        "v2025": 1.0,
+        "pct_change": 25.0,
+        "overlap": true
+      },
+      {
+        "key": "A000199",
+        "title": "042 Vakspecialisten bedrijfsbeheer en...",
+        "v2024": 0.9,
+        "v2025": 0.5,
+        "pct_change": -44.44,
+        "overlap": true
+      },
+      {
+        "key": "A000200",
+        "title": "0421 Boekhouders",
+        "v2024": 0.5,
+        "v2025": 0.3,
+        "pct_change": -40.0,
+        "overlap": true
+      },
+      {
+        "key": "A000201",
+        "title": "0422 Zakelijke dienstverleners",
+        "v2024": 1.7,
+        "v2025": 0.6,
+        "pct_change": -64.71,
+        "overlap": true
+      },
+      {
+        "key": "A000202",
+        "title": "0423 Directiesecretaresses",
+        "v2024": 0.8,
+        "v2025": 0.5,
+        "pct_change": -37.5,
+        "overlap": true
+      },
+      {
+        "key": "A000203",
+        "title": "043 Administratief personeel",
+        "v2024": 1.8,
+        "v2025": 1.7,
+        "pct_change": -5.56,
+        "overlap": true
+      },
+      {
+        "key": "A000204",
+        "title": "0431 Administratief medewerkers",
+        "v2024": 1.7,
+        "v2025": 1.5,
+        "pct_change": -11.76,
+        "overlap": true
+      },
+      {
+        "key": "A000205",
+        "title": "0432 Secretaresses",
+        "v2024": 0.5,
+        "v2025": 1.3,
+        "pct_change": 160.0,
+        "overlap": true
+      },
+      {
+        "key": "A000206",
+        "title": "0433 Receptionisten en telefonisten",
+        "v2024": 1.2,
+        "v2025": 1.7,
+        "pct_change": 41.67,
+        "overlap": true
+      },
+      {
+        "key": "A000207",
+        "title": "0434 Boekhoudkundig medewerkers",
+        "v2024": 0.2,
+        "v2025": 0.4,
+        "pct_change": 100.0,
+        "overlap": true
+      },
+      {
+        "key": "A000208",
+        "title": "0435 Transportplanners en logistiek m.",
+        "v2024": 3.3,
+        "v2025": 2.7,
+        "pct_change": -18.18,
+        "overlap": true
+      },
+      {
+        "key": "A000209",
+        "title": "05 Managers",
+        "v2024": 1.4,
+        "v2025": 1.6,
+        "pct_change": 14.29,
+        "overlap": true
+      },
+      {
+        "key": "A000210",
+        "title": "051 Algemeen directeuren",
+        "v2024": 0.3,
+        "v2025": 0.0,
+        "pct_change": -100.0,
+        "overlap": null
+      },
+      {
+        "key": "A000211",
+        "title": "0511 Algemeen directeuren",
+        "v2024": 0.3,
+        "v2025": 0.0,
+        "pct_change": -100.0,
+        "overlap": null
+      },
+      {
+        "key": "A000212",
+        "title": "052 Managers op administratief en com...",
+        "v2024": 1.1,
+        "v2025": 0.9,
+        "pct_change": -18.18,
+        "overlap": true
+      },
+      {
+        "key": "A000213",
+        "title": "0521 Managers zakelijke en administra.",
+        "v2024": 0.9,
+        "v2025": 0.4,
+        "pct_change": -55.56,
+        "overlap": true
+      },
+      {
+        "key": "A000214",
+        "title": "0522 Managers verkoop en marketing",
+        "v2024": 1.3,
+        "v2025": 1.4,
+        "pct_change": 7.69,
+        "overlap": true
+      },
+      {
+        "key": "A000215",
+        "title": "053 Managers productie en gespecialis...",
+        "v2024": 1.2,
+        "v2025": 1.6,
+        "pct_change": 33.33,
+        "overlap": true
+      },
+      {
+        "key": "A000222",
+        "title": "054 Managers horeca, detailhandel en.",
+        "v2024": 2.9,
+        "v2025": 3.7,
+        "pct_change": 27.59,
+        "overlap": true
+      },
+      {
+        "key": "A000228",
+        "title": "06 Openbaar bestuur, veiligheid en ju.",
+        "v2024": 3.0,
+        "v2025": 1.8,
+        "pct_change": -40.0,
+        "overlap": true
+      },
+      {
+        "key": "A000229",
+        "title": "061 Overheidsambtenaren en -bestuurders",
+        "v2024": 1.1,
+        "v2025": 0.5,
+        "pct_change": -54.55,
+        "overlap": true
+      },
+      {
+        "key": "A000230",
+        "title": "0611 Overheidsbestuurders",
+        "v2024": 0.8,
+        "v2025": 0.4,
+        "pct_change": -50.0,
+        "overlap": true
+      },
+      {
+        "key": "A000231",
+        "title": "0612 Overheidsambtenaren",
+        "v2024": 1.3,
+        "v2025": 0.5,
+        "pct_change": -61.54,
+        "overlap": true
+      },
+      {
+        "key": "A000232",
+        "title": "062 Juristen",
+        "v2024": 0.5,
+        "v2025": 0.4,
+        "pct_change": -20.0,
+        "overlap": true
+      },
+      {
+        "key": "A000233",
+        "title": "0621 Juristen",
+        "v2024": 0.5,
+        "v2025": 0.4,
+        "pct_change": -20.0,
+        "overlap": true
+      },
+      {
+        "key": "A000234",
+        "title": "063 Beveiligingswerkers",
+        "v2024": 6.1,
+        "v2025": 4.1,
+        "pct_change": -32.79,
+        "overlap": true
+      },
+      {
+        "key": "A000236",
+        "title": "0632 Politie en brandweer",
+        "v2024": 8.8,
+        "v2025": 5.6,
+        "pct_change": -36.36,
+        "overlap": true
+      },
+      {
+        "key": "A000237",
+        "title": "0633 Beveiligingspersoneel",
+        "v2024": 3.9,
+        "v2025": 3.7,
+        "pct_change": -5.13,
+        "overlap": true
+      },
+      {
+        "key": "A000238",
+        "title": "0634 Militaire beroepen",
+        "v2024": 6.6,
+        "v2025": 4.1,
+        "pct_change": -37.88,
+        "overlap": true
+      },
+      {
+        "key": "A000239",
+        "title": "07 Technische beroepen",
+        "v2024": 3.5,
+        "v2025": 3.8,
+        "pct_change": 8.57,
+        "overlap": true
+      },
+      {
+        "key": "A000240",
+        "title": "071 Ingenieurs en onderzoekers wis.",
+        "v2024": 1.2,
+        "v2025": 1.2,
+        "pct_change": 0.0,
+        "overlap": true
+      },
+      {
+        "key": "A000241",
+        "title": "0711 Biologen en natuurwetenschappers",
+        "v2024": 1.7,
+        "v2025": 0.6,
+        "pct_change": -64.71,
+        "overlap": true
+      },
+      {
+        "key": "A000242",
+        "title": "0712 Ingenieurs (geen elektrotechniek)",
+        "v2024": 1.1,
+        "v2025": 1.8,
+        "pct_change": 63.64,
+        "overlap": true
+      },
+      {
+        "key": "A000243",
+        "title": "0713 Elektrotechnisch ingenieurs",
+        "v2024": 1.8,
+        "v2025": 1.2,
+        "pct_change": -33.33,
+        "overlap": true
+      },
+      {
+        "key": "A000244",
+        "title": "0714 Architecten",
+        "v2024": 1.0,
+        "v2025": 0.3,
+        "pct_change": -70.0,
+        "overlap": true
+      },
+      {
+        "key": "A000245",
+        "title": "072 Vakspecialisten natuur en techniek",
+        "v2024": 2.4,
+        "v2025": 3.5,
+        "pct_change": 45.83,
+        "overlap": true
+      },
+      {
+        "key": "A000246",
+        "title": "0721 Technici bouwkunde en natuur",
+        "v2024": 1.5,
+        "v2025": 2.7,
+        "pct_change": 80.0,
+        "overlap": true
+      },
+      {
+        "key": "A000247",
+        "title": "0722 Productieleiders industrie en bouw",
+        "v2024": 3.4,
+        "v2025": 4.3,
+        "pct_change": 26.47,
+        "overlap": true
+      },
+      {
+        "key": "A000248",
+        "title": "0723 Procesoperators",
+        "v2024": 4.2,
+        "v2025": 5.1,
+        "pct_change": 21.43,
+        "overlap": true
+      },
+      {
+        "key": "A000249",
+        "title": "073 Bouwarbeiders",
+        "v2024": 5.0,
+        "v2025": 5.4,
+        "pct_change": 8.0,
+        "overlap": true
+      },
+      {
+        "key": "A000250",
+        "title": "0731 Bouwarbeiders ruwbouw",
+        "v2024": 4.6,
+        "v2025": 3.2,
+        "pct_change": -30.43,
+        "overlap": true
+      },
+      {
+        "key": "A000251",
+        "title": "0732 Timmerlieden",
+        "v2024": 6.8,
+        "v2025": 4.6,
+        "pct_change": -32.35,
+        "overlap": true
+      },
+      {
+        "key": "A000252",
+        "title": "0733 Bouwarbeiders afbouw",
+        "v2024": 4.0,
+        "v2025": 9.7,
+        "pct_change": 142.5,
+        "overlap": true
+      },
+      {
+        "key": "A000253",
+        "title": "0734 Loodgieters en pijpfitters",
+        "v2024": 2.9,
+        "v2025": 7.1,
+        "pct_change": 144.83,
+        "overlap": true
+      },
+      {
+        "key": "A000254",
+        "title": "0735 Schilders en metaalspuiters",
+        "v2024": 5.5,
+        "v2025": 4.2,
+        "pct_change": -23.64,
+        "overlap": true
+      },
+      {
+        "key": "A000255",
+        "title": "074 Metaalarbeiders, machinemonteurs",
+        "v2024": 5.5,
+        "v2025": 5.6,
+        "pct_change": 1.82,
+        "overlap": true
+      },
+      {
+        "key": "A000256",
+        "title": "0741 Metaalbewerkers en constructiewe.",
+        "v2024": 4.4,
+        "v2025": 5.0,
+        "pct_change": 13.64,
+        "overlap": true
+      },
+      {
+        "key": "A000257",
+        "title": "0742 Lassers en plaatwerkers",
+        "v2024": 4.2,
+        "v2025": 3.8,
+        "pct_change": -9.52,
+        "overlap": true
+      },
+      {
+        "key": "A000258",
+        "title": "0743 Automonteurs",
+        "v2024": 6.4,
+        "v2025": 6.0,
+        "pct_change": -6.25,
+        "overlap": true
+      },
+      {
+        "key": "A000259",
+        "title": "0744 Machinemonteurs",
+        "v2024": 5.6,
+        "v2025": 6.2,
+        "pct_change": 10.71,
+        "overlap": true
+      },
+      {
+        "key": "A000260",
+        "title": "075 Voedselverwerkende beroepen en ov...",
+        "v2024": 3.5,
+        "v2025": 4.4,
+        "pct_change": 25.71,
+        "overlap": true
+      },
+      {
+        "key": "A000266",
+        "title": "076 Elektriciens en elektronicamonteurs",
+        "v2024": 6.8,
+        "v2025": 5.0,
+        "pct_change": -26.47,
+        "overlap": true
+      },
+      {
+        "key": "A000267",
+        "title": "0761 Elektriciens en elektronicamonteurs",
+        "v2024": 6.8,
+        "v2025": 5.0,
+        "pct_change": -26.47,
+        "overlap": true
+      },
+      {
+        "key": "A000268",
+        "title": "077 Productiemachinebedieners en asse...",
+        "v2024": 4.6,
+        "v2025": 6.2,
+        "pct_change": 34.78,
+        "overlap": true
+      },
+      {
+        "key": "A000269",
+        "title": "0771 Productiemachinebedieners",
+        "v2024": 5.0,
+        "v2025": 6.8,
+        "pct_change": 36.0,
+        "overlap": true
+      },
+      {
+        "key": "A000270",
+        "title": "0772 Assemblagemedewerkers",
+        "v2024": 3.1,
+        "v2025": 4.1,
+        "pct_change": 32.26,
+        "overlap": true
+      },
+      {
+        "key": "A000271",
+        "title": "078 Hulpkrachten bouw en industrie",
+        "v2024": 3.6,
+        "v2025": 4.5,
+        "pct_change": 25.0,
+        "overlap": true
+      },
+      {
+        "key": "A000272",
+        "title": "0781 Hulpkrachten bouw en industrie",
+        "v2024": 3.6,
+        "v2025": 4.5,
+        "pct_change": 25.0,
+        "overlap": true
+      },
+      {
+        "key": "A000273",
+        "title": "08 ICT beroepen",
+        "v2024": 0.5,
+        "v2025": 0.6,
+        "pct_change": 20.0,
+        "overlap": true
+      },
+      {
+        "key": "A000274",
+        "title": "081 Specialisten ICT",
+        "v2024": 0.5,
+        "v2025": 0.6,
+        "pct_change": 20.0,
+        "overlap": true
+      },
+      {
+        "key": "A000275",
+        "title": "0811 Software- en applicatieontwikkel.",
+        "v2024": 0.6,
+        "v2025": 0.6,
+        "pct_change": 0.0,
+        "overlap": true
+      },
+      {
+        "key": "A000276",
+        "title": "0812 Databank- en netwerkspecialisten",
+        "v2024": 0.5,
+        "v2025": 0.7,
+        "pct_change": 40.0,
+        "overlap": true
+      },
+      {
+        "key": "A000277",
+        "title": "082 Vakspecialisten ICT",
+        "v2024": 0.4,
+        "v2025": 0.0,
+        "pct_change": -100.0,
+        "overlap": null
+      },
+      {
+        "key": "A000278",
+        "title": "0821 Gebruikersondersteuning ICT",
+        "v2024": 0.1,
+        "v2025": 0.0,
+        "pct_change": -100.0,
+        "overlap": null
+      },
+      {
+        "key": "A000280",
+        "title": "09 Agrarische beroepen",
+        "v2024": 5.6,
+        "v2025": 4.5,
+        "pct_change": -19.64,
+        "overlap": true
+      },
+      {
+        "key": "A000281",
+        "title": "091 Tuinders, akkerbouwers en veetelers",
+        "v2024": 5.9,
+        "v2025": 4.5,
+        "pct_change": -23.73,
+        "overlap": true
+      },
+      {
+        "key": "A000283",
+        "title": "0912 Hoveniers, tuinders en kwekers",
+        "v2024": 5.3,
+        "v2025": 5.2,
+        "pct_change": -1.89,
+        "overlap": true
+      },
+      {
+        "key": "A000287",
+        "title": "10 Zorg en welzijn beroepen",
+        "v2024": 3.3,
+        "v2025": 3.1,
+        "pct_change": -6.06,
+        "overlap": true
+      },
+      {
+        "key": "A000288",
+        "title": "101 Artsen, therapeuten en gespeciali...",
+        "v2024": 2.6,
+        "v2025": 2.7,
+        "pct_change": 3.85,
+        "overlap": true
+      },
+      {
+        "key": "A000289",
+        "title": "1011 Artsen",
+        "v2024": 2.1,
+        "v2025": 3.1,
+        "pct_change": 47.62,
+        "overlap": true
+      },
+      {
+        "key": "A000290",
+        "title": "1012 Gespecialiseerd verpleegkundigen",
+        "v2024": 3.5,
+        "v2025": 3.1,
+        "pct_change": -11.43,
+        "overlap": true
+      },
+      {
+        "key": "A000291",
+        "title": "1013 Fysiotherapeuten",
+        "v2024": 1.4,
+        "v2025": 1.4,
+        "pct_change": 0.0,
+        "overlap": true
+      },
+      {
+        "key": "A000292",
+        "title": "102 Specialisten op maatschappelijk g...",
+        "v2024": 2.4,
+        "v2025": 1.8,
+        "pct_change": -25.0,
+        "overlap": true
+      },
+      {
+        "key": "A000293",
+        "title": "1021 Maatschappelijk werkers",
+        "v2024": 2.9,
+        "v2025": 2.4,
+        "pct_change": -17.24,
+        "overlap": true
+      },
+      {
+        "key": "A000294",
+        "title": "1022 Psychologen en sociologen",
+        "v2024": 1.7,
+        "v2025": 1.0,
+        "pct_change": -41.18,
+        "overlap": true
+      },
+      {
+        "key": "A000295",
+        "title": "103 Vakspecialisten gezondheidszorg",
+        "v2024": 3.0,
+        "v2025": 2.0,
+        "pct_change": -33.33,
+        "overlap": true
+      },
+      {
+        "key": "A000296",
+        "title": "1031 Laboranten",
+        "v2024": 1.7,
+        "v2025": 1.9,
+        "pct_change": 11.76,
+        "overlap": true
+      },
+      {
+        "key": "A000297",
+        "title": "1032 Apothekersassistenten",
+        "v2024": 1.7,
+        "v2025": 2.7,
+        "pct_change": 58.82,
+        "overlap": true
+      },
+      {
+        "key": "A000298",
+        "title": "1033 Verpleegkundigen (mbo)",
+        "v2024": 3.9,
+        "v2025": 2.5,
+        "pct_change": -35.9,
+        "overlap": true
+      },
+      {
+        "key": "A000299",
+        "title": "1034 Medisch praktijkassistenten",
+        "v2024": 3.1,
+        "v2025": 2.2,
+        "pct_change": -29.03,
+        "overlap": true
+      },
+      {
+        "key": "A000300",
+        "title": "1035 Medisch vakspecialisten",
+        "v2024": 3.1,
+        "v2025": 0.9,
+        "pct_change": -70.97,
+        "overlap": true
+      },
+      {
+        "key": "A000301",
+        "title": "104 Sociaal werkers, groeps- en woonb...",
+        "v2024": 4.7,
+        "v2025": 5.2,
+        "pct_change": 10.64,
+        "overlap": true
+      },
+      {
+        "key": "A000302",
+        "title": "1041 Sociaal werkers, groeps- en woon.",
+        "v2024": 4.7,
+        "v2025": 5.2,
+        "pct_change": 10.64,
+        "overlap": true
+      },
+      {
+        "key": "A000303",
+        "title": "105 Verzorgenden",
+        "v2024": 3.6,
+        "v2025": 3.5,
+        "pct_change": -2.78,
+        "overlap": true
+      },
+      {
+        "key": "A000304",
+        "title": "1051 Verzorgenden",
+        "v2024": 3.6,
+        "v2025": 3.5,
+        "pct_change": -2.78,
+        "overlap": true
+      },
+      {
+        "key": "A000305",
+        "title": "11 Dienstverlenende beroepen",
+        "v2024": 4.0,
+        "v2025": 4.2,
+        "pct_change": 5.0,
+        "overlap": true
+      },
+      {
+        "key": "A000306",
+        "title": "111 Medewerkers persoonlijke dienstve...",
+        "v2024": 4.8,
+        "v2025": 4.4,
+        "pct_change": -8.33,
+        "overlap": true
+      },
+      {
+        "key": "A000307",
+        "title": "1111 Reisbegeleiders",
+        "v2024": 5.7,
+        "v2025": 4.4,
+        "pct_change": -22.81,
+        "overlap": true
+      },
+      {
+        "key": "A000308",
+        "title": "1112 Koks",
+        "v2024": 9.4,
+        "v2025": 8.2,
+        "pct_change": -12.77,
+        "overlap": true
+      },
+      {
+        "key": "A000309",
+        "title": "1113 Kelners en barpersoneel",
+        "v2024": 4.1,
+        "v2025": 3.2,
+        "pct_change": -21.95,
+        "overlap": true
+      },
+      {
+        "key": "A000310",
+        "title": "1114 Kappers en schoonheidsspecialisten",
+        "v2024": 2.7,
+        "v2025": 0.8,
+        "pct_change": -70.37,
+        "overlap": true
+      },
+      {
+        "key": "A000311",
+        "title": "1115 Conciërges en teamleiders schoon.",
+        "v2024": 3.1,
+        "v2025": 5.0,
+        "pct_change": 61.29,
+        "overlap": true
+      },
+      {
+        "key": "A000312",
+        "title": "1116 Verleners van overige persoonlij.",
+        "v2024": 4.8,
+        "v2025": 9.3,
+        "pct_change": 93.75,
+        "overlap": true
+      },
+      {
+        "key": "A000313",
+        "title": "112 Schoonmakers en keukenhulpen",
+        "v2024": 2.7,
+        "v2025": 3.8,
+        "pct_change": 40.74,
+        "overlap": true
+      },
+      {
+        "key": "A000314",
+        "title": "1121 Schoonmakers",
+        "v2024": 2.1,
+        "v2025": 3.0,
+        "pct_change": 42.86,
+        "overlap": true
+      },
+      {
+        "key": "A000315",
+        "title": "1122 Keukenhulpen",
+        "v2024": 4.4,
+        "v2025": 6.3,
+        "pct_change": 43.18,
+        "overlap": true
+      },
+      {
+        "key": "A000316",
+        "title": "12 Transport en logistiek beroepen",
+        "v2024": 4.0,
+        "v2025": 4.7,
+        "pct_change": 17.5,
+        "overlap": true
+      },
+      {
+        "key": "A000317",
+        "title": "121 Bestuurders voertuigen en bediene...",
+        "v2024": 4.3,
+        "v2025": 5.4,
+        "pct_change": 25.58,
+        "overlap": true
+      },
+      {
+        "key": "A000318",
+        "title": "1211 Dekofficieren en piloten",
+        "v2024": 7.1,
+        "v2025": 4.8,
+        "pct_change": -32.39,
+        "overlap": true
+      },
+      {
+        "key": "A000319",
+        "title": "1212 Chauffeurs auto's, taxi's en bes.",
+        "v2024": 3.6,
+        "v2025": 6.4,
+        "pct_change": 77.78,
+        "overlap": true
+      },
+      {
+        "key": "A000320",
+        "title": "1213 Buschauffeurs en trambestuurders",
+        "v2024": 2.9,
+        "v2025": 2.6,
+        "pct_change": -10.34,
+        "overlap": true
+      },
+      {
+        "key": "A000321",
+        "title": "1214 Vrachtwagenchauffeurs",
+        "v2024": 4.9,
+        "v2025": 5.7,
+        "pct_change": 16.33,
+        "overlap": true
+      },
+      {
+        "key": "A000322",
+        "title": "1215 Bedieners mobiele machines",
+        "v2024": 3.9,
+        "v2025": 5.1,
+        "pct_change": 30.77,
+        "overlap": true
+      },
+      {
+        "key": "A000323",
+        "title": "122 Hulpkrachten transport en logistiek",
+        "v2024": 3.7,
+        "v2025": 4.1,
+        "pct_change": 10.81,
+        "overlap": true
+      },
+      {
+        "key": "A000324",
+        "title": "1221 Laders, lossers en vakkenvullers",
+        "v2024": 3.6,
+        "v2025": 3.6,
+        "pct_change": 0.0,
+        "overlap": true
+      },
+      {
+        "key": "A000325",
+        "title": "1222 Vuilnisophalers en dagbladenbezo.",
+        "v2024": 4.9,
+        "v2025": 9.1,
+        "pct_change": 85.71,
+        "overlap": true
+      },
+      {
+        "key": "A000326",
+        "title": "13 Beroepsklasse overig",
+        "v2024": 3.7,
+        "v2025": 3.5,
+        "pct_change": -5.41,
+        "overlap": true
+      },
+      {
+        "key": "A000327",
+        "title": "131 Beroepssegment overig",
+        "v2024": 3.7,
+        "v2025": 3.5,
+        "pct_change": -5.41,
+        "overlap": true
+      },
+      {
+        "key": "A000328",
+        "title": "1311 Beroepsgroep overig",
+        "v2024": 3.7,
+        "v2025": 3.5,
+        "pct_change": -5.41,
+        "overlap": true
+      }
+    ],
+    "summary": {
+      "n_detailed_total": 144,
+      "n_comparable_2425": 138,
+      "n_overlap_2425": 133,
+      "n_nonoverlap_2425": 1,
+      "top_increases_2425": [
+        {
+          "key": "A000163",
+          "title": "0111 Docenten hoger onderwijs en hoog...",
+          "v2024": 0.5,
+          "v2025": 1.7,
+          "pct_change": 240.0,
+          "overlap": true
+        },
+        {
+          "key": "A000205",
+          "title": "0432 Secretaresses",
+          "v2024": 0.5,
+          "v2025": 1.3,
+          "pct_change": 160.0,
+          "overlap": true
+        },
+        {
+          "key": "A000253",
+          "title": "0734 Loodgieters en pijpfitters",
+          "v2024": 2.9,
+          "v2025": 7.1,
+          "pct_change": 144.83,
+          "overlap": true
+        },
+        {
+          "key": "A000252",
+          "title": "0733 Bouwarbeiders afbouw",
+          "v2024": 4.0,
+          "v2025": 9.7,
+          "pct_change": 142.5,
+          "overlap": true
+        },
+        {
+          "key": "A000191",
+          "title": "0334 Callcentermedewerkers outbound e...",
+          "v2024": 1.9,
+          "v2025": 4.1,
+          "pct_change": 115.79,
+          "overlap": true
+        }
+      ],
+      "top_decreases_2425": [
+        {
+          "key": "A000210",
+          "title": "051 Algemeen directeuren",
+          "v2024": 0.3,
+          "v2025": 0.0,
+          "pct_change": -100.0,
+          "overlap": null
+        },
+        {
+          "key": "A000211",
+          "title": "0511 Algemeen directeuren",
+          "v2024": 0.3,
+          "v2025": 0.0,
+          "pct_change": -100.0,
+          "overlap": null
+        },
+        {
+          "key": "A000277",
+          "title": "082 Vakspecialisten ICT",
+          "v2024": 0.4,
+          "v2025": 0.0,
+          "pct_change": -100.0,
+          "overlap": null
+        },
+        {
+          "key": "A000278",
+          "title": "0821 Gebruikersondersteuning ICT",
+          "v2024": 0.1,
+          "v2025": 0.0,
+          "pct_change": -100.0,
+          "overlap": null
+        },
+        {
+          "key": "A000190",
+          "title": "0333 Kassamedewerkers",
+          "v2024": 3.6,
+          "v2025": 1.0,
+          "pct_change": -72.22,
+          "overlap": true
+        }
+      ]
+    },
+    "level_titles": {
+      "T001014": "Totaal",
+      "A000335": "Beroepsniveau 1 (ISCO 2008)",
+      "A000336": "Beroepsniveau 2 (ISCO 2008)",
+      "A000337": "Beroepsniveau 3 (ISCO 2008)",
+      "A000338": "Beroepsniveau 4 (ISCO 2008)",
+      "A000339": "Beroepsniveau onbekend (ISCO 2008)"
+    }
+  },
+  "demographics": {
+    "sex": {
+      "total": {
+        "value": [
+          3.4,
+          3.0,
+          3.0,
+          3.4,
+          3.1,
+          3.3,
+          2.5,
+          2.6,
+          2.6,
+          2.7,
+          2.4,
+          2.5
+        ],
+        "lo": [
+          3.2,
+          2.8,
+          2.8,
+          3.2,
+          3.0,
+          3.1,
+          2.4,
+          2.4,
+          2.5,
+          2.5,
+          2.3,
+          2.4
+        ],
+        "hi": [
+          3.7,
+          3.2,
+          3.1,
+          3.5,
+          3.3,
+          3.4,
+          2.7,
+          2.8,
+          2.7,
+          2.8,
+          2.6,
+          2.7
+        ]
+      },
+      "men": {
+        "value": [
+          3.9,
+          3.4,
+          3.3,
+          3.9,
+          3.4,
+          3.8,
+          2.8,
+          3.0,
+          3.0,
+          2.9,
+          2.7,
+          2.8
+        ],
+        "lo": [
+          3.6,
+          3.2,
+          3.1,
+          3.6,
+          3.2,
+          3.6,
+          2.6,
+          2.7,
+          2.8,
+          2.7,
+          2.5,
+          2.6
+        ],
+        "hi": [
+          4.3,
+          3.7,
+          3.6,
+          4.1,
+          3.7,
+          4.1,
+          3.0,
+          3.2,
+          3.2,
+          3.1,
+          2.9,
+          3.0
+        ]
+      },
+      "women": {
+        "value": [
+          2.9,
+          2.6,
+          2.6,
+          2.8,
+          2.8,
+          2.7,
+          2.2,
+          2.2,
+          2.2,
+          2.5,
+          2.2,
+          2.2
+        ],
+        "lo": [
+          2.6,
+          2.4,
+          2.4,
+          2.6,
+          2.6,
+          2.5,
+          2.0,
+          2.0,
+          2.0,
+          2.3,
+          2.0,
+          2.0
+        ],
+        "hi": [
+          3.2,
+          2.8,
+          2.8,
+          3.0,
+          3.0,
+          2.9,
+          2.4,
+          2.4,
+          2.4,
+          2.7,
+          2.4,
+          2.4
+        ]
+      }
+    },
+    "age": {
+      "53050": {
+        "title": "15 tot 25 jaar",
+        "value": [
+          4.4,
+          3.9,
+          4.0,
+          4.5,
+          3.8,
+          4.0,
+          3.2,
+          3.2,
+          3.2,
+          3.7,
+          2.9,
+          3.7
+        ],
+        "lo": [
+          3.8,
+          3.5,
+          3.5,
+          4.0,
+          3.4,
+          3.6,
+          2.8,
+          2.7,
+          2.8,
+          3.3,
+          2.6,
+          3.2
+        ],
+        "hi": [
+          5.1,
+          4.5,
+          4.5,
+          5.1,
+          4.3,
+          4.5,
+          3.7,
+          3.7,
+          3.7,
+          4.2,
+          3.4,
+          4.1
+        ]
+      },
+      "53500": {
+        "title": "25 tot 35 jaar",
+        "value": [
+          3.5,
+          3.4,
+          3.4,
+          3.6,
+          3.3,
+          3.2,
+          2.7,
+          3.1,
+          2.5,
+          2.8,
+          2.4,
+          2.6
+        ],
+        "lo": [
+          3.0,
+          2.9,
+          3.0,
+          3.2,
+          2.9,
+          2.9,
+          2.4,
+          2.7,
+          2.2,
+          2.5,
+          2.1,
+          2.3
+        ],
+        "hi": [
+          4.0,
+          3.8,
+          3.8,
+          4.1,
+          3.7,
+          3.7,
+          3.1,
+          3.5,
+          2.9,
+          3.1,
+          2.8,
+          2.9
+        ]
+      },
+      "53700": {
+        "title": "35 tot 45 jaar",
+        "value": [
+          3.2,
+          2.6,
+          2.7,
+          3.2,
+          2.8,
+          2.9,
+          2.3,
+          1.9,
+          2.4,
+          2.1,
+          2.4,
+          2.3
+        ],
+        "lo": [
+          2.8,
+          2.3,
+          2.3,
+          2.8,
+          2.5,
+          2.6,
+          2.0,
+          1.6,
+          2.1,
+          1.8,
+          2.1,
+          2.0
+        ],
+        "hi": [
+          3.7,
+          3.0,
+          3.1,
+          3.7,
+          3.1,
+          3.3,
+          2.6,
+          2.2,
+          2.7,
+          2.4,
+          2.7,
+          2.7
+        ]
+      },
+      "53800": {
+        "title": "45 tot 55 jaar",
+        "value": [
+          3.4,
+          2.8,
+          2.5,
+          2.8,
+          3.1,
+          3.0,
+          2.3,
+          2.5,
+          2.5,
+          2.4,
+          2.2,
+          2.0
+        ],
+        "lo": [
+          3.0,
+          2.4,
+          2.3,
+          2.5,
+          2.8,
+          2.7,
+          2.1,
+          2.2,
+          2.2,
+          2.1,
+          1.9,
+          1.8
+        ],
+        "hi": [
+          3.8,
+          3.1,
+          2.9,
+          3.2,
+          3.4,
+          3.4,
+          2.6,
+          2.8,
+          2.8,
+          2.8,
+          2.5,
+          2.3
+        ]
+      },
+      "53900": {
+        "title": "55 tot 65 jaar",
+        "value": [
+          3.0,
+          2.9,
+          2.7,
+          3.1,
+          2.9,
+          3.5,
+          2.4,
+          2.6,
+          2.7,
+          2.7,
+          2.5,
+          2.4
+        ],
+        "lo": [
+          2.7,
+          2.6,
+          2.4,
+          2.8,
+          2.6,
+          3.2,
+          2.1,
+          2.3,
+          2.4,
+          2.4,
+          2.2,
+          2.1
+        ],
+        "hi": [
+          3.4,
+          3.3,
+          3.1,
+          3.5,
+          3.2,
+          3.8,
+          2.7,
+          3.0,
+          3.0,
+          3.0,
+          2.8,
+          2.7
+        ]
+      },
+      "53925": {
+        "title": "65 tot 75 jaar",
+        "value": [
+          2.3,
+          0.2,
+          1.2,
+          1.6,
+          1.6,
+          1.9,
+          1.4,
+          1.3,
+          1.8,
+          2.1,
+          1.7,
+          1.9
+        ],
+        "lo": [
+          1.2,
+          0.0,
+          0.6,
+          0.9,
+          1.0,
+          1.3,
+          0.9,
+          0.8,
+          1.3,
+          1.6,
+          1.3,
+          1.4
+        ],
+        "hi": [
+          4.3,
+          1.2,
+          2.1,
+          2.7,
+          2.6,
+          2.7,
+          2.1,
+          2.0,
+          2.4,
+          2.8,
+          2.3,
+          2.5
+        ]
+      }
+    },
+    "worker_characteristics": {
+      "A051735": {
+        "title": "Herkomst: geboren in Nederland",
+        "value": [
+          3.4,
+          3.0,
+          2.9,
+          3.3,
+          3.1,
+          3.2,
+          2.4,
+          2.4,
+          2.5,
+          2.5,
+          2.2,
+          2.3
+        ],
+        "lo": [
+          3.2,
+          2.8,
+          2.7,
+          3.1,
+          2.9,
+          3.0,
+          2.3,
+          2.3,
+          2.3,
+          2.3,
+          2.1,
+          2.2
+        ],
+        "hi": [
+          3.7,
+          3.2,
+          3.1,
+          3.5,
+          3.2,
+          3.4,
+          2.6,
+          2.6,
+          2.6,
+          2.6,
+          2.4,
+          2.5
+        ]
+      },
+      "A051736": {
+        "title": "Herkomst: geboren buiten Nederland",
+        "value": [
+          3.5,
+          3.3,
+          3.4,
+          3.9,
+          3.5,
+          3.7,
+          3.3,
+          3.7,
+          3.3,
+          3.9,
+          3.6,
+          3.6
+        ],
+        "lo": [
+          2.9,
+          2.7,
+          2.8,
+          3.2,
+          3.0,
+          3.1,
+          2.8,
+          3.1,
+          2.8,
+          3.4,
+          3.2,
+          3.2
+        ],
+        "hi": [
+          4.3,
+          3.9,
+          4.0,
+          4.6,
+          4.1,
+          4.2,
+          3.9,
+          4.3,
+          3.8,
+          4.5,
+          4.2,
+          4.2
+        ]
+      },
+      "A051760": {
+        "title": "Herkomst: geb. in NL, ouders in NL",
+        "value": [
+          3.4,
+          3.0,
+          2.9,
+          3.3,
+          3.0,
+          3.2,
+          2.4,
+          2.4,
+          2.4,
+          2.4,
+          2.2,
+          2.2
+        ],
+        "lo": [
+          3.2,
+          2.8,
+          2.7,
+          3.1,
+          2.9,
+          3.0,
+          2.3,
+          2.2,
+          2.2,
+          2.3,
+          2.1,
+          2.1
+        ],
+        "hi": [
+          3.7,
+          3.2,
+          3.1,
+          3.5,
+          3.2,
+          3.4,
+          2.6,
+          2.5,
+          2.5,
+          2.6,
+          2.3,
+          2.4
+        ]
+      },
+      "A051761": {
+        "title": "Herkomst: geb. in NL, ouder(s) in Europa",
+        "value": [
+          2.9,
+          3.1,
+          2.8,
+          3.8,
+          3.7,
+          3.2,
+          2.7,
+          3.6,
+          2.0,
+          2.2,
+          2.6,
+          2.2
+        ],
+        "lo": [
+          1.9,
+          2.2,
+          1.9,
+          2.7,
+          2.7,
+          2.3,
+          1.9,
+          2.6,
+          1.4,
+          1.5,
+          1.8,
+          1.5
+        ],
+        "hi": [
+          4.3,
+          4.5,
+          4.1,
+          5.4,
+          5.0,
+          4.4,
+          3.9,
+          5.0,
+          2.9,
+          3.3,
+          3.6,
+          3.3
+        ]
+      },
+      "A051762": {
+        "title": "Herkomst: geb. NL, ouder(s) buit. Europa",
+        "value": [
+          3.8,
+          2.9,
+          2.9,
+          3.1,
+          3.4,
+          3.2,
+          2.4,
+          2.7,
+          3.6,
+          3.2,
+          2.3,
+          2.9
+        ],
+        "lo": [
+          2.8,
+          2.3,
+          2.2,
+          2.4,
+          2.7,
+          2.6,
+          1.9,
+          2.0,
+          2.9,
+          2.6,
+          1.8,
+          2.3
+        ],
+        "hi": [
+          5.1,
+          3.9,
+          3.7,
+          4.0,
+          4.1,
+          4.0,
+          3.0,
+          3.5,
+          4.4,
+          3.9,
+          2.9,
+          3.7
+        ]
+      },
+      "A051763": {
+        "title": "Herkomst: geboren in Europa (excl. NL)",
+        "value": [
+          3.0,
+          3.6,
+          2.5,
+          3.8,
+          3.5,
+          3.8,
+          3.8,
+          3.6,
+          2.8,
+          4.2,
+          3.9,
+          4.1
+        ],
+        "lo": [
+          2.1,
+          2.7,
+          1.7,
+          2.8,
+          2.7,
+          2.9,
+          2.9,
+          2.7,
+          2.2,
+          3.5,
+          3.2,
+          3.4
+        ],
+        "hi": [
+          4.4,
+          5.0,
+          3.6,
+          5.2,
+          4.7,
+          4.9,
+          4.9,
+          4.8,
+          3.6,
+          5.1,
+          4.7,
+          4.9
+        ]
+      },
+      "A051764": {
+        "title": "Herkomst: geboren buiten Europa",
+        "value": [
+          3.8,
+          3.0,
+          3.8,
+          3.9,
+          3.5,
+          3.6,
+          3.0,
+          3.7,
+          3.6,
+          3.7,
+          3.5,
+          3.3
+        ],
+        "lo": [
+          3.0,
+          2.4,
+          3.1,
+          3.1,
+          2.9,
+          3.0,
+          2.4,
+          3.1,
+          3.0,
+          3.1,
+          2.9,
+          2.8
+        ],
+        "hi": [
+          4.8,
+          3.9,
+          4.7,
+          4.8,
+          4.2,
+          4.3,
+          3.6,
+          4.6,
+          4.3,
+          4.4,
+          4.2,
+          4.0
+        ]
+      },
+      "1012600": {
+        "title": "Herkomstland: Nederland",
+        "value": [
+          3.4,
+          3.0,
+          2.9,
+          3.3,
+          3.0,
+          3.2,
+          2.4,
+          2.4,
+          2.4,
+          2.4,
+          2.2,
+          2.2
+        ],
+        "lo": [
+          3.2,
+          2.8,
+          2.7,
+          3.1,
+          2.9,
+          3.0,
+          2.3,
+          2.2,
+          2.2,
+          2.3,
+          2.1,
+          2.1
+        ],
+        "hi": [
+          3.7,
+          3.2,
+          3.1,
+          3.5,
+          3.2,
+          3.4,
+          2.6,
+          2.5,
+          2.5,
+          2.6,
+          2.3,
+          2.4
+        ]
+      },
+      "H007933": {
+        "title": "Herkomstland: Europa (excl. Nederland)",
+        "value": [
+          3.0,
+          3.4,
+          2.6,
+          3.8,
+          3.6,
+          3.6,
+          3.4,
+          3.6,
+          2.5,
+          3.6,
+          3.5,
+          3.6
+        ],
+        "lo": [
+          2.2,
+          2.7,
+          2.0,
+          3.0,
+          2.9,
+          2.9,
+          2.8,
+          2.9,
+          2.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        "hi": [
+          3.9,
+          4.4,
+          3.4,
+          4.8,
+          4.5,
+          4.4,
+          4.3,
+          4.5,
+          3.2,
+          4.3,
+          4.2,
+          4.2
+        ]
+      },
+      "H008859": {
+        "title": "Herkomstland: buiten Europa",
+        "value": [
+          3.8,
+          3.0,
+          3.4,
+          3.5,
+          3.4,
+          3.4,
+          2.7,
+          3.2,
+          3.6,
+          3.5,
+          2.9,
+          3.1
+        ],
+        "lo": [
+          3.1,
+          2.5,
+          2.9,
+          3.0,
+          3.0,
+          3.0,
+          2.3,
+          2.7,
+          3.1,
+          3.0,
+          2.5,
+          2.7
+        ],
+        "hi": [
+          4.6,
+          3.6,
+          4.0,
+          4.1,
+          3.9,
+          3.9,
+          3.1,
+          3.8,
+          4.1,
+          4.0,
+          3.4,
+          3.6
+        ]
+      },
+      "2021209": {
+        "title": "Arbeidsduur: deeltijd",
+        "value": [
+          3.3,
+          3.0,
+          2.9,
+          3.1,
+          3.1,
+          3.1,
+          2.5,
+          2.6,
+          2.6,
+          2.7,
+          2.5,
+          2.6
+        ],
+        "lo": [
+          3.0,
+          2.7,
+          2.7,
+          2.8,
+          2.9,
+          2.9,
+          2.3,
+          2.4,
+          2.4,
+          2.5,
+          2.3,
+          2.4
+        ],
+        "hi": [
+          3.6,
+          3.2,
+          3.2,
+          3.3,
+          3.3,
+          3.3,
+          2.7,
+          2.9,
+          2.8,
+          2.9,
+          2.7,
+          2.8
+        ]
+      },
+      "2021211": {
+        "title": "Arbeidsduur: minder dan 20 uur per week",
+        "value": [
+          2.9,
+          2.9,
+          2.9,
+          3.1,
+          3.0,
+          2.9,
+          2.5,
+          2.4,
+          2.6,
+          2.8,
+          2.2,
+          2.7
+        ],
+        "lo": [
+          2.5,
+          2.5,
+          2.6,
+          2.7,
+          2.7,
+          2.6,
+          2.2,
+          2.0,
+          2.2,
+          2.5,
+          1.9,
+          2.3
+        ],
+        "hi": [
+          3.4,
+          3.3,
+          3.3,
+          3.5,
+          3.4,
+          3.2,
+          2.8,
+          2.8,
+          3.0,
+          3.3,
+          2.5,
+          3.1
+        ]
+      },
+      "2021230": {
+        "title": "Arbeidsduur: 20 tot 35 uur per week",
+        "value": [
+          3.5,
+          3.0,
+          2.9,
+          3.1,
+          3.1,
+          3.2,
+          2.5,
+          2.8,
+          2.6,
+          2.7,
+          2.6,
+          2.5
+        ],
+        "lo": [
+          3.2,
+          2.7,
+          2.6,
+          2.8,
+          2.8,
+          2.9,
+          2.2,
+          2.5,
+          2.3,
+          2.4,
+          2.4,
+          2.3
+        ],
+        "hi": [
+          3.9,
+          3.3,
+          3.3,
+          3.5,
+          3.4,
+          3.5,
+          2.8,
+          3.1,
+          2.8,
+          2.9,
+          2.9,
+          2.8
+        ]
+      },
+      "2021240": {
+        "title": "Arbeidsduur: voltijd",
+        "value": [
+          3.6,
+          3.1,
+          3.0,
+          3.6,
+          3.1,
+          3.5,
+          2.6,
+          2.5,
+          2.6,
+          2.7,
+          2.4,
+          2.4
+        ],
+        "lo": [
+          3.3,
+          2.8,
+          2.7,
+          3.4,
+          2.9,
+          3.2,
+          2.3,
+          2.3,
+          2.4,
+          2.5,
+          2.2,
+          2.2
+        ],
+        "hi": [
+          3.9,
+          3.3,
+          3.2,
+          3.9,
+          3.4,
+          3.7,
+          2.8,
+          2.8,
+          2.8,
+          2.9,
+          2.6,
+          2.7
+        ]
+      }
+    }
+  },
+  "absence_4day": {
+    "annual": [
+      {
+        "year": 2014,
+        "total": 88.0,
+        "total_lo": 80.0,
+        "total_hi": 96.0,
+        "g2_sum": null,
+        "g2_n": 0,
+        "g2_ncat": 12,
+        "g3_sum": 90.0,
+        "g3_n": 9,
+        "g3_ncat": 9,
+        "g4_sum": 88.0,
+        "g4_n": 8,
+        "g4_ncat": 8,
+        "g5_sum": 102.0,
+        "g5_n": 6,
+        "g5_ncat": 6,
+        "g6_sum": null,
+        "g6_n": 0,
+        "g6_ncat": 9,
+        "g7_sum": 89.0,
+        "g7_n": 8,
+        "g7_ncat": 8
+      },
+      {
+        "year": 2015,
+        "total": 73.0,
+        "total_lo": 66.0,
+        "total_hi": 80.0,
+        "g2_sum": null,
+        "g2_n": 0,
+        "g2_ncat": 12,
+        "g3_sum": 72.0,
+        "g3_n": 9,
+        "g3_ncat": 9,
+        "g4_sum": 72.0,
+        "g4_n": 8,
+        "g4_ncat": 8,
+        "g5_sum": 82.0,
+        "g5_n": 6,
+        "g5_ncat": 6,
+        "g6_sum": null,
+        "g6_n": 0,
+        "g6_ncat": 9,
+        "g7_sum": 72.0,
+        "g7_n": 8,
+        "g7_ncat": 8
+      },
+      {
+        "year": 2016,
+        "total": 81.0,
+        "total_lo": 74.0,
+        "total_hi": 89.0,
+        "g2_sum": null,
+        "g2_n": 0,
+        "g2_ncat": 12,
+        "g3_sum": 82.0,
+        "g3_n": 9,
+        "g3_ncat": 9,
+        "g4_sum": 81.0,
+        "g4_n": 8,
+        "g4_ncat": 8,
+        "g5_sum": 90.0,
+        "g5_n": 6,
+        "g5_ncat": 6,
+        "g6_sum": null,
+        "g6_n": 0,
+        "g6_ncat": 9,
+        "g7_sum": 82.0,
+        "g7_n": 8,
+        "g7_ncat": 8
+      },
+      {
+        "year": 2017,
+        "total": 93.0,
+        "total_lo": 86.0,
+        "total_hi": 102.0,
+        "g2_sum": 93.0,
+        "g2_n": 12,
+        "g2_ncat": 12,
+        "g3_sum": 94.0,
+        "g3_n": 9,
+        "g3_ncat": 9,
+        "g4_sum": 94.0,
+        "g4_n": 8,
+        "g4_ncat": 8,
+        "g5_sum": 103.0,
+        "g5_n": 6,
+        "g5_ncat": 6,
+        "g6_sum": null,
+        "g6_n": 0,
+        "g6_ncat": 9,
+        "g7_sum": 93.0,
+        "g7_n": 8,
+        "g7_ncat": 8
+      },
+      {
+        "year": 2018,
+        "total": 91.0,
+        "total_lo": 85.0,
+        "total_hi": 98.0,
+        "g2_sum": 91.0,
+        "g2_n": 12,
+        "g2_ncat": 12,
+        "g3_sum": 92.0,
+        "g3_n": 9,
+        "g3_ncat": 9,
+        "g4_sum": 92.0,
+        "g4_n": 8,
+        "g4_ncat": 8,
+        "g5_sum": 100.0,
+        "g5_n": 6,
+        "g5_ncat": 6,
+        "g6_sum": null,
+        "g6_n": 0,
+        "g6_ncat": 9,
+        "g7_sum": 90.0,
+        "g7_n": 8,
+        "g7_ncat": 8
+      },
+      {
+        "year": 2019,
+        "total": 93.0,
+        "total_lo": 86.0,
+        "total_hi": 100.0,
+        "g2_sum": 92.0,
+        "g2_n": 12,
+        "g2_ncat": 12,
+        "g3_sum": 92.0,
+        "g3_n": 9,
+        "g3_ncat": 9,
+        "g4_sum": 92.0,
+        "g4_n": 8,
+        "g4_ncat": 8,
+        "g5_sum": 102.0,
+        "g5_n": 6,
+        "g5_ncat": 6,
+        "g6_sum": null,
+        "g6_n": 0,
+        "g6_ncat": 9,
+        "g7_sum": 93.0,
+        "g7_n": 8,
+        "g7_ncat": 8
+      },
+      {
+        "year": 2020,
+        "total": 77.0,
+        "total_lo": 71.0,
+        "total_hi": 83.0,
+        "g2_sum": 76.0,
+        "g2_n": 12,
+        "g2_ncat": 12,
+        "g3_sum": 76.0,
+        "g3_n": 9,
+        "g3_ncat": 9,
+        "g4_sum": 77.0,
+        "g4_n": 8,
+        "g4_ncat": 8,
+        "g5_sum": 86.0,
+        "g5_n": 6,
+        "g5_ncat": 6,
+        "g6_sum": null,
+        "g6_n": 0,
+        "g6_ncat": 9,
+        "g7_sum": 77.0,
+        "g7_n": 8,
+        "g7_ncat": 8
+      },
+      {
+        "year": 2021,
+        "total": 82.0,
+        "total_lo": 76.0,
+        "total_hi": 90.0,
+        "g2_sum": 83.0,
+        "g2_n": 12,
+        "g2_ncat": 12,
+        "g3_sum": 83.0,
+        "g3_n": 9,
+        "g3_ncat": 9,
+        "g4_sum": 83.0,
+        "g4_n": 8,
+        "g4_ncat": 8,
+        "g5_sum": 92.0,
+        "g5_n": 6,
+        "g5_ncat": 6,
+        "g6_sum": null,
+        "g6_n": 0,
+        "g6_ncat": 9,
+        "g7_sum": 82.0,
+        "g7_n": 8,
+        "g7_ncat": 8
+      },
+      {
+        "year": 2022,
+        "total": 85.0,
+        "total_lo": 78.0,
+        "total_hi": 92.0,
+        "g2_sum": 83.0,
+        "g2_n": 12,
+        "g2_ncat": 12,
+        "g3_sum": 84.0,
+        "g3_n": 9,
+        "g3_ncat": 9,
+        "g4_sum": 85.0,
+        "g4_n": 8,
+        "g4_ncat": 8,
+        "g5_sum": 96.0,
+        "g5_n": 6,
+        "g5_ncat": 6,
+        "g6_sum": null,
+        "g6_n": 0,
+        "g6_ncat": 9,
+        "g7_sum": 84.0,
+        "g7_n": 8,
+        "g7_ncat": 8
+      },
+      {
+        "year": 2023,
+        "total": 85.0,
+        "total_lo": 78.0,
+        "total_hi": 92.0,
+        "g2_sum": 85.0,
+        "g2_n": 12,
+        "g2_ncat": 12,
+        "g3_sum": 84.0,
+        "g3_n": 9,
+        "g3_ncat": 9,
+        "g4_sum": 85.0,
+        "g4_n": 8,
+        "g4_ncat": 8,
+        "g5_sum": null,
+        "g5_n": 0,
+        "g5_ncat": 6,
+        "g6_sum": 131.0,
+        "g6_n": 9,
+        "g6_ncat": 9,
+        "g7_sum": 85.0,
+        "g7_n": 8,
+        "g7_ncat": 8
+      },
+      {
+        "year": 2024,
+        "total": 85.0,
+        "total_lo": 79.0,
+        "total_hi": 92.0,
+        "g2_sum": 85.0,
+        "g2_n": 12,
+        "g2_ncat": 12,
+        "g3_sum": 85.0,
+        "g3_n": 9,
+        "g3_ncat": 9,
+        "g4_sum": 86.0,
+        "g4_n": 8,
+        "g4_ncat": 8,
+        "g5_sum": null,
+        "g5_n": 0,
+        "g5_ncat": 6,
+        "g6_sum": 125.0,
+        "g6_n": 9,
+        "g6_ncat": 9,
+        "g7_sum": 85.0,
+        "g7_n": 8,
+        "g7_ncat": 8
+      }
+    ],
+    "changes": [
+      {
+        "pair": "2014-2015",
+        "abs_change": -15.0,
+        "pct_change": -17.05,
+        "overlap": true
+      },
+      {
+        "pair": "2014-2024",
+        "abs_change": -3.0,
+        "pct_change": -3.41,
+        "overlap": true
+      },
+      {
+        "pair": "2019-2020",
+        "abs_change": -16.0,
+        "pct_change": -17.2,
+        "overlap": false
+      },
+      {
+        "pair": "2020-2021",
+        "abs_change": 5.0,
+        "pct_change": 6.49,
+        "overlap": true
+      },
+      {
+        "pair": "2021-2022",
+        "abs_change": 3.0,
+        "pct_change": 3.66,
+        "overlap": true
+      },
+      {
+        "pair": "2022-2023",
+        "abs_change": 0.0,
+        "pct_change": 0.0,
+        "overlap": true
+      },
+      {
+        "pair": "2023-2024",
+        "abs_change": 0.0,
+        "pct_change": 0.0,
+        "overlap": true
+      }
+    ],
+    "breakdown_2024": [
+      {
+        "gid": 2,
+        "key": "A044310",
+        "title": "Oorzaak: ergens aan gesneden of gestoten",
+        "value_2024": 6.0
+      },
+      {
+        "gid": 2,
+        "key": "A044311",
+        "title": "Oorzaak: door een voorwerp geraakt",
+        "value_2024": 6.0
+      },
+      {
+        "gid": 2,
+        "key": "A044312",
+        "title": "Oorzaak: een beknelling",
+        "value_2024": 4.0
+      },
+      {
+        "gid": 2,
+        "key": "A044313",
+        "title": "Oorzaak: val van hoogte",
+        "value_2024": 5.0
+      },
+      {
+        "gid": 2,
+        "key": "A044314",
+        "title": "Oorzaak: uitglijden, struikelen of  val",
+        "value_2024": 12.0
+      },
+      {
+        "gid": 2,
+        "key": "A044315",
+        "title": "Oorzaak: bedreigd, gebeten, geschopt",
+        "value_2024": 3.0
+      },
+      {
+        "gid": 2,
+        "key": "A044316",
+        "title": "Oorzaak: stroom, hitte, kou, lawaai...",
+        "value_2024": 1.0
+      },
+      {
+        "gid": 2,
+        "key": "A044317",
+        "title": "Oorzaak: fysieke overbelasting",
+        "value_2024": 12.0
+      },
+      {
+        "gid": 2,
+        "key": "A044318",
+        "title": "Oorzaak: psychische overbelasting",
+        "value_2024": 22.0
+      },
+      {
+        "gid": 2,
+        "key": "A044319",
+        "title": "Oorzaak: verkeersongeval op openbare weg",
+        "value_2024": 4.0
+      },
+      {
+        "gid": 2,
+        "key": "A044320",
+        "title": "Oorzaak: anders",
+        "value_2024": 9.0
+      },
+      {
+        "gid": 2,
+        "key": "A044321",
+        "title": "Oorzaak: onbekend",
+        "value_2024": 1.0
+      },
+      {
+        "gid": 3,
+        "key": "A044323",
+        "title": "Verwonding: hoofd",
+        "value_2024": 8.0
+      },
+      {
+        "gid": 3,
+        "key": "A044324",
+        "title": "Verwonding: hals en nekwervels",
+        "value_2024": 1.0
+      },
+      {
+        "gid": 3,
+        "key": "A044325",
+        "title": "Verwonding: rug en rugwervels",
+        "value_2024": 8.0
+      },
+      {
+        "gid": 3,
+        "key": "A044326",
+        "title": "Verwonding: romp en organen",
+        "value_2024": 3.0
+      },
+      {
+        "gid": 3,
+        "key": "A044327",
+        "title": "Verwonding: bovenste ledematen",
+        "value_2024": 19.0
+      },
+      {
+        "gid": 3,
+        "key": "A044328",
+        "title": "Verwonding: onderste ledematen",
+        "value_2024": 17.0
+      },
+      {
+        "gid": 3,
+        "key": "A044329",
+        "title": "Verwonding: gehele lichaam, div. plekken",
+        "value_2024": 3.0
+      },
+      {
+        "gid": 3,
+        "key": "A044330",
+        "title": "Verwonding: anders",
+        "value_2024": 3.0
+      },
+      {
+        "gid": 3,
+        "key": "A044331",
+        "title": "Verwonding: onbekend",
+        "value_2024": 23.0
+      },
+      {
+        "gid": 4,
+        "key": "A044333",
+        "title": "Soort letsel: wonden en opp. Letsels",
+        "value_2024": 8.0
+      },
+      {
+        "gid": 4,
+        "key": "A044334",
+        "title": "Soort letsel: botbreuken",
+        "value_2024": 8.0
+      },
+      {
+        "gid": 4,
+        "key": "A044335",
+        "title": "Soort letsel: ontwrichting, verstuiking",
+        "value_2024": 25.0
+      },
+      {
+        "gid": 4,
+        "key": "A044336",
+        "title": "Soort letsel: hersenschudding, inwendig",
+        "value_2024": 4.0
+      },
+      {
+        "gid": 4,
+        "key": "A044337",
+        "title": "Soort letsel: ander lichamelijk letsel",
+        "value_2024": 3.0
+      },
+      {
+        "gid": 4,
+        "key": "A044338",
+        "title": "Soort letsel: psychische schade",
+        "value_2024": 26.0
+      },
+      {
+        "gid": 4,
+        "key": "A044339",
+        "title": "Soort letsel: onderscheid niet te maken",
+        "value_2024": 10.0
+      },
+      {
+        "gid": 4,
+        "key": "A044340",
+        "title": "Soort letsel: onbekend",
+        "value_2024": 2.0
+      },
+      {
+        "gid": 6,
+        "key": "A052998",
+        "title": "Hulp: op het werk",
+        "value_2024": 13.0
+      },
+      {
+        "gid": 6,
+        "key": "A052999",
+        "title": "Hulp: huisarts of praktijkondersteuner",
+        "value_2024": 37.0
+      },
+      {
+        "gid": 6,
+        "key": "A053000",
+        "title": "Hulp: (spoedeisende) 1e hulp ziekenhuis",
+        "value_2024": 16.0
+      },
+      {
+        "gid": 6,
+        "key": "A053001",
+        "title": "Hulp: zieken. of klin. niet overnacht",
+        "value_2024": 10.0
+      },
+      {
+        "gid": 6,
+        "key": "A053002",
+        "title": "Hulp: zkh of kl., min. 1 overnachting",
+        "value_2024": 4.0
+      },
+      {
+        "gid": 6,
+        "key": "A053003",
+        "title": "Hulp: fysiotherapeut",
+        "value_2024": 15.0
+      },
+      {
+        "gid": 6,
+        "key": "A053004",
+        "title": "Hulp: coach, psycholoog of ggz-hulpverl.",
+        "value_2024": 15.0
+      },
+      {
+        "gid": 6,
+        "key": "A053005",
+        "title": "Hulp: ergens anders",
+        "value_2024": 4.0
+      },
+      {
+        "gid": 6,
+        "key": "A053006",
+        "title": "Hulp: geen hulp gehad",
+        "value_2024": 11.0
+      },
+      {
+        "gid": 7,
+        "key": "A044349",
+        "title": "Verzuimduur: 4, 5 of 6 dagen",
+        "value_2024": 16.0
+      },
+      {
+        "gid": 7,
+        "key": "A044350",
+        "title": "Verzuimduur: 1 tot 2 weken",
+        "value_2024": 12.0
+      },
+      {
+        "gid": 7,
+        "key": "A044351",
+        "title": "Verzuimduur: 2 tot 3 weken",
+        "value_2024": 12.0
+      },
+      {
+        "gid": 7,
+        "key": "A044352",
+        "title": "Verzuimduur: 3 weken tot 1 maand",
+        "value_2024": 7.0
+      },
+      {
+        "gid": 7,
+        "key": "A044353",
+        "title": "Verzuimduur: 1 tot 3 maanden",
+        "value_2024": 17.0
+      },
+      {
+        "gid": 7,
+        "key": "A044354",
+        "title": "Verzuimduur: 3 tot 6 maanden",
+        "value_2024": 11.0
+      },
+      {
+        "gid": 7,
+        "key": "A044355",
+        "title": "Verzuimduur: 6 maanden of langer",
+        "value_2024": 9.0
+      },
+      {
+        "gid": 7,
+        "key": "A044356",
+        "title": "Verzuimduur: onbekend",
+        "value_2024": 1.0
+      }
+    ],
+    "help_scheme": {
+      "2014": {
+        "A_nonmissing": 6,
+        "B_nonmissing": 0,
+        "A_sum": 102.0,
+        "B_sum": 0
+      },
+      "2015": {
+        "A_nonmissing": 6,
+        "B_nonmissing": 0,
+        "A_sum": 82.0,
+        "B_sum": 0
+      },
+      "2016": {
+        "A_nonmissing": 6,
+        "B_nonmissing": 0,
+        "A_sum": 90.0,
+        "B_sum": 0
+      },
+      "2017": {
+        "A_nonmissing": 6,
+        "B_nonmissing": 0,
+        "A_sum": 103.0,
+        "B_sum": 0
+      },
+      "2018": {
+        "A_nonmissing": 6,
+        "B_nonmissing": 0,
+        "A_sum": 100.0,
+        "B_sum": 0
+      },
+      "2019": {
+        "A_nonmissing": 6,
+        "B_nonmissing": 0,
+        "A_sum": 102.0,
+        "B_sum": 0
+      },
+      "2020": {
+        "A_nonmissing": 6,
+        "B_nonmissing": 0,
+        "A_sum": 86.0,
+        "B_sum": 0
+      },
+      "2021": {
+        "A_nonmissing": 6,
+        "B_nonmissing": 0,
+        "A_sum": 92.0,
+        "B_sum": 0
+      },
+      "2022": {
+        "A_nonmissing": 6,
+        "B_nonmissing": 0,
+        "A_sum": 96.0,
+        "B_sum": 0
+      },
+      "2023": {
+        "A_nonmissing": 0,
+        "B_nonmissing": 9,
+        "A_sum": 0,
+        "B_sum": 131.0
+      },
+      "2024": {
+        "A_nonmissing": 0,
+        "B_nonmissing": 9,
+        "A_sum": 0,
+        "B_sum": 125.0
+      }
+    },
+    "group_categories": {
+      "1": [
+        "T001380"
+      ],
+      "2": [
+        "A044310",
+        "A044311",
+        "A044312",
+        "A044313",
+        "A044314",
+        "A044315",
+        "A044316",
+        "A044317",
+        "A044318",
+        "A044319",
+        "A044320",
+        "A044321"
+      ],
+      "3": [
+        "A044323",
+        "A044324",
+        "A044325",
+        "A044326",
+        "A044327",
+        "A044328",
+        "A044329",
+        "A044330",
+        "A044331"
+      ],
+      "4": [
+        "A044333",
+        "A044334",
+        "A044335",
+        "A044336",
+        "A044337",
+        "A044338",
+        "A044339",
+        "A044340"
+      ],
+      "5": [
+        "A044342",
+        "A044343",
+        "A044344",
+        "A044345",
+        "A044346",
+        "A044347"
+      ],
+      "6": [
+        "A052998",
+        "A052999",
+        "A053000",
+        "A053001",
+        "A053002",
+        "A053003",
+        "A053004",
+        "A053005",
+        "A053006"
+      ],
+      "7": [
+        "A044349",
+        "A044350",
+        "A044351",
+        "A044352",
+        "A044353",
+        "A044354",
+        "A044355",
+        "A044356"
+      ]
+    }
+  },
+  "absence_4day_firm": {
+    "annual_total": [
+      {
+        "year": 2014,
+        "total": 88.0
+      },
+      {
+        "year": 2015,
+        "total": 73.0
+      },
+      {
+        "year": 2016,
+        "total": 81.0
+      },
+      {
+        "year": 2017,
+        "total": 93.0
+      },
+      {
+        "year": 2018,
+        "total": 91.0
+      },
+      {
+        "year": 2019,
+        "total": 93.0
+      },
+      {
+        "year": 2020,
+        "total": 77.0
+      },
+      {
+        "year": 2021,
+        "total": 82.0
+      },
+      {
+        "year": 2022,
+        "total": 85.0
+      },
+      {
+        "year": 2023,
+        "total": 85.0
+      },
+      {
+        "year": 2024,
+        "total": 85.0
+      }
+    ],
+    "size_2024": [
+      {
+        "key": "WN19044",
+        "title": "Bedrijfsgrootte: 1 tot 10 werknemers",
+        "value_2024": 8.0
+      },
+      {
+        "key": "WN19052",
+        "title": "Bedrijfsgrootte: 10 tot 50 werknemers",
+        "value_2024": 27.0
+      },
+      {
+        "key": "WN19057",
+        "title": "Bedrijfsgrootte: 50 tot 250 werknemers",
+        "value_2024": 21.0
+      },
+      {
+        "key": "WN19067",
+        "title": "Bedrijfsgrootte: 250 tot 500 werknemers",
+        "value_2024": 8.0
+      },
+      {
+        "key": "WN19069",
+        "title": "Bedrijfsgrootte: 500 werknemers of meer",
+        "value_2024": 21.0
+      },
+      {
+        "key": "WN99999",
+        "title": "Bedrijfsgrootte: aantal onbekend",
+        "value_2024": 0.0
+      }
+    ],
+    "size_sum_2024": 85.0,
+    "industry_2024": [
+      {
+        "key": "301000",
+        "title": "A Landbouw, bosbouw en visserij",
+        "value_2024": 2.0
+      },
+      {
+        "key": "305700",
+        "title": "B Delfstoffenwinning",
+        "value_2024": 0.0
+      },
+      {
+        "key": "307500",
+        "title": "C Industrie",
+        "value_2024": 9.0
+      },
+      {
+        "key": "346600",
+        "title": "D Energievoorziening",
+        "value_2024": 0.0
+      },
+      {
+        "key": "348000",
+        "title": "E Waterbedrijven en afvalbeheer",
+        "value_2024": 1.0
+      },
+      {
+        "key": "350000",
+        "title": "F Bouwnijverheid",
+        "value_2024": 5.0
+      },
+      {
+        "key": "354200",
+        "title": "G Handel",
+        "value_2024": 16.0
+      },
+      {
+        "key": "383100",
+        "title": "H Vervoer en opslag",
+        "value_2024": 8.0
+      },
+      {
+        "key": "389100",
+        "title": "I Horeca",
+        "value_2024": 5.0
+      },
+      {
+        "key": "391600",
+        "title": "J Informatie en communicatie",
+        "value_2024": 2.0
+      },
+      {
+        "key": "396300",
+        "title": "K Financiële dienstverlening",
+        "value_2024": 0.0
+      },
+      {
+        "key": "402000",
+        "title": "L Verhuur en handel van onroerend goed",
+        "value_2024": 0.0
+      },
+      {
+        "key": "403300",
+        "title": "M Specialistische zakelijke diensten",
+        "value_2024": 2.0
+      },
+      {
+        "key": "410200",
+        "title": "N Verhuur en overige zakelijke diensten",
+        "value_2024": 7.0
+      },
+      {
+        "key": "417400",
+        "title": "O Openbaar bestuur en overheidsdiensten",
+        "value_2024": 5.0
+      },
+      {
+        "key": "419000",
+        "title": "P Onderwijs",
+        "value_2024": 3.0
+      },
+      {
+        "key": "422400",
+        "title": "Q Gezondheids- en welzijnszorg",
+        "value_2024": 16.0
+      },
+      {
+        "key": "428100",
+        "title": "R Cultuur, sport en recreatie",
+        "value_2024": 1.0
+      },
+      {
+        "key": "435500",
+        "title": "S Overige dienstverlening",
+        "value_2024": 1.0
+      },
+      {
+        "key": "440000",
+        "title": "T Huishoudens",
+        "value_2024": 0.0
+      },
+      {
+        "key": "440900",
+        "title": "U Extraterritoriale organisaties",
+        "value_2024": null
+      }
+    ],
+    "industry_sum_2024": 83.0,
+    "corrected_cells": {
+      "Huishoudens_2020": null,
+      "Huishoudens_2021": 0.0,
+      "Extraterritoriale_2021": null,
+      "Extraterritoriale_2022": null,
+      "Extraterritoriale_2023": null,
+      "Extraterritoriale_2024": null
+    }
+  },
+  "self_employed": {
+    "annual": [
+      {
+        "year": 2015,
+        "total": 2.1,
+        "no_absence": 0.9,
+        "one_day_plus": 1.2,
+        "four_day_plus": 0.8,
+        "physical": 1.6,
+        "mental": 0.2,
+        "undistinguished": 0.2,
+        "unknown_injury": 0.1,
+        "total_lo": 1.7,
+        "total_hi": 2.6,
+        "component_sum_absence": 2.1,
+        "component_sum_injury": 2.1
+      },
+      {
+        "year": 2017,
+        "total": 2.1,
+        "no_absence": 0.9,
+        "one_day_plus": 1.2,
+        "four_day_plus": 0.7,
+        "physical": 1.7,
+        "mental": 0.1,
+        "undistinguished": 0.2,
+        "unknown_injury": 0.0,
+        "total_lo": 1.7,
+        "total_hi": 2.6,
+        "component_sum_absence": 2.1,
+        "component_sum_injury": 2.0
+      },
+      {
+        "year": 2019,
+        "total": 2.1,
+        "no_absence": 0.8,
+        "one_day_plus": 1.3,
+        "four_day_plus": 0.9,
+        "physical": null,
+        "mental": null,
+        "undistinguished": null,
+        "unknown_injury": null,
+        "total_lo": 1.7,
+        "total_hi": 2.5,
+        "component_sum_absence": 2.1,
+        "component_sum_injury": null
+      },
+      {
+        "year": 2021,
+        "total": 1.8,
+        "no_absence": 0.8,
+        "one_day_plus": 1.1,
+        "four_day_plus": 0.7,
+        "physical": null,
+        "mental": null,
+        "undistinguished": null,
+        "unknown_injury": null,
+        "total_lo": 1.5,
+        "total_hi": 2.2,
+        "component_sum_absence": 1.9,
+        "component_sum_injury": null
+      },
+      {
+        "year": 2023,
+        "total": 1.9,
+        "no_absence": 1.1,
+        "one_day_plus": 0.9,
+        "four_day_plus": 0.7,
+        "physical": null,
+        "mental": null,
+        "undistinguished": null,
+        "unknown_injury": null,
+        "total_lo": 1.6,
+        "total_hi": 2.4,
+        "component_sum_absence": 2.0,
+        "component_sum_injury": null
+      },
+      {
+        "year": 2025,
+        "total": 2.2,
+        "no_absence": 0.8,
+        "one_day_plus": 1.2,
+        "four_day_plus": 0.8,
+        "physical": null,
+        "mental": null,
+        "undistinguished": null,
+        "unknown_injury": null,
+        "total_lo": 1.8,
+        "total_hi": 2.7,
+        "component_sum_absence": 2.0,
+        "component_sum_injury": null
+      }
+    ],
+    "changes": [
+      {
+        "pair": "2015-2025",
+        "abs_change": 0.1,
+        "pct_change": 4.76,
+        "overlap": true
+      },
+      {
+        "pair": "2015-2023",
+        "abs_change": -0.2,
+        "pct_change": -9.52,
+        "overlap": true
+      },
+      {
+        "pair": "2021-2023",
+        "abs_change": 0.1,
+        "pct_change": 5.56,
+        "overlap": true
+      },
+      {
+        "pair": "2023-2025",
+        "abs_change": 0.3,
+        "pct_change": 15.79,
+        "overlap": true
+      }
+    ],
+    "sex": {
+      "total": {
+        "value": [
+          2.1,
+          2.1,
+          2.1,
+          1.8,
+          1.9,
+          2.2
+        ]
+      },
+      "men": {
+        "value": [
+          2.8,
+          2.5,
+          2.4,
+          2.2,
+          2.3,
+          2.6
+        ]
+      },
+      "women": {
+        "value": [
+          0.8,
+          1.3,
+          1.4,
+          1.2,
+          1.4,
+          1.6
+        ]
+      }
+    },
+    "age": {
+      "53050": {
+        "title": "15 tot 25 jaar",
+        "value": [
+          null,
+          null,
+          null,
+          4.3,
+          4.5,
+          null
+        ]
+      },
+      "53500": {
+        "title": "25 tot 35 jaar",
+        "value": [
+          1.6,
+          3.4,
+          2.6,
+          2.1,
+          2.1,
+          3.5
+        ]
+      },
+      "53700": {
+        "title": "35 tot 45 jaar",
+        "value": [
+          2.4,
+          2.2,
+          2.3,
+          1.6,
+          1.4,
+          1.9
+        ]
+      },
+      "53800": {
+        "title": "45 tot 55 jaar",
+        "value": [
+          2.1,
+          2.1,
+          2.0,
+          2.2,
+          1.6,
+          2.3
+        ]
+      },
+      "53900": {
+        "title": "55 tot 65 jaar",
+        "value": [
+          2.6,
+          1.4,
+          1.8,
+          1.2,
+          2.4,
+          2.2
+        ]
+      },
+      "80200": {
+        "title": "65 jaar of ouder",
+        "value": [
+          1.0,
+          1.2,
+          1.3,
+          1.6,
+          1.7,
+          0.8
+        ]
+      }
+    },
+    "type": {
+      "2021390": {
+        "title": "Zelfstandig ondernemer (totaal)",
+        "value": [
+          2.1,
+          2.1,
+          2.1,
+          1.8,
+          1.9,
+          2.2
+        ],
+        "lo": [
+          1.7,
+          1.7,
+          1.7,
+          1.5,
+          1.6,
+          1.8
+        ],
+        "hi": [
+          2.6,
+          2.6,
+          2.5,
+          2.2,
+          2.4,
+          2.7
+        ]
+      },
+      "2021391": {
+        "title": "Zelfstandig ondernemer zonder personeel",
+        "value": [
+          2.2,
+          2.2,
+          2.1,
+          1.9,
+          2.0,
+          2.3
+        ],
+        "lo": [
+          1.7,
+          1.7,
+          1.7,
+          1.6,
+          1.6,
+          1.8
+        ],
+        "hi": [
+          2.8,
+          2.7,
+          2.6,
+          2.4,
+          2.4,
+          2.8
+        ]
+      },
+      "2000001": {
+        "title": "Zelfstandig ondernemer z.p.-eigen arbeid",
+        "value": [
+          1.9,
+          2.0,
+          2.0,
+          1.9,
+          1.8,
+          2.3
+        ],
+        "lo": [
+          1.4,
+          1.5,
+          1.5,
+          1.5,
+          1.4,
+          1.8
+        ],
+        "hi": [
+          2.6,
+          2.6,
+          2.6,
+          2.4,
+          2.3,
+          2.9
+        ]
+      },
+      "2000002": {
+        "title": "Zelfstandig ondernemer z.p.-producten",
+        "value": [
+          3.0,
+          2.7,
+          2.5,
+          2.1,
+          2.7,
+          2.2
+        ],
+        "lo": [
+          2.0,
+          1.8,
+          1.6,
+          1.5,
+          1.9,
+          1.4
+        ],
+        "hi": [
+          4.4,
+          4.1,
+          3.7,
+          3.1,
+          3.9,
+          3.6
+        ]
+      },
+      "2021392": {
+        "title": "Zelfstandig ondernemer met personeel",
+        "value": [
+          1.7,
+          1.6,
+          1.9,
+          1.3,
+          1.8,
+          2.0
+        ],
+        "lo": [
+          1.0,
+          1.0,
+          1.2,
+          0.8,
+          1.2,
+          1.2
+        ],
+        "hi": [
+          2.9,
+          2.4,
+          3.0,
+          2.1,
+          2.9,
+          3.4
+        ]
+      }
+    }
+  },
+  "cross_table_totals": {
+    "2014": {
+      "values": {
+        "83158NED": 3.4,
+        "84433NED": 3.4,
+        "83052NED": 3.4,
+        "85568NED": 3.4
+      },
+      "all_equal": true
+    },
+    "2015": {
+      "values": {
+        "83158NED": 3.0,
+        "84433NED": 3.0,
+        "83052NED": 3.0,
+        "85568NED": 3.0
+      },
+      "all_equal": true
+    },
+    "2016": {
+      "values": {
+        "83158NED": 3.0,
+        "84433NED": 3.0,
+        "83052NED": 3.0,
+        "85568NED": 3.0
+      },
+      "all_equal": true
+    },
+    "2017": {
+      "values": {
+        "83158NED": 3.4,
+        "84433NED": 3.4,
+        "83052NED": 3.4,
+        "85568NED": 3.4
+      },
+      "all_equal": true
+    },
+    "2018": {
+      "values": {
+        "83158NED": 3.1,
+        "84433NED": 3.1,
+        "83052NED": 3.1,
+        "85568NED": 3.1
+      },
+      "all_equal": true
+    },
+    "2019": {
+      "values": {
+        "83158NED": 3.3,
+        "84433NED": 3.3,
+        "83052NED": 3.3,
+        "85568NED": 3.3
+      },
+      "all_equal": true
+    },
+    "2020": {
+      "values": {
+        "83158NED": 2.5,
+        "84433NED": 2.5,
+        "83052NED": 2.5,
+        "85568NED": 2.5
+      },
+      "all_equal": true
+    },
+    "2021": {
+      "values": {
+        "83158NED": 2.6,
+        "84433NED": 2.6,
+        "83052NED": 2.6,
+        "85568NED": 2.6
+      },
+      "all_equal": true
+    },
+    "2022": {
+      "values": {
+        "83158NED": 2.6,
+        "84433NED": 2.6,
+        "83052NED": 2.6,
+        "85568NED": 2.6
+      },
+      "all_equal": true
+    },
+    "2023": {
+      "values": {
+        "83158NED": 2.7,
+        "84433NED": 2.7,
+        "83052NED": 2.7,
+        "85568NED": 2.7
+      },
+      "all_equal": true
+    },
+    "2024": {
+      "values": {
+        "83158NED": 2.4,
+        "84433NED": 2.4,
+        "83052NED": 2.4,
+        "85568NED": 2.4
+      },
+      "all_equal": true
+    },
+    "2025": {
+      "values": {
+        "83158NED": 2.5,
+        "84433NED": 2.5,
+        "83052NED": 2.5,
+        "85568NED": 2.5
+      },
+      "all_equal": true
+    }
+  },
+  "metadata": {
+    "83158NED": {
+      "title": "Arbeidsongevallen werknemers; bedrijfstak",
+      "period": "2014-2025",
+      "modified": "2026-04-15T06:30:00",
+      "frequency": "Perjaar",
+      "short_description": "\nDeze tabel bevat gegevens over arbeidsongevallen van de Nederlandse werknemer van 15 tot 75 jaar, naar bedrijfstakken (SBI 2008). In de tabel worden cijfers gepresenteerd over het aandeel werknemers met een arbeidsongeval in de afgelopen 12 maanden en het soort letsel dat werknemers daarbij hebben opgelopen. Het gaat daarbij zowel om arbeidsongevallen die leiden tot arbeidsverzuim als om arbeidsongevallen zonder verzuim op het werk.\n\nSinds 2015 is de meting van arbeidsongevallen verbeterd. Er is een extra controle uitgevoerd om te bepalen of het arbeidsongeval in de afgelopen 12 maanden heeft plaats gevonden. Hierdoor valt het aandeel werknemers met een arbeidsongeval vanaf 2015 iets lager uit. \n\nVanaf het verslagjaar 2022 verschilt de wijze waarop gegevens voor de NEA zijn verzameld en verwerkt op enkele punten van eerdere verslagjaren. Daardoor zijn de cijfers vanaf 2022 mogelijk niet in alle gevallen vergelijkbaar met de cijfers tot en met 2021. Meer informatie is beschikbaar in de onderzoeksbeschrijving van de NEA 2022 (zie paragraaf 4).\n\nAlle cijfers zijn gebaseerd op ten minste 100 waarnemingen.\n\nGegevens beschikbaar vanaf: 2014.\n\nStatus van de cijfers:\nCijfers in deze tabel zijn definitief.\n\nWijzigingen per 15 april 2026:\nDe jaarcijfers over 2025 zijn toegevoegd. \n\nWanneer komen er nieuwe cijfers?\nUiterlijk in mei verschijnen de cijfers over het voorafgaande jaar.\n",
+      "sha256_short_description": "94659aaea4f615448f7c80bdc8f224bf0554ec9e4bd9282e2bc4ad377e1f3c12"
+    },
+    "84433NED": {
+      "title": "Arbeidsongevallen werknemers; beroep",
+      "period": "2014-2025",
+      "modified": "2026-04-15T06:30:00",
+      "frequency": "Perjaar",
+      "short_description": "\nDeze tabel bevat gegevens over arbeidsongevallen van de Nederlandse werknemer van 15 tot 75 jaar, naar beroepsniveau en beroepsrichting. In de tabel worden cijfers gepresenteerd over het aandeel werknemers met een arbeidsongeval in de afgelopen 12 maanden en het soort letsel dat werknemers daarbij hebben opgelopen. Het gaat daarbij zowel om arbeidsongevallen die leiden tot arbeidsverzuim als om arbeidsongevallen zonder verzuim op het werk.\n\nSinds 2015 is de meting van arbeidsongevallen verbeterd. Er is een extra controle uitgevoerd om te bepalen of het arbeidsongeval in de afgelopen 12 maanden heeft plaats gevonden. Hierdoor valt het aandeel werknemers met een arbeidsongeval vanaf 2015 iets lager uit. \n\nVanaf het verslagjaar 2022 verschilt de wijze waarop gegevens voor de NEA zijn verzameld en verwerkt op enkele punten van eerdere verslagjaren. Daardoor zijn de cijfers vanaf 2022 mogelijk niet in alle gevallen vergelijkbaar met de cijfers tot en met 2021. Meer informatie is beschikbaar in de onderzoeksbeschrijving van de NEA 2022 (zie paragraaf 4). \n\nAlle cijfers zijn gebaseerd op ten minste 100 waarnemingen.\n\nGegevens beschikbaar vanaf: 2014.\n\nStatus van de cijfers:\nCijfers in deze tabel zijn definitief.\n\nWijzigingen per 15 april 2026:\nDe jaarcijfers over 2025 zijn toegevoegd. \n\nWijzigingen per 10 december 2025:\nDe cijfers naar beroep zijn voor 2024 gecorrigeerd. Deze cijfers waren in de vorige versie van deze tabel gebaseerd op een onvolledig bestand waarin nog niet alle beroepen getypeerd waren.\n\nWanneer komen er nieuwe cijfers? \nIn mei verschijnen de cijfers over het voorafgaande jaar.\n",
+      "sha256_short_description": "2a578815b81841daaf478124edbc47c159894bc170d7c630fce53caf22502d39"
+    },
+    "83052NED": {
+      "title": "Arbeidsongevallen werknemers; geslacht en leeftijd",
+      "period": "2014-2025",
+      "modified": "2026-04-15T06:30:00",
+      "frequency": "Perjaar",
+      "short_description": "\nDeze tabel bevat gegevens over arbeidsongevallen van de Nederlandse werknemer van 15 tot 75 jaar, naar leeftijd en geslacht. In de tabel worden cijfers gepresenteerd over het aandeel werknemers met een arbeidsongeval in de afgelopen 12 maanden, en het soort letsel dat werknemers daarbij hebben opgelopen. Het gaat daarbij zowel om arbeidsongevallen die leiden tot arbeidsverzuim als om arbeidsongevallen zonder verzuim op het werk.\n\nSinds 2015 is de meting van arbeidsongevallen verbeterd. Er is een extra controle uitgevoerd om te bepalen of het arbeidsongeval in de afgelopen 12 maanden heeft plaats gevonden. Hierdoor valt het aandeel werknemers met een arbeidsongeval vanaf 2015 iets lager uit. \n\nVanaf het verslagjaar 2022 verschilt de wijze waarop gegevens voor de NEA zijn verzameld en verwerkt op enkele punten van eerdere verslagjaren. Daardoor zijn de cijfers vanaf 2022 mogelijk niet in alle gevallen vergelijkbaar met de cijfers tot en met 2021. Meer informatie is beschikbaar in de onderzoeksbeschrijving van de NEA 2022 (zie paragraaf 4). \n\nAlle cijfers zijn gebaseerd op ten minste 100 waarnemingen.\n\nGegevens beschikbaar vanaf: 2014.\n\nStatus van de cijfers:\nCijfers in deze tabel zijn definitief.\n\nWijzigingen per 15 april 2026:\nDe jaarcijfers over 2025 zijn toegevoegd. \n\nWanneer komen er nieuwe cijfers?\nUiterlijk in mei verschijnen de cijfers over het voorafgaande jaar.\n",
+      "sha256_short_description": "1d140720ee8f8971714badbcadd9c57bdeeca538effb704b05d77817417d6ece"
+    },
+    "85568NED": {
+      "title": "Arbeidsongevallen werknemers; herkomst en arbeidsduur",
+      "period": "2014-2025",
+      "modified": "2026-04-15T06:30:00",
+      "frequency": "Perjaar",
+      "short_description": "\nDeze tabel bevat gegevens over arbeidsongevallen van de Nederlandse werknemer van 15 tot 75 jaar, naar herkomst en arbeidsduur. In de tabel worden cijfers gepresenteerd over het aandeel werknemers met een arbeidsongeval in de afgelopen 12 maanden, en het soort letsel dat werknemers daarbij hebben opgelopen. Het gaat daarbij zowel om arbeidsongevallen die leiden tot arbeidsverzuim als om arbeidsongevallen zonder verzuim op het werk. \n\nSinds 2015 is de meting van arbeidsongevallen verbeterd. Er is een extra controle uitgevoerd om te bepalen of het arbeidsongeval in de afgelopen 12 maanden heeft plaats gevonden. Hierdoor valt het aandeel werknemers met een arbeidsongeval vanaf 2015 iets lager uit. \n\nVanaf het verslagjaar 2022 verschilt de wijze waarop gegevens voor de NEA zijn verzameld en verwerkt op enkele punten van eerdere verslagjaren. Daardoor zijn de cijfers vanaf 2022 mogelijk niet in alle gevallen vergelijkbaar met de cijfers tot en met 2021. Meer informatie is beschikbaar in de onderzoeksbeschrijving van de NEA 2022 (zie paragraaf 4). \n\nAlle cijfers zijn gebaseerd op ten minste 100 waarnemingen.\n\nGegevens beschikbaar vanaf: 2014.\n\nStatus van de cijfers:\nCijfers in deze tabel zijn definitief. \n\nWijzigingen per 15 april 2026:\nDe jaarcijfers over 2025 zijn toegevoegd. \n\nWanneer komen er nieuwe cijfers?\nUiterlijk in mei verschijnen de cijfers over het voorafgaande jaar.\n",
+      "sha256_short_description": "5cd6b5e6e5ab1cc02ccf6c7f747d7a432f7a3ffac284ee7f45484decfd6d600b"
+    },
+    "84030NED": {
+      "title": "Arbeidsongevallen 4 dagen verzuim of meer; werknemers, kenmerken ongeval",
+      "period": "2014-2024",
+      "modified": "2026-01-14T06:30:00",
+      "frequency": "Perjaar",
+      "short_description": "\nDeze tabel bevat gegevens over arbeidsongevallen met 4 dagen of meer verzuim van de Nederlandse werknemer van 15 tot 75 jaar, naar kenmerken van het ongeval. \nIn de tabel worden cijfers gepresenteerd over het aantal arbeidsongevallen met minstens vier dagen verzuim van werknemers in de afgelopen 12 maanden. Hierbij wordt ook een uitsplitsing gemaakt naar kenmerken van het ongeval zoals de oorzaak van het letsel, het soort letsel, het verwond deel van het lichaam, medische hulp en de verzuimduur na het ongeval.  \n\nGegevens beschikbaar vanaf: 2014.\n\nStatus van de cijfers:\nCijfers in deze tabel zijn definitief.\n\nWijzigingen per 14 januari 2026:\nDe jaarcijfers voor 2024 zijn toegevoegd. \n\nWanneer komen er nieuwe cijfers?\nIn de tweede helft van 2026 verschijnen de cijfers over 2025.\n",
+      "sha256_short_description": "781ab19cfdaba4c39ce42693fd9e51e387e40c46337a4916cda193385fcf4ad9"
+    },
+    "84031NED": {
+      "title": "Arbeidsongevallen 4 dagen verzuim of meer; werknemers, bedrijfskenmerken",
+      "period": "2014-2024",
+      "modified": "2026-01-14T06:30:00",
+      "frequency": "Perjaar",
+      "short_description": "\nDeze tabel bevat gegevens over arbeidsongevallen met 4 dagen of meer verzuim van de Nederlandse werknemer van 15 tot 75 jaar, naar bedrijfskenmerken. \nIn de tabel worden cijfers gepresenteerd over het aantal arbeidsongevallen met minstens vier dagen verzuim van werknemers in de afgelopen 12 maanden. Hierbij wordt ook een uitsplitsing gemaakt naar bedrijfskenmerken van het ongeval zoals de bedrijfstak en de vestigingsgrootte van het bedrijf waarin het ongeval plaats vond. \n\nGegevens beschikbaar vanaf: 2014.\n\nStatus van de cijfers:\nCijfers in deze tabel zijn definitief.\n\nWijzigingen per 14 januari 2026:\nDe jaarcijfers voor 2024 zijn toegevoegd.\nDe cijfers voor de bedrijfstak 'Extraterritoriale organisaties' werden onterecht weergegeven voor de jaren 2022 en 2023. Daarentegen werd het cijfer voor de bedrijfstak 'Huishoudens' in 2021 onterecht weggepunt. Dit is gecorrigeerd.\n\nWanneer komen er nieuwe cijfers?\nIn de tweede helft van 2026 verschijnen de cijfers over 2025.\n",
+      "sha256_short_description": "49dab457ca6020ffc6005f02a36d4a9d63d37f14c68d1dbfc34f6f1500d0315c"
+    },
+    "83731NED": {
+      "title": "Arbeidsongevallen zelfstandig ondernemers; geslacht en leeftijd",
+      "period": "2015,2017, 2019, 2021, 2023, 2025",
+      "modified": "2025-07-03T06:30:00",
+      "frequency": "Pertweejaar",
+      "short_description": "\nDeze tabel bevat gegevens over arbeidsongevallen van zelfstandig ondernemers van 15 jaar en ouder die winstaangifte doen bij de Belastingdienst en in Nederland wonen en werken, naar leeftijd en geslacht. \nIn de tabel worden cijfers gepresenteerd over het aandeel zelfstandig ondernemers met een arbeidsongeval in de afgelopen 12 maanden, en het soort letsel dat zelfstandig ondernemers daarbij hebben opgelopen. Het gaat daarbij zowel om arbeidsongevallen die leiden tot arbeidsverzuim als om arbeidsongevallen zonder verzuim op het werk.\n\nDe manier waarop gecorrigeerd is voor de selectiviteit in de respons verschilt ten opzichte van de manier die in de eerdere jaren is toepast. Daardoor zijn de cijfers vanaf 2025 niet zonder meer vergelijkbaar met de eerdere cijfers. Meer informatie is beschikbaar in de onderzoeksbeschrijving van de ZEA 2025 (zie paragraaf 4).\n\nAlle cijfers zijn gebaseerd op ten minste 100 waarnemingen.\n\nGegevens beschikbaar vanaf: 2015.\n\nStatus van de cijfers:\nCijfers in deze tabel zijn definitief.\n\nWijzigingen per 3 juli 2025:\nDe jaarcijfers voor 2025 zijn toegevoegd.\n\nWijzigingen per 12 juli 2023:\nVanaf 2023 zijn in de tabel betrouwbaarheidsintervallen toegevoegd, en is het minimaal aantal waarnemingen voor publicatie gewijzigd van 200 naar 100.\n\nWijzigingen per 4 juli 2019:  \nVanaf 2019 is het item letsel van recentste ongeval met antwoordcategorieën lichamelijk, geestelijk, onderscheid niet te maken en onbekend niet meer bevraagd. \n\nWanneer komen er nieuwe cijfers?\nHet betreft een tweejaarlijks onderzoek. \n",
+      "sha256_short_description": "8ba5e307c1d014200abf4176b0e7eb22e9eef7b74738418d20d2927ad3d53bf8"
+    },
+    "83732NED": {
+      "title": "Arbeidsongevallen zelfstandig ondernemers; type ondernemer",
+      "period": "2015, 2017, 2019, 2021, 2023, 2025",
+      "modified": "2025-07-03T06:30:00",
+      "frequency": "Pertweejaar",
+      "short_description": "\nDeze tabel bevat gegevens over arbeidsongevallen van zelfstandig ondernemers van 15 jaar en ouder die winstaangifte doen bij de Belastingdienst en wonen en werken in Nederland, naar type ondernemer. \nIn de tabel worden cijfers gepresenteerd over het aandeel zelfstandig ondernemers met een arbeidsongeval in de afgelopen 12 maanden, en het soort letsel dat zelfstandig ondernemers daarbij hebben opgelopen. Het gaat daarbij zowel om arbeidsongevallen die leiden tot arbeidsverzuim als om arbeidsongevallen zonder verzuim op het werk.\n\nDe manier waarop gecorrigeerd is voor de selectiviteit in de respons verschilt ten opzichte van de manier die in de eerdere jaren is toepast. Daardoor zijn de cijfers vanaf 2025 niet zonder meer vergelijkbaar met de eerdere cijfers. Meer informatie is beschikbaar in de onderzoeksbeschrijving van de ZEA 2025 (zie paragraaf 4).\n\nAlle cijfers zijn gebaseerd op ten minste 100 waarnemingen.\n\nGegevens beschikbaar vanaf: 2015.\n\nStatus van de cijfers:\nCijfers in deze tabel zijn definitief.\n\nWijzigingen per 3 juli 2025:\nDe jaarcijfers voor 2025 zijn toegevoegd.\n\nWijzigingen per 12 juli 2023:\nVanaf 2023 zijn in de tabel betrouwbaarheidsintervallen toegevoegd, en is het minimaal aantal waarnemingen voor publicatie gewijzigd van 200 naar 100.\n\nWijzigingen per 4 juli 2019:\nVanaf 2019 is het item letsel van recentste ongeval met antwoordcategorieën lichamelijk, geestelijk, onderscheid niet te maken en onbekend niet meer bevraagd.\n\nWanneer komen er nieuwe cijfers?\nHet betreft een tweejaarlijks onderzoek. \n",
+      "sha256_short_description": "23e702213c48a13ac1051769c8bececf4f896b90142adff206d1edff03689054"
+    }
+  },
+  "description_checks": {
+    "83158_states_2015_measurement_improvement": true,
+    "83158_states_2022_collection_change": true,
+    "83158_states_min_100_observations": true,
+    "84433_states_2024_occupation_correction_20251210": true,
+    "84030_units_x1000": true,
+    "84031_correction_extraterritoriale_huishoudens": true,
+    "83731_2025_selectivity_correction_change": true,
+    "83731_min_obs_changed_200_to_100_in_2023": true,
+    "83731_2019_injury_item_stopped": true
+  }
+}

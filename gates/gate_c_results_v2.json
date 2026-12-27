@@ -1,0 +1,128 @@
+{
+  "task": "B-42",
+  "stage": 3,
+  "version": "v2",
+  "files": 15,
+  "results": [
+    {
+      "file": "Manuscript_en_v2_AWEH.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作事故调查测量审计\\Manuscript_en_v2_AWEH.md（48027 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "Appendix_en_v2_AWEH.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作事故调查测量审计\\Appendix_en_v2_AWEH.md（21372 字）==\n\n== 需要人眼核对的口径清单（种子/重复/样本量）==\n  - Note: OLS on log(annual value) against year, HC1 standard errors. The linear model for the 4+ share is in percentage points per year. The 4+ count model covers 2014-2024 (n = 11).\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "STROBE_checklist_en_v2.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作事故调查测量审计\\STROBE_checklist_en_v2.md（7939 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "Title_Page_AWEH.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作事故调查测量审计\\Title_Page_AWEH.md（1847 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "Cover_Letter_AWEH.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作事故调查测量审计\\Cover_Letter_AWEH.md（3599 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "目标刊推荐.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作事故调查测量审计\\目标刊推荐.md（6552 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "本刊自引检索与核验_AWEH.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作事故调查测量审计\\本刊自引检索与核验_AWEH.md（3194 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "Numbers_traceability.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作事故调查测量审计\\Numbers_traceability.md（5397 字）==\n\n== 需要人眼核对的口径清单（种子/重复/样本量）==\n  - 4. 数字一致性复核：v2 复评（DeepSeek、智谱、字节 Seed）三家均未报数字矛盾，DeepSeek v2 明确核对 −0.125163/−0.307485=40.71% 并确认算术正确。\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "创新性评估.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作事故调查测量审计\\创新性评估.md（6324 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "门A_逐页目检记录_en_v2.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作事故调查测量审计\\门A_逐页目检记录_en_v2.md（3870 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "对抗自审_en_v1_AWEH.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作事故调查测量审计\\对抗自审_en_v1_AWEH.md（5846 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "对抗自审_en_v2_AWEH.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作事故调查测量审计\\对抗自审_en_v2_AWEH.md（3817 字）==\n\n== 需要人眼核对的口径清单（种子/重复/样本量）==\n  - > 日期：2026-12-27（复评完成于 2026-12-28 00:04）。目标刊：Annals of Work Exposures and Health。稿件：`Manuscript_en_v2_AWEH.md`、`Appendix_en_v2_AWEH.md`（v2 复评稿，复评后的 6 条 P2 已并入 v2 定稿）。复评三家：DeepSeek（deepseek-v4-pro，对抗复评）、智谱（glm-4-flash，复核复评\n  - | 字节 Seed | Seed-OSS-36B-Instruct | 新厂商独立复评 | 58.3 s | `gateB_en_v2_seed_raw.json`（5,829 字节） | Minor revision | **no** |\n  - Prompt：`gateB_en_v2_prompt_{deepseek,zhipu,seed}.txt`（75–77k 字符，包含 v1 修订说明、v2 主稿与 Appendix v2、四问）。Prompt 哈希见原始 JSON 的 `prompt_sha256`。\n  - 同时至少两家（含 1 家新厂商）确认 P0 清零：DeepSeek（原审）、智谱（原审）、Seed（新厂商）三家均确认。\n  - ### 字节 Seed v2（P0 无，P1 2 条，P2 2 条）\n  - - P0 清零由三家（含新厂商 Seed）确认，P1 全部处理（DeepSeek v1 2 条 P0 已改、Kimi P1 2 条已改，智谱 P1 部分接受并说明理由，Seed P1 题名不采纳并说明理由），P2 具备可操作性的均已改，泛化且无具体事实的记理由保留。\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "投稿前检查记录_AWEH.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作事故调查测量审计\\投稿前检查记录_AWEH.md（6751 字）==\n\n== 需要人眼核对的口径清单（种子/重复/样本量）==\n  - - v2 复评三家：DeepSeek（对抗，227.8 s，Minor revision）、智谱（复核，15.3 s，Accept）、字节 Seed-OSS-36B-Instruct（新厂商，58.3 s，Minor revision），三家 P0_REMAINS 均 no。遗留 P1/P2 逐条处理或说明理由（题名长度不采纳理由、讨论政策含义部分接受理由等）。记录见 `对抗自审_en_v1_AWEH.md`、`对抗自审_en_v2_A\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "移交A车道投稿清单.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作事故调查测量审计\\移交A车道投稿清单.md（4372 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    },
+    {
+      "file": "writing_gate_记录_en_v2.md",
+      "exit": 0,
+      "summary": {
+        "raw_summary": "FAIL 0 / WARN 0",
+        "stdout": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-工作事故调查测量审计\\writing_gate_记录_en_v2.md（936 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+      }
+    }
+  ]
+}

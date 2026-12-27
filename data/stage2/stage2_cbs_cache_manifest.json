@@ -1,0 +1,409 @@
+{
+  "generated": "2026-12-27",
+  "task": "B-41",
+  "source": "Stage 1 论文流水线/阶段1-B-工作事故调查测量审计/_cache",
+  "cbs": {
+    "n_files": 42,
+    "total_bytes": 4120547,
+    "aggregate_sha256": "686a4cc85507727f28990d1ee94c826d287bff8e27b0b3b580f21a662939679b",
+    "stage1_aggregate_sha256": "686a4cc85507727f28990d1ee94c826d287bff8e27b0b3b580f21a662939679b",
+    "aggregate_match": true,
+    "files": [
+      {
+        "file": "cbs/83052NED_catgroups.json",
+        "bytes": 137,
+        "sha256": "cb317bb4f8e7b3d2910f1539edfd29318c2c5a82cc393a8e15ce2fe043e71d5b",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83052NED_data.json",
+        "bytes": 325106,
+        "sha256": "cb3a5b11c20be3de45a200a71ce2e4058afb18e07b6a43f37bc8e8eaa17ca7dd",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83052NED_Geslacht_labels.json",
+        "bytes": 331,
+        "sha256": "e9bccb7042679b1b2248e0b88d670fcf48aaeb220122930c0df35505e6e934a2",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83052NED_Leeftijd_labels.json",
+        "bytes": 766,
+        "sha256": "84ad955b3fc646c1a5086770779473abf69fe66da23ed84602c416a1cee41cdd",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83052NED_props.json",
+        "bytes": 9122,
+        "sha256": "d28e8e2791ffc0cb170f5f49f86d23324e66a4ec9f85132e9081518b5e982acc",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83052NED_tableinfos.json",
+        "bytes": 8206,
+        "sha256": "061da8cbb4af9879d59f11e0c51f21b7416cf1b8fe1ad93dc38de5638eb4ca39",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83158NED_BedrijfstakkenBranchesSBI2008_labels.json",
+        "bytes": 25729,
+        "sha256": "94aab649f5dcaa325f7d00d355cd9d69ef49c11c6878be36b93a8da4cea5113d",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83158NED_catgroups.json",
+        "bytes": 1459,
+        "sha256": "159b57dc499254c509bde06997671b7aa860ed41b83b374fa0bcd4f16cf4bc5b",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83158NED_data.json",
+        "bytes": 466666,
+        "sha256": "a551fb7f95f42d0550a5076972bc3ad2840733fe1a83bb6ca934344c54e038d0",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83158NED_props.json",
+        "bytes": 9031,
+        "sha256": "0dfa18c0ee51e4f8cec88d19a4e783b889b5df757bf2c482526cd228e362b972",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83158NED_tableinfos.json",
+        "bytes": 10185,
+        "sha256": "98a18ccedee1aa5902836eee760ccd3c18e2004e4dfcaaafe24ab3822fc48c56",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83731NED_catgroups.json",
+        "bytes": 137,
+        "sha256": "f8ec245ede3e8a6b9c435d763eb562eb3d17ff8c938f8748fba3546ae552a19b",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83731NED_data.json",
+        "bytes": 159164,
+        "sha256": "fd2a8d567f1e213d479553a66dcc8f17ed0fc5e6817b40b6e5d3f838fb739669",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83731NED_Geslacht_labels.json",
+        "bytes": 325,
+        "sha256": "8001b8476c11f3409c88a01be5f932287e68afba10ada130dfd00fc4c45024b4",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83731NED_Leeftijd_labels.json",
+        "bytes": 746,
+        "sha256": "2640ac5ff2da3a3be923fb20a424431189b1b0128bd8a512b99e3a5f70631edb",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83731NED_props.json",
+        "bytes": 7536,
+        "sha256": "8e1214b420d5862bb27fc26cd92713300a2962056eba82b1b55163f6f7057d36",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83731NED_tableinfos.json",
+        "bytes": 7526,
+        "sha256": "23a2402d62fea92748c6da85a9b5ac09f9a5700bd964d19d82d7f11d333433f3",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83732NED_catgroups.json",
+        "bytes": 137,
+        "sha256": "3b640c7ec1a3073b115080fa138f7c501372e59a9653fa2bc8087367e5b1f6be",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83732NED_data.json",
+        "bytes": 37746,
+        "sha256": "63604d6c621ea7dae0f7f0d6cbc9b3dc44df63f4a8c5335590a4887a48312019",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83732NED_props.json",
+        "bytes": 7411,
+        "sha256": "63868b202174d3787ec3366be5e40d411346e4817b07210cd8c4d95591f5116b",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83732NED_tableinfos.json",
+        "bytes": 7492,
+        "sha256": "cda5a88ffaf9dbfccdf0b72df5ca6884880520f739a3ff6ef678bead2d84021c",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/83732NED_TypeZelfstandigOndernemer_labels.json",
+        "bytes": 1439,
+        "sha256": "70029342fb099044543dc2085b72116eb233341eb0e897af3200e89d3030c5e0",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/84030NED_catgroups.json",
+        "bytes": 1212,
+        "sha256": "8a3e1fcee59027dba97e4457ec78eb604ca238151a098b952878d45390a152d1",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/84030NED_data.json",
+        "bytes": 264874,
+        "sha256": "1ca7a244e9081d217a7673efe323862e00048573f714744921e3fb1e6e9baa54",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/84030NED_KenmerkenArbeidsongeval_labels.json",
+        "bytes": 13117,
+        "sha256": "2dbcb8667f829ea540d52a9294ab607d24956f95114262283fa3419a1b12bff4",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/84030NED_props.json",
+        "bytes": 1084,
+        "sha256": "2633e82b47bd38be2a5ece7e292dea5ab67d1cdd5fe27cf01143c3765f233fe5",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/84030NED_tableinfos.json",
+        "bytes": 7659,
+        "sha256": "b215d4cead2e2babb3703d147b8497a773b8b4074766311146de29aae720c7a9",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/84031NED_Bedrijfskenmerken_labels.json",
+        "bytes": 26592,
+        "sha256": "79cdb8e524405fc77de9ceff7e0b5db058d00e763790ef1df0f82993c9e6d0ef",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/84031NED_catgroups.json",
+        "bytes": 752,
+        "sha256": "826975546b54d4dad2fb1f0b9b31c0b715e950a6be14a2c9f89a0f99523a8014",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/84031NED_data.json",
+        "bytes": 172474,
+        "sha256": "45dda1b4d5c9650f3ad20ef9c14b49271cebf24e1fa8ef2425d7f4dc6b1e1276",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/84031NED_props.json",
+        "bytes": 1071,
+        "sha256": "9bd68a1fe1738e6816268d5ce4bffbf0b484f107d4ce2dde034fd79e7d1b5875",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/84031NED_tableinfos.json",
+        "bytes": 7227,
+        "sha256": "c6fb45fc3d2dd198680e43dcd7b60871c7b83571a2a26bcd8cd0911d7ebe816c",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/84433NED_Beroep_labels.json",
+        "bytes": 51691,
+        "sha256": "7eaa6176c5601da3427a5c620381dbb0199ea8ba49e05a15fd0d522b7cdefca3",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/84433NED_catgroups.json",
+        "bytes": 3940,
+        "sha256": "1058dfe7ea10dbaaf65ec1ab519882f1907a814aa6c366831a80822c0210145f",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/84433NED_data.json",
+        "bytes": 2213026,
+        "sha256": "5d389f2923016373804a370aecd3124efca4c89aa9d86e6ac64944171834cbdb",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/84433NED_props.json",
+        "bytes": 8979,
+        "sha256": "0ce9e408e9dc9eb386d413e099799fc9d73cb99a883bfcf2b5d122cac74333c3",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/84433NED_tableinfos.json",
+        "bytes": 10561,
+        "sha256": "36a7b3bd836c4a919becc5c4866368d4188e082d167bfe51d11946227556c0cd",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/85568NED_catgroups.json",
+        "bytes": 1046,
+        "sha256": "08e92aa2d3e7a81a18d99648e541b45d33ed714bce4a25e7e979ff39ebdc6e53",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/85568NED_data.json",
+        "bytes": 227906,
+        "sha256": "08ad49b4b4d0cf50cf6fd9f79da535c4283fad97b90983b7681be299bbe56a69",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/85568NED_KenmerkenWerknemers_labels.json",
+        "bytes": 2654,
+        "sha256": "4b44bc5efbe78f325439ad2d6e8938792323395d510222580e8153ba4539efbf",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/85568NED_props.json",
+        "bytes": 9010,
+        "sha256": "72f144180943cf03cb4cb69eb6dcef7ac4deabd4853fe16318e87a7a681cbbeb",
+        "stage1_sha256_match": true
+      },
+      {
+        "file": "cbs/85568NED_tableinfos.json",
+        "bytes": 9275,
+        "sha256": "c3de552e43f8faa2e71422fd8965ec2aa659205c3aa720ffdb9c002242cb6823",
+        "stage1_sha256_match": true
+      }
+    ]
+  },
+  "official_docs": {
+    "n_files": 27,
+    "total_bytes": 11796022,
+    "aggregate_sha256": "d449ae3acfff33649831478edac72b2bc0b4722afed626f654a7223bb79a34d3",
+    "files": [
+      {
+        "file": "cbs_arbeidsongevallen_news_search",
+        "bytes": 76420,
+        "sha256": "bbb1b39ca0e33d34dbdea0802694365eca0d16dac05a683ffa7b0c1edee3fb8c"
+      },
+      {
+        "file": "cbs_arbeidsongevallen_news_search.txt",
+        "bytes": 8475,
+        "sha256": "b9a7324d540ef9a31c0fe73928f763158809a618a26d05176e267de839d8ed45"
+      },
+      {
+        "file": "cbs_esaw_method_page",
+        "bytes": 49775,
+        "sha256": "1a43707e870d8acd12302e071ab8ca658c98ed147dd6489087322472e64cc274"
+      },
+      {
+        "file": "cbs_esaw_method_page.txt",
+        "bytes": 8402,
+        "sha256": "980425e4fd9d0c7d46b4a37d22a2e818f4bacb151229c8fab0d27781a1afc37a"
+      },
+      {
+        "file": "cbs_news_2024_20.html",
+        "bytes": 198317,
+        "sha256": "118cb023b8bf19ff788ec8bd106ce6a6d4b374a7e9802851f96fcfbfd53fbab0"
+      },
+      {
+        "file": "cbs_news_2024_20.txt",
+        "bytes": 9887,
+        "sha256": "3354cd29ebe8eb5f3b8c3fc31f28d4801759a11cec2393e412742f848a3fb8b6"
+      },
+      {
+        "file": "cbs_news_2026_03.html",
+        "bytes": 138813,
+        "sha256": "3d2abbd6a53949a89843a1d5dad00553031e65405e8666567ed2fea4063ff175"
+      },
+      {
+        "file": "cbs_news_2026_03.txt",
+        "bytes": 9249,
+        "sha256": "6962d53f1c9446256d2cf9a1bc0ebb7cce36d7c190b868befeaaa52cbe65ff8c"
+      },
+      {
+        "file": "eurostat_hsw_acc7_work_esms_an_1.pdf",
+        "bytes": 15551,
+        "sha256": "e83380c8c0724f835aaa71889a6fc5e4a4a532568a723ee17497880edf96ba7d"
+      },
+      {
+        "file": "eurostat_hsw_acc7_work_esms_an_1.txt",
+        "bytes": 3847,
+        "sha256": "f247047d7f3969f4c36e7f3b0c3326e8c9dac77b3c3d94d8827b7cfca204f588"
+      },
+      {
+        "file": "nea2021_methodologie.pdf",
+        "bytes": 2156074,
+        "sha256": "c2071b4a90c62259793c4cb8dddd9111205ad3352e97a2badbfd236bf19775b8"
+      },
+      {
+        "file": "nea2021_methodologie.txt",
+        "bytes": 162527,
+        "sha256": "95c5f91eeb2e7ecd978c25534f247c29e1c93f3305ca4563ebcbc7093043f0e9"
+      },
+      {
+        "file": "nea2022_onepage.bin",
+        "bytes": 508802,
+        "sha256": "9ad3f9e64493929360f1e6537b3090833e14eba929a9392986440b63388c9c12"
+      },
+      {
+        "file": "nea2022_onepage.txt",
+        "bytes": 118456,
+        "sha256": "e20994078405377696a708f10b213162f264ad1e66a8529dc1c07bef77f2c456"
+      },
+      {
+        "file": "nea2024_onepage.bin",
+        "bytes": 619012,
+        "sha256": "7a75a9ab8930e96aee3cd222bf21369f4b1e642c92f5cc22e2d400189066aeb2"
+      },
+      {
+        "file": "nea2024_onepage.txt",
+        "bytes": 126434,
+        "sha256": "b4f336b6d97ab7afe04f1157eef804103f83d57fb9bc1a0e7c0fab2eb519c52b"
+      },
+      {
+        "file": "nea2024_root.bin",
+        "bytes": 53524,
+        "sha256": "88ed72030816deef1f3e13737f44f95ebb86f34b797efdb139d48b7688d1f04b"
+      },
+      {
+        "file": "nea2025_onderzoek_root",
+        "bytes": 52844,
+        "sha256": "540cbc9ba85d930cf85c40164bcc72adba01c5f2cc849e7c937db63dbb45c475"
+      },
+      {
+        "file": "nea2025_onderzoek_root.txt",
+        "bytes": 3508,
+        "sha256": "456db75b35c384186ea80f2bc988ecb4e45522212041b679179da120bf6017d0"
+      },
+      {
+        "file": "nea2025_onepage",
+        "bytes": 375046,
+        "sha256": "f746148ca26437b447e61d1bbfea6b8c4454e20074e93a21e45328e95862875e"
+      },
+      {
+        "file": "nea2025_onepage.txt",
+        "bytes": 112149,
+        "sha256": "1ea06ab4b8af8d9e89d69b82e1c2d0459cadc2a167417e55e9b251be424d8a1b"
+      },
+      {
+        "file": "nea_evidence_snippets.json",
+        "bytes": 16448,
+        "sha256": "0a2cda17c36255c816cb5eb218073ed9d786d4f72d0c383d44131e2e8d68c5e1"
+      },
+      {
+        "file": "official_docs_manifest.json",
+        "bytes": 3513,
+        "sha256": "cf766de887dcab2b3ea71b330a3b0f5436d42fe55f47929d411a7e33305003a9"
+      },
+      {
+        "file": "zea2021.pdf",
+        "bytes": 4433316,
+        "sha256": "ecc07fde5f513636e706e5660c1b4c28a6c9658ce6d2989c60d842522481c693"
+      },
+      {
+        "file": "zea2021.txt",
+        "bytes": 274048,
+        "sha256": "054742a7d139a4f279792c3b9a53f68fbcfe1985d01e9a101b834a7a75249478"
+      },
+      {
+        "file": "zea2025_methodologie.pdf",
+        "bytes": 2152735,
+        "sha256": "0177f583bcfee7b6275cb1be6c449a5616199ee4f367c553073cb817d5e7a9f4"
+      },
+      {
+        "file": "zea2025_methodologie.txt",
+        "bytes": 108850,
+        "sha256": "6fa946b4efe27aada8d5820a703f7fc29f13faec4d9d8a094bca5dc14697c1a8"
+      }
+    ]
+  },
+  "all_files_sha256": "3d0fcee7b0a2db8dc83cae858bd05d7b1812af929456178fb8e52b782b913341"
+}

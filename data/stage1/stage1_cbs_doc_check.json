@@ -1,0 +1,122 @@
+{
+  "documents": [
+    "目标刊与自引核对_AWEH.md",
+    "创新性评估.md",
+    "2026-12-27-工作事故调查测量审计-阶段1正式查新与可行性简报.md"
+  ],
+  "n_unresolved": 0,
+  "unresolved": [],
+  "key_assertions": [
+    {
+      "id": "shared_26.47",
+      "needle": "26.47",
+      "found": true
+    },
+    {
+      "id": "shared_40.71",
+      "needle": "40.71",
+      "found": true
+    },
+    {
+      "id": "check_302",
+      "needle": "302",
+      "found": true
+    },
+    {
+      "id": "validation_262",
+      "needle": "262",
+      "found": true
+    },
+    {
+      "id": "novelty_35",
+      "needle": "35/40",
+      "found": true
+    },
+    {
+      "id": "selfcite_6",
+      "needle": "6 条",
+      "found": true
+    },
+    {
+      "id": "journal_AWEH",
+      "needle": "Annals of Work Exposures and Health",
+      "found": true
+    },
+    {
+      "id": "cond_go",
+      "needle": "CONDITIONAL GO",
+      "found": true
+    },
+    {
+      "id": "pct_1415",
+      "needle": "11.76",
+      "found": true
+    },
+    {
+      "id": "pct_1525",
+      "needle": "16.67",
+      "found": true
+    },
+    {
+      "id": "pct_1920",
+      "needle": "24.24",
+      "found": true
+    },
+    {
+      "id": "pct_2425",
+      "needle": "4.17",
+      "found": true
+    },
+    {
+      "id": "log_share",
+      "needle": "40.71",
+      "found": true
+    },
+    {
+      "id": "abs_share",
+      "needle": "44.44",
+      "found": true
+    },
+    {
+      "id": "severe_2015",
+      "needle": "30.0",
+      "found": true
+    },
+    {
+      "id": "severe_2025",
+      "needle": "36.0",
+      "found": true
+    },
+    {
+      "id": "denom_index",
+      "needle": "118.06",
+      "found": true
+    },
+    {
+      "id": "cause_missing_3y",
+      "needle": "2014、2015、2016",
+      "found": true
+    },
+    {
+      "id": "zea_22",
+      "needle": "2.2%",
+      "found": true
+    },
+    {
+      "id": "zea_overlap",
+      "needle": "1.8 至 2.7",
+      "found": true
+    },
+    {
+      "id": "industry_28",
+      "needle": "28 个",
+      "found": true
+    },
+    {
+      "id": "industry_25_27",
+      "needle": "25/27",
+      "found": true
+    }
+  ],
+  "n_key_pass": 22
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "Key": "2021390",
+  "Title": "Zelfstandig ondernemer (totaal)",
+  "Description": "Positie in de werkkring: zelfstandig ondernemer\r\n\r\nEen persoon die voor eigen rekening of risico arbeid verricht in een eigen bedrijf of praktijk.",
+  "CategoryGroupID": null
+ },
+ {
+  "Key": "2021391",
+  "Title": "Zelfstandig ondernemer zonder personeel",
+  "Description": "Positie in de werkkring: zelfstandig ondernemer zonder personeel\r\n\r\nEen persoon die voor eigen rekening of risico arbeid verricht in een eigen bedrijf of praktijk (zelfstandig ondernemer) en geen personeel in dienst heeft.",
+  "CategoryGroupID": null
+ },
+ {
+  "Key": "2000001",
+  "Title": "Zelfstandig ondernemer z.p.-eigen arbeid",
+  "Description": "Zelfstandig ondernemer zonder personeel die vooral eigen arbeid of diensten aanbiedt.",
+  "CategoryGroupID": null
+ },
+ {
+  "Key": "2000002",
+  "Title": "Zelfstandig ondernemer z.p.-producten",
+  "Description": "Zelfstandig ondernemer zonder personeel die vooral producten verkoopt of grondstoffen aanbiedt.\r\n",
+  "CategoryGroupID": null
+ },
+ {
+  "Key": "2021392",
+  "Title": "Zelfstandig ondernemer met personeel",
+  "Description": "Positie in de werkkring: zelfstandig ondernemer met personeel\r\n\r\nEen persoon die voor eigen rekening of risico arbeid verricht in een eigen bedrijf of praktijk (zelfstandig ondernemer) en personeel in dienst heeft.",
+  "CategoryGroupID": null
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/84031NED/$metadata#Cbs.OData.WebAPI.DataProperties","value":[
+    {
+      "odata.type":"Cbs.OData.Dimension","ID":0,"Position":0,"ParentID":null,"Type":"Dimension","Key":"Bedrijfskenmerken","Title":"Bedrijfskenmerken","Description":""
+    },{
+      "odata.type":"Cbs.OData.Dimension","ID":1,"Position":1,"ParentID":null,"Type":"Dimension","Key":"Marges","Title":"Marges","Description":""
+    },{
+      "odata.type":"Cbs.OData.TimeDimension","ID":2,"Position":2,"ParentID":null,"Type":"TimeDimension","Key":"Perioden","Title":"Perioden","Description":"","ReleasePolicy":true
+    },{
+      "odata.type":"Cbs.OData.Topic","ID":3,"Position":3,"ParentID":null,"Type":"Topic","Key":"Arbeidsongeval4DagenVerzuimOfMeer_1","Title":"Arbeidsongeval 4 dagen verzuim of meer","Description":"Het betreft arbeidsongevallen van werknemers in de afgelopen 12 maanden die leiden tot arbeidsverzuim van ten minste 4 dagen.  \r\n\r\n\r\n","Datatype":"Long","Unit":"x 1 000","Decimals":0,"Default":"Missing"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/84030NED/$metadata#Cbs.OData.WebAPI.CategoryGroups","value":[
+    {
+      "ID":0,"DimensionKey":"KenmerkenArbeidsongeval","Title":"Kenmerken arbeidsongeval","Description":null,"ParentID":null
+    },{
+      "ID":1,"DimensionKey":"KenmerkenArbeidsongeval","Title":"Totaal","Description":null,"ParentID":0
+    },{
+      "ID":2,"DimensionKey":"KenmerkenArbeidsongeval","Title":"Arbeidsongeval: oorzaak letsel","Description":null,"ParentID":0
+    },{
+      "ID":3,"DimensionKey":"KenmerkenArbeidsongeval","Title":"Arbeidsongeval: verwond deel lichaam","Description":null,"ParentID":0
+    },{
+      "ID":4,"DimensionKey":"KenmerkenArbeidsongeval","Title":"Arbeidsongeval: soort letsel","Description":null,"ParentID":0
+    },{
+      "ID":5,"DimensionKey":"KenmerkenArbeidsongeval","Title":"Arbeidsongeval: hulp (tot 2023) ","Description":null,"ParentID":0
+    },{
+      "ID":6,"DimensionKey":"KenmerkenArbeidsongeval","Title":"Arbeidsongeval: hulp (vanaf 2023) ","Description":null,"ParentID":0
+    },{
+      "ID":7,"DimensionKey":"KenmerkenArbeidsongeval","Title":"Arbeidsongeval: verzuimduur","Description":null,"ParentID":0
+    }
+  ]
+}

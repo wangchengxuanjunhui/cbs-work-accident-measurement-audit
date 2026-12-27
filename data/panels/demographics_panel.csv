@@ -1,0 +1,253 @@
+sex_key,sex,age_key,age,year,value,lo,hi,missing
+T001038,Totaal mannen en vrouwen,52052,15 tot 75 jaar,2014,3.4,3.2,3.7,False
+T001038,Totaal mannen en vrouwen,52052,15 tot 75 jaar,2015,3.0,2.8,3.2,False
+T001038,Totaal mannen en vrouwen,52052,15 tot 75 jaar,2016,3.0,2.8,3.1,False
+T001038,Totaal mannen en vrouwen,52052,15 tot 75 jaar,2017,3.4,3.2,3.5,False
+T001038,Totaal mannen en vrouwen,52052,15 tot 75 jaar,2018,3.1,3.0,3.3,False
+T001038,Totaal mannen en vrouwen,52052,15 tot 75 jaar,2019,3.3,3.1,3.4,False
+T001038,Totaal mannen en vrouwen,52052,15 tot 75 jaar,2020,2.5,2.4,2.7,False
+T001038,Totaal mannen en vrouwen,52052,15 tot 75 jaar,2021,2.6,2.4,2.8,False
+T001038,Totaal mannen en vrouwen,52052,15 tot 75 jaar,2022,2.6,2.5,2.7,False
+T001038,Totaal mannen en vrouwen,52052,15 tot 75 jaar,2023,2.7,2.5,2.8,False
+T001038,Totaal mannen en vrouwen,52052,15 tot 75 jaar,2024,2.4,2.3,2.6,False
+T001038,Totaal mannen en vrouwen,52052,15 tot 75 jaar,2025,2.5,2.4,2.7,False
+T001038,Totaal mannen en vrouwen,53050,15 tot 25 jaar,2014,4.4,3.8,5.1,False
+T001038,Totaal mannen en vrouwen,53050,15 tot 25 jaar,2015,3.9,3.5,4.5,False
+T001038,Totaal mannen en vrouwen,53050,15 tot 25 jaar,2016,4.0,3.5,4.5,False
+T001038,Totaal mannen en vrouwen,53050,15 tot 25 jaar,2017,4.5,4.0,5.1,False
+T001038,Totaal mannen en vrouwen,53050,15 tot 25 jaar,2018,3.8,3.4,4.3,False
+T001038,Totaal mannen en vrouwen,53050,15 tot 25 jaar,2019,4.0,3.6,4.5,False
+T001038,Totaal mannen en vrouwen,53050,15 tot 25 jaar,2020,3.2,2.8,3.7,False
+T001038,Totaal mannen en vrouwen,53050,15 tot 25 jaar,2021,3.2,2.7,3.7,False
+T001038,Totaal mannen en vrouwen,53050,15 tot 25 jaar,2022,3.2,2.8,3.7,False
+T001038,Totaal mannen en vrouwen,53050,15 tot 25 jaar,2023,3.7,3.3,4.2,False
+T001038,Totaal mannen en vrouwen,53050,15 tot 25 jaar,2024,2.9,2.6,3.4,False
+T001038,Totaal mannen en vrouwen,53050,15 tot 25 jaar,2025,3.7,3.2,4.1,False
+T001038,Totaal mannen en vrouwen,53500,25 tot 35 jaar,2014,3.5,3.0,4.0,False
+T001038,Totaal mannen en vrouwen,53500,25 tot 35 jaar,2015,3.4,2.9,3.8,False
+T001038,Totaal mannen en vrouwen,53500,25 tot 35 jaar,2016,3.4,3.0,3.8,False
+T001038,Totaal mannen en vrouwen,53500,25 tot 35 jaar,2017,3.6,3.2,4.1,False
+T001038,Totaal mannen en vrouwen,53500,25 tot 35 jaar,2018,3.3,2.9,3.7,False
+T001038,Totaal mannen en vrouwen,53500,25 tot 35 jaar,2019,3.2,2.9,3.7,False
+T001038,Totaal mannen en vrouwen,53500,25 tot 35 jaar,2020,2.7,2.4,3.1,False
+T001038,Totaal mannen en vrouwen,53500,25 tot 35 jaar,2021,3.1,2.7,3.5,False
+T001038,Totaal mannen en vrouwen,53500,25 tot 35 jaar,2022,2.5,2.2,2.9,False
+T001038,Totaal mannen en vrouwen,53500,25 tot 35 jaar,2023,2.8,2.5,3.1,False
+T001038,Totaal mannen en vrouwen,53500,25 tot 35 jaar,2024,2.4,2.1,2.8,False
+T001038,Totaal mannen en vrouwen,53500,25 tot 35 jaar,2025,2.6,2.3,2.9,False
+T001038,Totaal mannen en vrouwen,53700,35 tot 45 jaar,2014,3.2,2.8,3.7,False
+T001038,Totaal mannen en vrouwen,53700,35 tot 45 jaar,2015,2.6,2.3,3.0,False
+T001038,Totaal mannen en vrouwen,53700,35 tot 45 jaar,2016,2.7,2.3,3.1,False
+T001038,Totaal mannen en vrouwen,53700,35 tot 45 jaar,2017,3.2,2.8,3.7,False
+T001038,Totaal mannen en vrouwen,53700,35 tot 45 jaar,2018,2.8,2.5,3.1,False
+T001038,Totaal mannen en vrouwen,53700,35 tot 45 jaar,2019,2.9,2.6,3.3,False
+T001038,Totaal mannen en vrouwen,53700,35 tot 45 jaar,2020,2.3,2.0,2.6,False
+T001038,Totaal mannen en vrouwen,53700,35 tot 45 jaar,2021,1.9,1.6,2.2,False
+T001038,Totaal mannen en vrouwen,53700,35 tot 45 jaar,2022,2.4,2.1,2.7,False
+T001038,Totaal mannen en vrouwen,53700,35 tot 45 jaar,2023,2.1,1.8,2.4,False
+T001038,Totaal mannen en vrouwen,53700,35 tot 45 jaar,2024,2.4,2.1,2.7,False
+T001038,Totaal mannen en vrouwen,53700,35 tot 45 jaar,2025,2.3,2.0,2.7,False
+T001038,Totaal mannen en vrouwen,53800,45 tot 55 jaar,2014,3.4,3.0,3.8,False
+T001038,Totaal mannen en vrouwen,53800,45 tot 55 jaar,2015,2.8,2.4,3.1,False
+T001038,Totaal mannen en vrouwen,53800,45 tot 55 jaar,2016,2.5,2.3,2.9,False
+T001038,Totaal mannen en vrouwen,53800,45 tot 55 jaar,2017,2.8,2.5,3.2,False
+T001038,Totaal mannen en vrouwen,53800,45 tot 55 jaar,2018,3.1,2.8,3.4,False
+T001038,Totaal mannen en vrouwen,53800,45 tot 55 jaar,2019,3.0,2.7,3.4,False
+T001038,Totaal mannen en vrouwen,53800,45 tot 55 jaar,2020,2.3,2.1,2.6,False
+T001038,Totaal mannen en vrouwen,53800,45 tot 55 jaar,2021,2.5,2.2,2.8,False
+T001038,Totaal mannen en vrouwen,53800,45 tot 55 jaar,2022,2.5,2.2,2.8,False
+T001038,Totaal mannen en vrouwen,53800,45 tot 55 jaar,2023,2.4,2.1,2.8,False
+T001038,Totaal mannen en vrouwen,53800,45 tot 55 jaar,2024,2.2,1.9,2.5,False
+T001038,Totaal mannen en vrouwen,53800,45 tot 55 jaar,2025,2.0,1.8,2.3,False
+T001038,Totaal mannen en vrouwen,53900,55 tot 65 jaar,2014,3.0,2.7,3.4,False
+T001038,Totaal mannen en vrouwen,53900,55 tot 65 jaar,2015,2.9,2.6,3.3,False
+T001038,Totaal mannen en vrouwen,53900,55 tot 65 jaar,2016,2.7,2.4,3.1,False
+T001038,Totaal mannen en vrouwen,53900,55 tot 65 jaar,2017,3.1,2.8,3.5,False
+T001038,Totaal mannen en vrouwen,53900,55 tot 65 jaar,2018,2.9,2.6,3.2,False
+T001038,Totaal mannen en vrouwen,53900,55 tot 65 jaar,2019,3.5,3.2,3.8,False
+T001038,Totaal mannen en vrouwen,53900,55 tot 65 jaar,2020,2.4,2.1,2.7,False
+T001038,Totaal mannen en vrouwen,53900,55 tot 65 jaar,2021,2.6,2.3,3.0,False
+T001038,Totaal mannen en vrouwen,53900,55 tot 65 jaar,2022,2.7,2.4,3.0,False
+T001038,Totaal mannen en vrouwen,53900,55 tot 65 jaar,2023,2.7,2.4,3.0,False
+T001038,Totaal mannen en vrouwen,53900,55 tot 65 jaar,2024,2.5,2.2,2.8,False
+T001038,Totaal mannen en vrouwen,53900,55 tot 65 jaar,2025,2.4,2.1,2.7,False
+T001038,Totaal mannen en vrouwen,53925,65 tot 75 jaar,2014,2.3,1.2,4.3,False
+T001038,Totaal mannen en vrouwen,53925,65 tot 75 jaar,2015,0.2,0.0,1.2,False
+T001038,Totaal mannen en vrouwen,53925,65 tot 75 jaar,2016,1.2,0.6,2.1,False
+T001038,Totaal mannen en vrouwen,53925,65 tot 75 jaar,2017,1.6,0.9,2.7,False
+T001038,Totaal mannen en vrouwen,53925,65 tot 75 jaar,2018,1.6,1.0,2.6,False
+T001038,Totaal mannen en vrouwen,53925,65 tot 75 jaar,2019,1.9,1.3,2.7,False
+T001038,Totaal mannen en vrouwen,53925,65 tot 75 jaar,2020,1.4,0.9,2.1,False
+T001038,Totaal mannen en vrouwen,53925,65 tot 75 jaar,2021,1.3,0.8,2.0,False
+T001038,Totaal mannen en vrouwen,53925,65 tot 75 jaar,2022,1.8,1.3,2.4,False
+T001038,Totaal mannen en vrouwen,53925,65 tot 75 jaar,2023,2.1,1.6,2.8,False
+T001038,Totaal mannen en vrouwen,53925,65 tot 75 jaar,2024,1.7,1.3,2.3,False
+T001038,Totaal mannen en vrouwen,53925,65 tot 75 jaar,2025,1.9,1.4,2.5,False
+3000,Mannen,52052,15 tot 75 jaar,2014,3.9,3.6,4.3,False
+3000,Mannen,52052,15 tot 75 jaar,2015,3.4,3.2,3.7,False
+3000,Mannen,52052,15 tot 75 jaar,2016,3.3,3.1,3.6,False
+3000,Mannen,52052,15 tot 75 jaar,2017,3.9,3.6,4.1,False
+3000,Mannen,52052,15 tot 75 jaar,2018,3.4,3.2,3.7,False
+3000,Mannen,52052,15 tot 75 jaar,2019,3.8,3.6,4.1,False
+3000,Mannen,52052,15 tot 75 jaar,2020,2.8,2.6,3.0,False
+3000,Mannen,52052,15 tot 75 jaar,2021,3.0,2.7,3.2,False
+3000,Mannen,52052,15 tot 75 jaar,2022,3.0,2.8,3.2,False
+3000,Mannen,52052,15 tot 75 jaar,2023,2.9,2.7,3.1,False
+3000,Mannen,52052,15 tot 75 jaar,2024,2.7,2.5,2.9,False
+3000,Mannen,52052,15 tot 75 jaar,2025,2.8,2.6,3.0,False
+3000,Mannen,53050,15 tot 25 jaar,2014,5.6,4.6,6.8,False
+3000,Mannen,53050,15 tot 25 jaar,2015,4.8,4.0,5.6,False
+3000,Mannen,53050,15 tot 25 jaar,2016,4.7,3.9,5.7,False
+3000,Mannen,53050,15 tot 25 jaar,2017,5.1,4.3,6.1,False
+3000,Mannen,53050,15 tot 25 jaar,2018,4.5,3.8,5.2,False
+3000,Mannen,53050,15 tot 25 jaar,2019,4.7,4.1,5.5,False
+3000,Mannen,53050,15 tot 25 jaar,2020,3.7,3.1,4.4,False
+3000,Mannen,53050,15 tot 25 jaar,2021,3.9,3.2,4.7,False
+3000,Mannen,53050,15 tot 25 jaar,2022,3.6,3.0,4.3,False
+3000,Mannen,53050,15 tot 25 jaar,2023,4.2,3.5,4.9,False
+3000,Mannen,53050,15 tot 25 jaar,2024,3.4,2.8,4.0,False
+3000,Mannen,53050,15 tot 25 jaar,2025,4.1,3.5,4.8,False
+3000,Mannen,53500,25 tot 35 jaar,2014,4.0,3.3,4.9,False
+3000,Mannen,53500,25 tot 35 jaar,2015,3.9,3.2,4.6,False
+3000,Mannen,53500,25 tot 35 jaar,2016,3.7,3.1,4.4,False
+3000,Mannen,53500,25 tot 35 jaar,2017,4.4,3.7,5.2,False
+3000,Mannen,53500,25 tot 35 jaar,2018,3.6,3.1,4.2,False
+3000,Mannen,53500,25 tot 35 jaar,2019,3.9,3.3,4.6,False
+3000,Mannen,53500,25 tot 35 jaar,2020,3.1,2.5,3.7,False
+3000,Mannen,53500,25 tot 35 jaar,2021,3.5,2.9,4.3,False
+3000,Mannen,53500,25 tot 35 jaar,2022,2.9,2.5,3.5,False
+3000,Mannen,53500,25 tot 35 jaar,2023,2.9,2.4,3.4,False
+3000,Mannen,53500,25 tot 35 jaar,2024,2.8,2.3,3.3,False
+3000,Mannen,53500,25 tot 35 jaar,2025,3.0,2.5,3.6,False
+3000,Mannen,53700,35 tot 45 jaar,2014,3.8,3.2,4.5,False
+3000,Mannen,53700,35 tot 45 jaar,2015,3.2,2.7,3.9,False
+3000,Mannen,53700,35 tot 45 jaar,2016,2.8,2.3,3.4,False
+3000,Mannen,53700,35 tot 45 jaar,2017,4.1,3.4,4.8,False
+3000,Mannen,53700,35 tot 45 jaar,2018,3.2,2.8,3.8,False
+3000,Mannen,53700,35 tot 45 jaar,2019,3.5,3.0,4.1,False
+3000,Mannen,53700,35 tot 45 jaar,2020,2.7,2.3,3.3,False
+3000,Mannen,53700,35 tot 45 jaar,2021,2.0,1.6,2.5,False
+3000,Mannen,53700,35 tot 45 jaar,2022,2.9,2.4,3.4,False
+3000,Mannen,53700,35 tot 45 jaar,2023,2.3,1.9,2.8,False
+3000,Mannen,53700,35 tot 45 jaar,2024,2.6,2.2,3.1,False
+3000,Mannen,53700,35 tot 45 jaar,2025,2.8,2.4,3.4,False
+3000,Mannen,53800,45 tot 55 jaar,2014,3.8,3.3,4.4,False
+3000,Mannen,53800,45 tot 55 jaar,2015,2.9,2.4,3.4,False
+3000,Mannen,53800,45 tot 55 jaar,2016,3.1,2.7,3.6,False
+3000,Mannen,53800,45 tot 55 jaar,2017,3.1,2.7,3.7,False
+3000,Mannen,53800,45 tot 55 jaar,2018,3.4,3.0,3.8,False
+3000,Mannen,53800,45 tot 55 jaar,2019,3.4,3.0,3.9,False
+3000,Mannen,53800,45 tot 55 jaar,2020,2.5,2.1,3.0,False
+3000,Mannen,53800,45 tot 55 jaar,2021,2.9,2.5,3.5,False
+3000,Mannen,53800,45 tot 55 jaar,2022,2.9,2.4,3.4,False
+3000,Mannen,53800,45 tot 55 jaar,2023,2.6,2.2,3.1,False
+3000,Mannen,53800,45 tot 55 jaar,2024,2.5,2.1,3.0,False
+3000,Mannen,53800,45 tot 55 jaar,2025,2.2,1.8,2.6,False
+3000,Mannen,53900,55 tot 65 jaar,2014,3.2,2.7,3.8,False
+3000,Mannen,53900,55 tot 65 jaar,2015,3.2,2.7,3.7,False
+3000,Mannen,53900,55 tot 65 jaar,2016,2.7,2.3,3.2,False
+3000,Mannen,53900,55 tot 65 jaar,2017,3.4,2.9,4.0,False
+3000,Mannen,53900,55 tot 65 jaar,2018,3.0,2.6,3.4,False
+3000,Mannen,53900,55 tot 65 jaar,2019,4.0,3.5,4.5,False
+3000,Mannen,53900,55 tot 65 jaar,2020,2.4,2.1,2.8,False
+3000,Mannen,53900,55 tot 65 jaar,2021,2.9,2.5,3.4,False
+3000,Mannen,53900,55 tot 65 jaar,2022,3.0,2.6,3.4,False
+3000,Mannen,53900,55 tot 65 jaar,2023,3.0,2.6,3.5,False
+3000,Mannen,53900,55 tot 65 jaar,2024,2.7,2.3,3.1,False
+3000,Mannen,53900,55 tot 65 jaar,2025,2.5,2.1,2.9,False
+3000,Mannen,53925,65 tot 75 jaar,2014,1.6,0.7,3.6,False
+3000,Mannen,53925,65 tot 75 jaar,2015,0.2,0.0,1.7,False
+3000,Mannen,53925,65 tot 75 jaar,2016,1.5,0.8,2.8,False
+3000,Mannen,53925,65 tot 75 jaar,2017,1.3,0.6,2.7,False
+3000,Mannen,53925,65 tot 75 jaar,2018,1.6,1.0,2.6,False
+3000,Mannen,53925,65 tot 75 jaar,2019,2.1,1.4,3.2,False
+3000,Mannen,53925,65 tot 75 jaar,2020,1.7,1.1,2.7,False
+3000,Mannen,53925,65 tot 75 jaar,2021,1.4,0.8,2.3,False
+3000,Mannen,53925,65 tot 75 jaar,2022,1.8,1.2,2.7,False
+3000,Mannen,53925,65 tot 75 jaar,2023,2.1,1.4,3.0,False
+3000,Mannen,53925,65 tot 75 jaar,2024,1.7,1.2,2.5,False
+3000,Mannen,53925,65 tot 75 jaar,2025,2.0,1.4,2.8,False
+4000,Vrouwen,52052,15 tot 75 jaar,2014,2.9,2.6,3.2,False
+4000,Vrouwen,52052,15 tot 75 jaar,2015,2.6,2.4,2.8,False
+4000,Vrouwen,52052,15 tot 75 jaar,2016,2.6,2.4,2.8,False
+4000,Vrouwen,52052,15 tot 75 jaar,2017,2.8,2.6,3.0,False
+4000,Vrouwen,52052,15 tot 75 jaar,2018,2.8,2.6,3.0,False
+4000,Vrouwen,52052,15 tot 75 jaar,2019,2.7,2.5,2.9,False
+4000,Vrouwen,52052,15 tot 75 jaar,2020,2.2,2.0,2.4,False
+4000,Vrouwen,52052,15 tot 75 jaar,2021,2.2,2.0,2.4,False
+4000,Vrouwen,52052,15 tot 75 jaar,2022,2.2,2.0,2.4,False
+4000,Vrouwen,52052,15 tot 75 jaar,2023,2.5,2.3,2.7,False
+4000,Vrouwen,52052,15 tot 75 jaar,2024,2.2,2.0,2.4,False
+4000,Vrouwen,52052,15 tot 75 jaar,2025,2.2,2.0,2.4,False
+4000,Vrouwen,53050,15 tot 25 jaar,2014,3.4,2.7,4.2,False
+4000,Vrouwen,53050,15 tot 25 jaar,2015,3.1,2.6,3.8,False
+4000,Vrouwen,53050,15 tot 25 jaar,2016,3.2,2.7,3.9,False
+4000,Vrouwen,53050,15 tot 25 jaar,2017,4.0,3.3,4.7,False
+4000,Vrouwen,53050,15 tot 25 jaar,2018,3.2,2.8,3.8,False
+4000,Vrouwen,53050,15 tot 25 jaar,2019,3.2,2.8,3.8,False
+4000,Vrouwen,53050,15 tot 25 jaar,2020,2.7,2.2,3.3,False
+4000,Vrouwen,53050,15 tot 25 jaar,2021,2.5,1.9,3.1,False
+4000,Vrouwen,53050,15 tot 25 jaar,2022,2.9,2.4,3.5,False
+4000,Vrouwen,53050,15 tot 25 jaar,2023,3.3,2.8,3.9,False
+4000,Vrouwen,53050,15 tot 25 jaar,2024,2.6,2.1,3.1,False
+4000,Vrouwen,53050,15 tot 25 jaar,2025,3.2,2.7,3.9,False
+4000,Vrouwen,53500,25 tot 35 jaar,2014,2.9,2.3,3.6,False
+4000,Vrouwen,53500,25 tot 35 jaar,2015,2.8,2.3,3.5,False
+4000,Vrouwen,53500,25 tot 35 jaar,2016,3.0,2.5,3.6,False
+4000,Vrouwen,53500,25 tot 35 jaar,2017,2.8,2.3,3.4,False
+4000,Vrouwen,53500,25 tot 35 jaar,2018,2.9,2.5,3.4,False
+4000,Vrouwen,53500,25 tot 35 jaar,2019,2.6,2.1,3.1,False
+4000,Vrouwen,53500,25 tot 35 jaar,2020,2.4,2.0,2.9,False
+4000,Vrouwen,53500,25 tot 35 jaar,2021,2.6,2.1,3.2,False
+4000,Vrouwen,53500,25 tot 35 jaar,2022,2.1,1.7,2.5,False
+4000,Vrouwen,53500,25 tot 35 jaar,2023,2.7,2.2,3.2,False
+4000,Vrouwen,53500,25 tot 35 jaar,2024,2.1,1.7,2.5,False
+4000,Vrouwen,53500,25 tot 35 jaar,2025,2.2,1.8,2.6,False
+4000,Vrouwen,53700,35 tot 45 jaar,2014,2.6,2.1,3.2,False
+4000,Vrouwen,53700,35 tot 45 jaar,2015,2.0,1.6,2.5,False
+4000,Vrouwen,53700,35 tot 45 jaar,2016,2.5,2.0,3.1,False
+4000,Vrouwen,53700,35 tot 45 jaar,2017,2.3,1.9,2.9,False
+4000,Vrouwen,53700,35 tot 45 jaar,2018,2.3,1.9,2.8,False
+4000,Vrouwen,53700,35 tot 45 jaar,2019,2.3,1.9,2.8,False
+4000,Vrouwen,53700,35 tot 45 jaar,2020,1.8,1.5,2.3,False
+4000,Vrouwen,53700,35 tot 45 jaar,2021,1.7,1.4,2.2,False
+4000,Vrouwen,53700,35 tot 45 jaar,2022,1.8,1.4,2.3,False
+4000,Vrouwen,53700,35 tot 45 jaar,2023,1.9,1.5,2.3,False
+4000,Vrouwen,53700,35 tot 45 jaar,2024,2.2,1.8,2.6,False
+4000,Vrouwen,53700,35 tot 45 jaar,2025,1.8,1.4,2.2,False
+4000,Vrouwen,53800,45 tot 55 jaar,2014,2.9,2.5,3.5,False
+4000,Vrouwen,53800,45 tot 55 jaar,2015,2.6,2.2,3.1,False
+4000,Vrouwen,53800,45 tot 55 jaar,2016,1.9,1.5,2.3,False
+4000,Vrouwen,53800,45 tot 55 jaar,2017,2.5,2.1,3.1,False
+4000,Vrouwen,53800,45 tot 55 jaar,2018,2.8,2.4,3.2,False
+4000,Vrouwen,53800,45 tot 55 jaar,2019,2.6,2.2,3.0,False
+4000,Vrouwen,53800,45 tot 55 jaar,2020,2.2,1.8,2.6,False
+4000,Vrouwen,53800,45 tot 55 jaar,2021,2.0,1.7,2.5,False
+4000,Vrouwen,53800,45 tot 55 jaar,2022,2.1,1.7,2.5,False
+4000,Vrouwen,53800,45 tot 55 jaar,2023,2.3,1.9,2.7,False
+4000,Vrouwen,53800,45 tot 55 jaar,2024,1.9,1.5,2.3,False
+4000,Vrouwen,53800,45 tot 55 jaar,2025,1.9,1.5,2.3,False
+4000,Vrouwen,53900,55 tot 65 jaar,2014,2.8,2.2,3.4,False
+4000,Vrouwen,53900,55 tot 65 jaar,2015,2.6,2.1,3.2,False
+4000,Vrouwen,53900,55 tot 65 jaar,2016,2.7,2.2,3.3,False
+4000,Vrouwen,53900,55 tot 65 jaar,2017,2.7,2.2,3.2,False
+4000,Vrouwen,53900,55 tot 65 jaar,2018,2.8,2.4,3.3,False
+4000,Vrouwen,53900,55 tot 65 jaar,2019,2.9,2.4,3.3,False
+4000,Vrouwen,53900,55 tot 65 jaar,2020,2.3,1.9,2.7,False
+4000,Vrouwen,53900,55 tot 65 jaar,2021,2.3,1.9,2.8,False
+4000,Vrouwen,53900,55 tot 65 jaar,2022,2.3,1.9,2.8,False
+4000,Vrouwen,53900,55 tot 65 jaar,2023,2.3,1.9,2.8,False
+4000,Vrouwen,53900,55 tot 65 jaar,2024,2.3,1.9,2.7,False
+4000,Vrouwen,53900,55 tot 65 jaar,2025,2.2,1.8,2.7,False
+4000,Vrouwen,53925,65 tot 75 jaar,2014,4.1,1.6,10.1,False
+4000,Vrouwen,53925,65 tot 75 jaar,2015,0.0,0.0,,False
+4000,Vrouwen,53925,65 tot 75 jaar,2016,0.3,0.0,2.2,False
+4000,Vrouwen,53925,65 tot 75 jaar,2017,2.3,1.0,4.9,False
+4000,Vrouwen,53925,65 tot 75 jaar,2018,1.6,0.6,4.3,False
+4000,Vrouwen,53925,65 tot 75 jaar,2019,1.4,0.7,2.9,False
+4000,Vrouwen,53925,65 tot 75 jaar,2020,0.9,0.4,1.9,False
+4000,Vrouwen,53925,65 tot 75 jaar,2021,1.2,0.5,2.8,False
+4000,Vrouwen,53925,65 tot 75 jaar,2022,1.6,0.9,2.9,False
+4000,Vrouwen,53925,65 tot 75 jaar,2023,2.2,1.4,3.5,False
+4000,Vrouwen,53925,65 tot 75 jaar,2024,1.7,1.1,2.8,False
+4000,Vrouwen,53925,65 tot 75 jaar,2025,1.8,1.1,2.9,False

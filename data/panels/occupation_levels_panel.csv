@@ -1,0 +1,73 @@
+level_key,level_title,year,value,lo,hi,missing
+T001014,Totaal,2014,3.4,3.2,3.7,False
+T001014,Totaal,2015,3.0,2.8,3.2,False
+T001014,Totaal,2016,3.0,2.8,3.1,False
+T001014,Totaal,2017,3.4,3.2,3.5,False
+T001014,Totaal,2018,3.1,3.0,3.3,False
+T001014,Totaal,2019,3.3,3.1,3.4,False
+T001014,Totaal,2020,2.5,2.4,2.7,False
+T001014,Totaal,2021,2.6,2.4,2.8,False
+T001014,Totaal,2022,2.6,2.5,2.7,False
+T001014,Totaal,2023,2.7,2.5,2.8,False
+T001014,Totaal,2024,2.4,2.3,2.6,False
+T001014,Totaal,2025,2.5,2.4,2.7,False
+A000335,Beroepsniveau 1 (ISCO 2008),2014,4.0,3.3,4.9,False
+A000335,Beroepsniveau 1 (ISCO 2008),2015,4.0,3.4,4.8,False
+A000335,Beroepsniveau 1 (ISCO 2008),2016,4.1,3.4,4.9,False
+A000335,Beroepsniveau 1 (ISCO 2008),2017,4.1,3.5,4.9,False
+A000335,Beroepsniveau 1 (ISCO 2008),2018,4.0,3.4,4.7,False
+A000335,Beroepsniveau 1 (ISCO 2008),2019,4.4,3.8,5.2,False
+A000335,Beroepsniveau 1 (ISCO 2008),2020,4.0,3.4,4.7,False
+A000335,Beroepsniveau 1 (ISCO 2008),2021,4.5,3.8,5.4,False
+A000335,Beroepsniveau 1 (ISCO 2008),2022,4.4,3.8,5.2,False
+A000335,Beroepsniveau 1 (ISCO 2008),2023,4.1,3.5,4.8,False
+A000335,Beroepsniveau 1 (ISCO 2008),2024,3.4,2.8,4.1,False
+A000335,Beroepsniveau 1 (ISCO 2008),2025,4.0,3.3,4.7,False
+A000336,Beroepsniveau 2 (ISCO 2008),2014,4.6,4.3,5.0,False
+A000336,Beroepsniveau 2 (ISCO 2008),2015,4.2,3.9,4.5,False
+A000336,Beroepsniveau 2 (ISCO 2008),2016,3.9,3.6,4.2,False
+A000336,Beroepsniveau 2 (ISCO 2008),2017,4.5,4.2,4.9,False
+A000336,Beroepsniveau 2 (ISCO 2008),2018,4.0,3.7,4.3,False
+A000336,Beroepsniveau 2 (ISCO 2008),2019,4.4,4.1,4.7,False
+A000336,Beroepsniveau 2 (ISCO 2008),2020,3.4,3.1,3.7,False
+A000336,Beroepsniveau 2 (ISCO 2008),2021,3.7,3.4,4.0,False
+A000336,Beroepsniveau 2 (ISCO 2008),2022,3.6,3.3,3.9,False
+A000336,Beroepsniveau 2 (ISCO 2008),2023,3.7,3.4,4.0,False
+A000336,Beroepsniveau 2 (ISCO 2008),2024,3.5,3.2,3.8,False
+A000336,Beroepsniveau 2 (ISCO 2008),2025,3.6,3.3,3.9,False
+A000337,Beroepsniveau 3 (ISCO 2008),2014,3.4,2.9,3.9,False
+A000337,Beroepsniveau 3 (ISCO 2008),2015,2.5,2.2,2.9,False
+A000337,Beroepsniveau 3 (ISCO 2008),2016,3.0,2.7,3.5,False
+A000337,Beroepsniveau 3 (ISCO 2008),2017,3.4,3.0,3.9,False
+A000337,Beroepsniveau 3 (ISCO 2008),2018,3.3,3.0,3.7,False
+A000337,Beroepsniveau 3 (ISCO 2008),2019,3.3,2.9,3.6,False
+A000337,Beroepsniveau 3 (ISCO 2008),2020,2.2,1.9,2.6,False
+A000337,Beroepsniveau 3 (ISCO 2008),2021,2.4,2.1,2.8,False
+A000337,Beroepsniveau 3 (ISCO 2008),2022,2.5,2.2,2.9,False
+A000337,Beroepsniveau 3 (ISCO 2008),2023,2.6,2.3,3.0,False
+A000337,Beroepsniveau 3 (ISCO 2008),2024,2.5,2.2,2.8,False
+A000337,Beroepsniveau 3 (ISCO 2008),2025,2.3,2.0,2.7,False
+A000338,Beroepsniveau 4 (ISCO 2008),2014,1.8,1.5,2.0,False
+A000338,Beroepsniveau 4 (ISCO 2008),2015,1.4,1.2,1.6,False
+A000338,Beroepsniveau 4 (ISCO 2008),2016,1.3,1.1,1.5,False
+A000338,Beroepsniveau 4 (ISCO 2008),2017,1.6,1.4,1.8,False
+A000338,Beroepsniveau 4 (ISCO 2008),2018,1.5,1.4,1.7,False
+A000338,Beroepsniveau 4 (ISCO 2008),2019,1.5,1.3,1.7,False
+A000338,Beroepsniveau 4 (ISCO 2008),2020,1.3,1.1,1.5,False
+A000338,Beroepsniveau 4 (ISCO 2008),2021,1.1,0.9,1.3,False
+A000338,Beroepsniveau 4 (ISCO 2008),2022,1.1,1.0,1.3,False
+A000338,Beroepsniveau 4 (ISCO 2008),2023,1.3,1.2,1.5,False
+A000338,Beroepsniveau 4 (ISCO 2008),2024,1.2,1.0,1.3,False
+A000338,Beroepsniveau 4 (ISCO 2008),2025,1.2,1.1,1.4,False
+A000339,Beroepsniveau onbekend (ISCO 2008),2014,3.2,1.9,5.4,False
+A000339,Beroepsniveau onbekend (ISCO 2008),2015,4.4,2.7,7.1,False
+A000339,Beroepsniveau onbekend (ISCO 2008),2016,4.2,2.4,7.0,False
+A000339,Beroepsniveau onbekend (ISCO 2008),2017,2.1,1.2,3.7,False
+A000339,Beroepsniveau onbekend (ISCO 2008),2018,6.5,3.9,10.5,False
+A000339,Beroepsniveau onbekend (ISCO 2008),2019,3.1,1.4,6.5,False
+A000339,Beroepsniveau onbekend (ISCO 2008),2020,2.6,1.1,6.1,False
+A000339,Beroepsniveau onbekend (ISCO 2008),2021,2.1,0.9,4.7,False
+A000339,Beroepsniveau onbekend (ISCO 2008),2022,4.2,1.9,9.3,False
+A000339,Beroepsniveau onbekend (ISCO 2008),2023,6.8,3.6,12.3,False
+A000339,Beroepsniveau onbekend (ISCO 2008),2024,3.7,1.7,7.6,False
+A000339,Beroepsniveau onbekend (ISCO 2008),2025,3.9,1.8,8.0,False

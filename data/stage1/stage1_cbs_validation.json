@@ -1,0 +1,1945 @@
+{
+  "n_assertions": 262,
+  "n_pass": 262,
+  "n_fail": 0,
+  "assertions": [
+    {
+      "id": "val.manifest.agg",
+      "check": "manifest aggregate",
+      "expected": "686a4cc85507727f28990d1ee94c826d287bff8e27b0b3b580f21a662939679b",
+      "actual": "686a4cc85507727f28990d1ee94c826d287bff8e27b0b3b580f21a662939679b",
+      "pass": true
+    },
+    {
+      "id": "val.manifest.n",
+      "check": "manifest file count",
+      "expected": 42,
+      "actual": 42,
+      "pass": true
+    },
+    {
+      "id": "val.hash.83052NED_catgroups.json",
+      "check": "hash cbs/83052NED_catgroups.json",
+      "expected": "cb317bb4f8e7b3d2910f1539edfd29318c2c5a82cc393a8e15ce2fe043e71d5b",
+      "actual": "cb317bb4f8e7b3d2910f1539edfd29318c2c5a82cc393a8e15ce2fe043e71d5b",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83052NED_data.json",
+      "check": "hash cbs/83052NED_data.json",
+      "expected": "cb3a5b11c20be3de45a200a71ce2e4058afb18e07b6a43f37bc8e8eaa17ca7dd",
+      "actual": "cb3a5b11c20be3de45a200a71ce2e4058afb18e07b6a43f37bc8e8eaa17ca7dd",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83052NED_Geslacht_labels.json",
+      "check": "hash cbs/83052NED_Geslacht_labels.json",
+      "expected": "e9bccb7042679b1b2248e0b88d670fcf48aaeb220122930c0df35505e6e934a2",
+      "actual": "e9bccb7042679b1b2248e0b88d670fcf48aaeb220122930c0df35505e6e934a2",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83052NED_Leeftijd_labels.json",
+      "check": "hash cbs/83052NED_Leeftijd_labels.json",
+      "expected": "84ad955b3fc646c1a5086770779473abf69fe66da23ed84602c416a1cee41cdd",
+      "actual": "84ad955b3fc646c1a5086770779473abf69fe66da23ed84602c416a1cee41cdd",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83052NED_props.json",
+      "check": "hash cbs/83052NED_props.json",
+      "expected": "d28e8e2791ffc0cb170f5f49f86d23324e66a4ec9f85132e9081518b5e982acc",
+      "actual": "d28e8e2791ffc0cb170f5f49f86d23324e66a4ec9f85132e9081518b5e982acc",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83052NED_tableinfos.json",
+      "check": "hash cbs/83052NED_tableinfos.json",
+      "expected": "061da8cbb4af9879d59f11e0c51f21b7416cf1b8fe1ad93dc38de5638eb4ca39",
+      "actual": "061da8cbb4af9879d59f11e0c51f21b7416cf1b8fe1ad93dc38de5638eb4ca39",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83158NED_BedrijfstakkenBranchesSBI2008_labels.json",
+      "check": "hash cbs/83158NED_BedrijfstakkenBranchesSBI2008_labels.json",
+      "expected": "94aab649f5dcaa325f7d00d355cd9d69ef49c11c6878be36b93a8da4cea5113d",
+      "actual": "94aab649f5dcaa325f7d00d355cd9d69ef49c11c6878be36b93a8da4cea5113d",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83158NED_catgroups.json",
+      "check": "hash cbs/83158NED_catgroups.json",
+      "expected": "159b57dc499254c509bde06997671b7aa860ed41b83b374fa0bcd4f16cf4bc5b",
+      "actual": "159b57dc499254c509bde06997671b7aa860ed41b83b374fa0bcd4f16cf4bc5b",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83158NED_data.json",
+      "check": "hash cbs/83158NED_data.json",
+      "expected": "a551fb7f95f42d0550a5076972bc3ad2840733fe1a83bb6ca934344c54e038d0",
+      "actual": "a551fb7f95f42d0550a5076972bc3ad2840733fe1a83bb6ca934344c54e038d0",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83158NED_props.json",
+      "check": "hash cbs/83158NED_props.json",
+      "expected": "0dfa18c0ee51e4f8cec88d19a4e783b889b5df757bf2c482526cd228e362b972",
+      "actual": "0dfa18c0ee51e4f8cec88d19a4e783b889b5df757bf2c482526cd228e362b972",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83158NED_tableinfos.json",
+      "check": "hash cbs/83158NED_tableinfos.json",
+      "expected": "98a18ccedee1aa5902836eee760ccd3c18e2004e4dfcaaafe24ab3822fc48c56",
+      "actual": "98a18ccedee1aa5902836eee760ccd3c18e2004e4dfcaaafe24ab3822fc48c56",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83731NED_catgroups.json",
+      "check": "hash cbs/83731NED_catgroups.json",
+      "expected": "f8ec245ede3e8a6b9c435d763eb562eb3d17ff8c938f8748fba3546ae552a19b",
+      "actual": "f8ec245ede3e8a6b9c435d763eb562eb3d17ff8c938f8748fba3546ae552a19b",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83731NED_data.json",
+      "check": "hash cbs/83731NED_data.json",
+      "expected": "fd2a8d567f1e213d479553a66dcc8f17ed0fc5e6817b40b6e5d3f838fb739669",
+      "actual": "fd2a8d567f1e213d479553a66dcc8f17ed0fc5e6817b40b6e5d3f838fb739669",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83731NED_Geslacht_labels.json",
+      "check": "hash cbs/83731NED_Geslacht_labels.json",
+      "expected": "8001b8476c11f3409c88a01be5f932287e68afba10ada130dfd00fc4c45024b4",
+      "actual": "8001b8476c11f3409c88a01be5f932287e68afba10ada130dfd00fc4c45024b4",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83731NED_Leeftijd_labels.json",
+      "check": "hash cbs/83731NED_Leeftijd_labels.json",
+      "expected": "2640ac5ff2da3a3be923fb20a424431189b1b0128bd8a512b99e3a5f70631edb",
+      "actual": "2640ac5ff2da3a3be923fb20a424431189b1b0128bd8a512b99e3a5f70631edb",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83731NED_props.json",
+      "check": "hash cbs/83731NED_props.json",
+      "expected": "8e1214b420d5862bb27fc26cd92713300a2962056eba82b1b55163f6f7057d36",
+      "actual": "8e1214b420d5862bb27fc26cd92713300a2962056eba82b1b55163f6f7057d36",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83731NED_tableinfos.json",
+      "check": "hash cbs/83731NED_tableinfos.json",
+      "expected": "23a2402d62fea92748c6da85a9b5ac09f9a5700bd964d19d82d7f11d333433f3",
+      "actual": "23a2402d62fea92748c6da85a9b5ac09f9a5700bd964d19d82d7f11d333433f3",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83732NED_catgroups.json",
+      "check": "hash cbs/83732NED_catgroups.json",
+      "expected": "3b640c7ec1a3073b115080fa138f7c501372e59a9653fa2bc8087367e5b1f6be",
+      "actual": "3b640c7ec1a3073b115080fa138f7c501372e59a9653fa2bc8087367e5b1f6be",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83732NED_data.json",
+      "check": "hash cbs/83732NED_data.json",
+      "expected": "63604d6c621ea7dae0f7f0d6cbc9b3dc44df63f4a8c5335590a4887a48312019",
+      "actual": "63604d6c621ea7dae0f7f0d6cbc9b3dc44df63f4a8c5335590a4887a48312019",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83732NED_props.json",
+      "check": "hash cbs/83732NED_props.json",
+      "expected": "63868b202174d3787ec3366be5e40d411346e4817b07210cd8c4d95591f5116b",
+      "actual": "63868b202174d3787ec3366be5e40d411346e4817b07210cd8c4d95591f5116b",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83732NED_tableinfos.json",
+      "check": "hash cbs/83732NED_tableinfos.json",
+      "expected": "cda5a88ffaf9dbfccdf0b72df5ca6884880520f739a3ff6ef678bead2d84021c",
+      "actual": "cda5a88ffaf9dbfccdf0b72df5ca6884880520f739a3ff6ef678bead2d84021c",
+      "pass": true
+    },
+    {
+      "id": "val.hash.83732NED_TypeZelfstandigOndernemer_labels.json",
+      "check": "hash cbs/83732NED_TypeZelfstandigOndernemer_labels.json",
+      "expected": "70029342fb099044543dc2085b72116eb233341eb0e897af3200e89d3030c5e0",
+      "actual": "70029342fb099044543dc2085b72116eb233341eb0e897af3200e89d3030c5e0",
+      "pass": true
+    },
+    {
+      "id": "val.hash.84030NED_catgroups.json",
+      "check": "hash cbs/84030NED_catgroups.json",
+      "expected": "8a3e1fcee59027dba97e4457ec78eb604ca238151a098b952878d45390a152d1",
+      "actual": "8a3e1fcee59027dba97e4457ec78eb604ca238151a098b952878d45390a152d1",
+      "pass": true
+    },
+    {
+      "id": "val.hash.84030NED_data.json",
+      "check": "hash cbs/84030NED_data.json",
+      "expected": "1ca7a244e9081d217a7673efe323862e00048573f714744921e3fb1e6e9baa54",
+      "actual": "1ca7a244e9081d217a7673efe323862e00048573f714744921e3fb1e6e9baa54",
+      "pass": true
+    },
+    {
+      "id": "val.hash.84030NED_KenmerkenArbeidsongeval_labels.json",
+      "check": "hash cbs/84030NED_KenmerkenArbeidsongeval_labels.json",
+      "expected": "2dbcb8667f829ea540d52a9294ab607d24956f95114262283fa3419a1b12bff4",
+      "actual": "2dbcb8667f829ea540d52a9294ab607d24956f95114262283fa3419a1b12bff4",
+      "pass": true
+    },
+    {
+      "id": "val.hash.84030NED_props.json",
+      "check": "hash cbs/84030NED_props.json",
+      "expected": "2633e82b47bd38be2a5ece7e292dea5ab67d1cdd5fe27cf01143c3765f233fe5",
+      "actual": "2633e82b47bd38be2a5ece7e292dea5ab67d1cdd5fe27cf01143c3765f233fe5",
+      "pass": true
+    },
+    {
+      "id": "val.hash.84030NED_tableinfos.json",
+      "check": "hash cbs/84030NED_tableinfos.json",
+      "expected": "b215d4cead2e2babb3703d147b8497a773b8b4074766311146de29aae720c7a9",
+      "actual": "b215d4cead2e2babb3703d147b8497a773b8b4074766311146de29aae720c7a9",
+      "pass": true
+    },
+    {
+      "id": "val.hash.84031NED_Bedrijfskenmerken_labels.json",
+      "check": "hash cbs/84031NED_Bedrijfskenmerken_labels.json",
+      "expected": "79cdb8e524405fc77de9ceff7e0b5db058d00e763790ef1df0f82993c9e6d0ef",
+      "actual": "79cdb8e524405fc77de9ceff7e0b5db058d00e763790ef1df0f82993c9e6d0ef",
+      "pass": true
+    },
+    {
+      "id": "val.hash.84031NED_catgroups.json",
+      "check": "hash cbs/84031NED_catgroups.json",
+      "expected": "826975546b54d4dad2fb1f0b9b31c0b715e950a6be14a2c9f89a0f99523a8014",
+      "actual": "826975546b54d4dad2fb1f0b9b31c0b715e950a6be14a2c9f89a0f99523a8014",
+      "pass": true
+    },
+    {
+      "id": "val.hash.84031NED_data.json",
+      "check": "hash cbs/84031NED_data.json",
+      "expected": "45dda1b4d5c9650f3ad20ef9c14b49271cebf24e1fa8ef2425d7f4dc6b1e1276",
+      "actual": "45dda1b4d5c9650f3ad20ef9c14b49271cebf24e1fa8ef2425d7f4dc6b1e1276",
+      "pass": true
+    },
+    {
+      "id": "val.hash.84031NED_props.json",
+      "check": "hash cbs/84031NED_props.json",
+      "expected": "9bd68a1fe1738e6816268d5ce4bffbf0b484f107d4ce2dde034fd79e7d1b5875",
+      "actual": "9bd68a1fe1738e6816268d5ce4bffbf0b484f107d4ce2dde034fd79e7d1b5875",
+      "pass": true
+    },
+    {
+      "id": "val.hash.84031NED_tableinfos.json",
+      "check": "hash cbs/84031NED_tableinfos.json",
+      "expected": "c6fb45fc3d2dd198680e43dcd7b60871c7b83571a2a26bcd8cd0911d7ebe816c",
+      "actual": "c6fb45fc3d2dd198680e43dcd7b60871c7b83571a2a26bcd8cd0911d7ebe816c",
+      "pass": true
+    },
+    {
+      "id": "val.hash.84433NED_Beroep_labels.json",
+      "check": "hash cbs/84433NED_Beroep_labels.json",
+      "expected": "7eaa6176c5601da3427a5c620381dbb0199ea8ba49e05a15fd0d522b7cdefca3",
+      "actual": "7eaa6176c5601da3427a5c620381dbb0199ea8ba49e05a15fd0d522b7cdefca3",
+      "pass": true
+    },
+    {
+      "id": "val.hash.84433NED_catgroups.json",
+      "check": "hash cbs/84433NED_catgroups.json",
+      "expected": "1058dfe7ea10dbaaf65ec1ab519882f1907a814aa6c366831a80822c0210145f",
+      "actual": "1058dfe7ea10dbaaf65ec1ab519882f1907a814aa6c366831a80822c0210145f",
+      "pass": true
+    },
+    {
+      "id": "val.hash.84433NED_data.json",
+      "check": "hash cbs/84433NED_data.json",
+      "expected": "5d389f2923016373804a370aecd3124efca4c89aa9d86e6ac64944171834cbdb",
+      "actual": "5d389f2923016373804a370aecd3124efca4c89aa9d86e6ac64944171834cbdb",
+      "pass": true
+    },
+    {
+      "id": "val.hash.84433NED_props.json",
+      "check": "hash cbs/84433NED_props.json",
+      "expected": "0ce9e408e9dc9eb386d413e099799fc9d73cb99a883bfcf2b5d122cac74333c3",
+      "actual": "0ce9e408e9dc9eb386d413e099799fc9d73cb99a883bfcf2b5d122cac74333c3",
+      "pass": true
+    },
+    {
+      "id": "val.hash.84433NED_tableinfos.json",
+      "check": "hash cbs/84433NED_tableinfos.json",
+      "expected": "36a7b3bd836c4a919becc5c4866368d4188e082d167bfe51d11946227556c0cd",
+      "actual": "36a7b3bd836c4a919becc5c4866368d4188e082d167bfe51d11946227556c0cd",
+      "pass": true
+    },
+    {
+      "id": "val.hash.85568NED_catgroups.json",
+      "check": "hash cbs/85568NED_catgroups.json",
+      "expected": "08e92aa2d3e7a81a18d99648e541b45d33ed714bce4a25e7e979ff39ebdc6e53",
+      "actual": "08e92aa2d3e7a81a18d99648e541b45d33ed714bce4a25e7e979ff39ebdc6e53",
+      "pass": true
+    },
+    {
+      "id": "val.hash.85568NED_data.json",
+      "check": "hash cbs/85568NED_data.json",
+      "expected": "08ad49b4b4d0cf50cf6fd9f79da535c4283fad97b90983b7681be299bbe56a69",
+      "actual": "08ad49b4b4d0cf50cf6fd9f79da535c4283fad97b90983b7681be299bbe56a69",
+      "pass": true
+    },
+    {
+      "id": "val.hash.85568NED_KenmerkenWerknemers_labels.json",
+      "check": "hash cbs/85568NED_KenmerkenWerknemers_labels.json",
+      "expected": "4b44bc5efbe78f325439ad2d6e8938792323395d510222580e8153ba4539efbf",
+      "actual": "4b44bc5efbe78f325439ad2d6e8938792323395d510222580e8153ba4539efbf",
+      "pass": true
+    },
+    {
+      "id": "val.hash.85568NED_props.json",
+      "check": "hash cbs/85568NED_props.json",
+      "expected": "72f144180943cf03cb4cb69eb6dcef7ac4deabd4853fe16318e87a7a681cbbeb",
+      "actual": "72f144180943cf03cb4cb69eb6dcef7ac4deabd4853fe16318e87a7a681cbbeb",
+      "pass": true
+    },
+    {
+      "id": "val.hash.85568NED_tableinfos.json",
+      "check": "hash cbs/85568NED_tableinfos.json",
+      "expected": "c3de552e43f8faa2e71422fd8965ec2aa659205c3aa720ffdb9c002242cb6823",
+      "actual": "c3de552e43f8faa2e71422fd8965ec2aa659205c3aa720ffdb9c002242cb6823",
+      "pass": true
+    },
+    {
+      "id": "val.unique.83158NED",
+      "check": "83158NED unique (dim,marges,period)",
+      "expected": 1080,
+      "actual": 1080,
+      "pass": true
+    },
+    {
+      "id": "val.parse.83158NED",
+      "check": "83158NED malformed numeric cells",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.marges.83158NED",
+      "check": "83158NED every key-period has 3 marges",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.ciorder.83158NED",
+      "check": "83158NED CI encloses value",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.cibounds.83158NED",
+      "check": "83158NED CI within 0-100",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.unique.84433NED",
+      "check": "84433NED unique (dim,marges,period)",
+      "expected": 5400,
+      "actual": 5400,
+      "pass": true
+    },
+    {
+      "id": "val.parse.84433NED",
+      "check": "84433NED malformed numeric cells",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.marges.84433NED",
+      "check": "84433NED every key-period has 3 marges",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.ciorder.84433NED",
+      "check": "84433NED CI encloses value",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.cibounds.84433NED",
+      "check": "84433NED CI within 0-100",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.unique.83052NED",
+      "check": "83052NED unique (dim,marges,period)",
+      "expected": 756,
+      "actual": 756,
+      "pass": true
+    },
+    {
+      "id": "val.parse.83052NED",
+      "check": "83052NED malformed numeric cells",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.marges.83052NED",
+      "check": "83052NED every key-period has 3 marges",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.ciorder.83052NED",
+      "check": "83052NED CI encloses value",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.cibounds.83052NED",
+      "check": "83052NED CI within 0-100",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.unique.85568NED",
+      "check": "85568NED unique (dim,marges,period)",
+      "expected": 540,
+      "actual": 540,
+      "pass": true
+    },
+    {
+      "id": "val.parse.85568NED",
+      "check": "85568NED malformed numeric cells",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.marges.85568NED",
+      "check": "85568NED every key-period has 3 marges",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.ciorder.85568NED",
+      "check": "85568NED CI encloses value",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.cibounds.85568NED",
+      "check": "85568NED CI within 0-100",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.unique.84030NED",
+      "check": "84030NED unique (dim,marges,period)",
+      "expected": 1749,
+      "actual": 1749,
+      "pass": true
+    },
+    {
+      "id": "val.parse.84030NED",
+      "check": "84030NED malformed numeric cells",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.marges.84030NED",
+      "check": "84030NED every key-period has 3 marges",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.ciorder.84030NED",
+      "check": "84030NED CI encloses value",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.unique.84031NED",
+      "check": "84031NED unique (dim,marges,period)",
+      "expected": 1188,
+      "actual": 1188,
+      "pass": true
+    },
+    {
+      "id": "val.parse.84031NED",
+      "check": "84031NED malformed numeric cells",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.marges.84031NED",
+      "check": "84031NED every key-period has 3 marges",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.ciorder.84031NED",
+      "check": "84031NED CI encloses value",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.unique.83731NED",
+      "check": "83731NED unique (dim,marges,period)",
+      "expected": 378,
+      "actual": 378,
+      "pass": true
+    },
+    {
+      "id": "val.parse.83731NED",
+      "check": "83731NED malformed numeric cells",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.marges.83731NED",
+      "check": "83731NED every key-period has 3 marges",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.ciorder.83731NED",
+      "check": "83731NED CI encloses value",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.cibounds.83731NED",
+      "check": "83731NED CI within 0-100",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.unique.83732NED",
+      "check": "83732NED unique (dim,marges,period)",
+      "expected": 90,
+      "actual": 90,
+      "pass": true
+    },
+    {
+      "id": "val.parse.83732NED",
+      "check": "83732NED malformed numeric cells",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.marges.83732NED",
+      "check": "83732NED every key-period has 3 marges",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.ciorder.83732NED",
+      "check": "83732NED CI encloses value",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.cibounds.83732NED",
+      "check": "83732NED CI within 0-100",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.annual.2014",
+      "check": "83158 total 2014",
+      "expected": 3.4,
+      "actual": 3.4,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2014.84433NED",
+      "check": "2014 total equals 84433NED",
+      "expected": 3.4,
+      "actual": 3.4,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2014.85568NED",
+      "check": "2014 total equals 85568NED",
+      "expected": 3.4,
+      "actual": 3.4,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2014.83052",
+      "check": "2014 total equals 83052",
+      "expected": 3.4,
+      "actual": 3.4,
+      "pass": true
+    },
+    {
+      "id": "val.annual.2015",
+      "check": "83158 total 2015",
+      "expected": 3.0,
+      "actual": 3.0,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2015.84433NED",
+      "check": "2015 total equals 84433NED",
+      "expected": 3.0,
+      "actual": 3.0,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2015.85568NED",
+      "check": "2015 total equals 85568NED",
+      "expected": 3.0,
+      "actual": 3.0,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2015.83052",
+      "check": "2015 total equals 83052",
+      "expected": 3.0,
+      "actual": 3.0,
+      "pass": true
+    },
+    {
+      "id": "val.annual.2016",
+      "check": "83158 total 2016",
+      "expected": 3.0,
+      "actual": 3.0,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2016.84433NED",
+      "check": "2016 total equals 84433NED",
+      "expected": 3.0,
+      "actual": 3.0,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2016.85568NED",
+      "check": "2016 total equals 85568NED",
+      "expected": 3.0,
+      "actual": 3.0,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2016.83052",
+      "check": "2016 total equals 83052",
+      "expected": 3.0,
+      "actual": 3.0,
+      "pass": true
+    },
+    {
+      "id": "val.annual.2017",
+      "check": "83158 total 2017",
+      "expected": 3.4,
+      "actual": 3.4,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2017.84433NED",
+      "check": "2017 total equals 84433NED",
+      "expected": 3.4,
+      "actual": 3.4,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2017.85568NED",
+      "check": "2017 total equals 85568NED",
+      "expected": 3.4,
+      "actual": 3.4,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2017.83052",
+      "check": "2017 total equals 83052",
+      "expected": 3.4,
+      "actual": 3.4,
+      "pass": true
+    },
+    {
+      "id": "val.annual.2018",
+      "check": "83158 total 2018",
+      "expected": 3.1,
+      "actual": 3.1,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2018.84433NED",
+      "check": "2018 total equals 84433NED",
+      "expected": 3.1,
+      "actual": 3.1,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2018.85568NED",
+      "check": "2018 total equals 85568NED",
+      "expected": 3.1,
+      "actual": 3.1,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2018.83052",
+      "check": "2018 total equals 83052",
+      "expected": 3.1,
+      "actual": 3.1,
+      "pass": true
+    },
+    {
+      "id": "val.annual.2019",
+      "check": "83158 total 2019",
+      "expected": 3.3,
+      "actual": 3.3,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2019.84433NED",
+      "check": "2019 total equals 84433NED",
+      "expected": 3.3,
+      "actual": 3.3,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2019.85568NED",
+      "check": "2019 total equals 85568NED",
+      "expected": 3.3,
+      "actual": 3.3,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2019.83052",
+      "check": "2019 total equals 83052",
+      "expected": 3.3,
+      "actual": 3.3,
+      "pass": true
+    },
+    {
+      "id": "val.annual.2020",
+      "check": "83158 total 2020",
+      "expected": 2.5,
+      "actual": 2.5,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2020.84433NED",
+      "check": "2020 total equals 84433NED",
+      "expected": 2.5,
+      "actual": 2.5,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2020.85568NED",
+      "check": "2020 total equals 85568NED",
+      "expected": 2.5,
+      "actual": 2.5,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2020.83052",
+      "check": "2020 total equals 83052",
+      "expected": 2.5,
+      "actual": 2.5,
+      "pass": true
+    },
+    {
+      "id": "val.annual.2021",
+      "check": "83158 total 2021",
+      "expected": 2.6,
+      "actual": 2.6,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2021.84433NED",
+      "check": "2021 total equals 84433NED",
+      "expected": 2.6,
+      "actual": 2.6,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2021.85568NED",
+      "check": "2021 total equals 85568NED",
+      "expected": 2.6,
+      "actual": 2.6,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2021.83052",
+      "check": "2021 total equals 83052",
+      "expected": 2.6,
+      "actual": 2.6,
+      "pass": true
+    },
+    {
+      "id": "val.annual.2022",
+      "check": "83158 total 2022",
+      "expected": 2.6,
+      "actual": 2.6,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2022.84433NED",
+      "check": "2022 total equals 84433NED",
+      "expected": 2.6,
+      "actual": 2.6,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2022.85568NED",
+      "check": "2022 total equals 85568NED",
+      "expected": 2.6,
+      "actual": 2.6,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2022.83052",
+      "check": "2022 total equals 83052",
+      "expected": 2.6,
+      "actual": 2.6,
+      "pass": true
+    },
+    {
+      "id": "val.annual.2023",
+      "check": "83158 total 2023",
+      "expected": 2.7,
+      "actual": 2.7,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2023.84433NED",
+      "check": "2023 total equals 84433NED",
+      "expected": 2.7,
+      "actual": 2.7,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2023.85568NED",
+      "check": "2023 total equals 85568NED",
+      "expected": 2.7,
+      "actual": 2.7,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2023.83052",
+      "check": "2023 total equals 83052",
+      "expected": 2.7,
+      "actual": 2.7,
+      "pass": true
+    },
+    {
+      "id": "val.annual.2024",
+      "check": "83158 total 2024",
+      "expected": 2.4,
+      "actual": 2.4,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2024.84433NED",
+      "check": "2024 total equals 84433NED",
+      "expected": 2.4,
+      "actual": 2.4,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2024.85568NED",
+      "check": "2024 total equals 85568NED",
+      "expected": 2.4,
+      "actual": 2.4,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2024.83052",
+      "check": "2024 total equals 83052",
+      "expected": 2.4,
+      "actual": 2.4,
+      "pass": true
+    },
+    {
+      "id": "val.annual.2025",
+      "check": "83158 total 2025",
+      "expected": 2.5,
+      "actual": 2.5,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2025.84433NED",
+      "check": "2025 total equals 84433NED",
+      "expected": 2.5,
+      "actual": 2.5,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2025.85568NED",
+      "check": "2025 total equals 85568NED",
+      "expected": 2.5,
+      "actual": 2.5,
+      "pass": true
+    },
+    {
+      "id": "val.cross.2025.83052",
+      "check": "2025 total equals 83052",
+      "expected": 2.5,
+      "actual": 2.5,
+      "pass": true
+    },
+    {
+      "id": "val.pct.2014_2015",
+      "check": "2014->2015 pct",
+      "expected": -11.76,
+      "actual": -11.76,
+      "pass": true
+    },
+    {
+      "id": "val.pct.2015_2016",
+      "check": "2015->2016 pct",
+      "expected": 0.0,
+      "actual": 0.0,
+      "pass": true
+    },
+    {
+      "id": "val.pct.2016_2017",
+      "check": "2016->2017 pct",
+      "expected": 13.33,
+      "actual": 13.33,
+      "pass": true
+    },
+    {
+      "id": "val.pct.2017_2018",
+      "check": "2017->2018 pct",
+      "expected": -8.82,
+      "actual": -8.82,
+      "pass": true
+    },
+    {
+      "id": "val.pct.2018_2019",
+      "check": "2018->2019 pct",
+      "expected": 6.45,
+      "actual": 6.45,
+      "pass": true
+    },
+    {
+      "id": "val.pct.2019_2020",
+      "check": "2019->2020 pct",
+      "expected": -24.24,
+      "actual": -24.24,
+      "pass": true
+    },
+    {
+      "id": "val.pct.2020_2021",
+      "check": "2020->2021 pct",
+      "expected": 4.0,
+      "actual": 4.0,
+      "pass": true
+    },
+    {
+      "id": "val.pct.2021_2022",
+      "check": "2021->2022 pct",
+      "expected": 0.0,
+      "actual": 0.0,
+      "pass": true
+    },
+    {
+      "id": "val.pct.2022_2023",
+      "check": "2022->2023 pct",
+      "expected": 3.85,
+      "actual": 3.85,
+      "pass": true
+    },
+    {
+      "id": "val.pct.2023_2024",
+      "check": "2023->2024 pct",
+      "expected": -11.11,
+      "actual": -11.11,
+      "pass": true
+    },
+    {
+      "id": "val.pct.2024_2025",
+      "check": "2024->2025 pct",
+      "expected": 4.17,
+      "actual": 4.17,
+      "pass": true
+    },
+    {
+      "id": "val.close.abs.2014",
+      "check": "2014 absence closure |diff|<=0.1",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.inj.2014",
+      "check": "2014 injury closure |diff|<=0.2",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.nested.2014",
+      "check": "2014 4+ <= 1+",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.abs.2015",
+      "check": "2015 absence closure |diff|<=0.1",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.inj.2015",
+      "check": "2015 injury closure |diff|<=0.2",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.nested.2015",
+      "check": "2015 4+ <= 1+",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.abs.2016",
+      "check": "2016 absence closure |diff|<=0.1",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.inj.2016",
+      "check": "2016 injury closure |diff|<=0.2",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.nested.2016",
+      "check": "2016 4+ <= 1+",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.abs.2017",
+      "check": "2017 absence closure |diff|<=0.1",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.inj.2017",
+      "check": "2017 injury closure |diff|<=0.2",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.nested.2017",
+      "check": "2017 4+ <= 1+",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.abs.2018",
+      "check": "2018 absence closure |diff|<=0.1",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.inj.2018",
+      "check": "2018 injury closure |diff|<=0.2",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.nested.2018",
+      "check": "2018 4+ <= 1+",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.abs.2019",
+      "check": "2019 absence closure |diff|<=0.1",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.inj.2019",
+      "check": "2019 injury closure |diff|<=0.2",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.nested.2019",
+      "check": "2019 4+ <= 1+",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.abs.2020",
+      "check": "2020 absence closure |diff|<=0.1",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.inj.2020",
+      "check": "2020 injury closure |diff|<=0.2",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.nested.2020",
+      "check": "2020 4+ <= 1+",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.abs.2021",
+      "check": "2021 absence closure |diff|<=0.1",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.inj.2021",
+      "check": "2021 injury closure |diff|<=0.2",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.nested.2021",
+      "check": "2021 4+ <= 1+",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.abs.2022",
+      "check": "2022 absence closure |diff|<=0.1",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.inj.2022",
+      "check": "2022 injury closure |diff|<=0.2",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.nested.2022",
+      "check": "2022 4+ <= 1+",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.abs.2023",
+      "check": "2023 absence closure |diff|<=0.1",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.inj.2023",
+      "check": "2023 injury closure |diff|<=0.2",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.nested.2023",
+      "check": "2023 4+ <= 1+",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.abs.2024",
+      "check": "2024 absence closure |diff|<=0.1",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.inj.2024",
+      "check": "2024 injury closure |diff|<=0.2",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.nested.2024",
+      "check": "2024 4+ <= 1+",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.abs.2025",
+      "check": "2025 absence closure |diff|<=0.1",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.close.inj.2025",
+      "check": "2025 injury closure |diff|<=0.2",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.nested.2025",
+      "check": "2025 4+ <= 1+",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.miss.83158",
+      "check": "83158 missing",
+      "expected": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "actual": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "val.miss.84433",
+      "check": "84433 missing",
+      "expected": [
+        10,
+        5,
+        6,
+        8,
+        5,
+        5,
+        5,
+        11,
+        6,
+        5,
+        6,
+        6
+      ],
+      "actual": [
+        10,
+        5,
+        6,
+        8,
+        5,
+        5,
+        5,
+        11,
+        6,
+        5,
+        6,
+        6
+      ],
+      "pass": true
+    },
+    {
+      "id": "val.dec1.83158NED",
+      "check": "83158NED one-decimal percentages",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.dec1.84433NED",
+      "check": "84433NED one-decimal percentages",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.dec1.83052NED",
+      "check": "83052NED one-decimal percentages",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.dec1.85568NED",
+      "check": "85568NED one-decimal percentages",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "id": "val.ind.n",
+      "check": "industry comparable 28",
+      "expected": 28,
+      "actual": 28,
+      "pass": true
+    },
+    {
+      "id": "val.ind.ci",
+      "check": "industry overlap/non/upper-missing",
+      "expected": [
+        25,
+        2,
+        1
+      ],
+      "actual": [
+        25,
+        2,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "val.ind.sections",
+      "check": "sections count 20",
+      "expected": 20,
+      "actual": 20,
+      "pass": true
+    },
+    {
+      "id": "val.ind.section.ci",
+      "check": "section overlap/non/upper-missing",
+      "expected": [
+        17,
+        2,
+        1
+      ],
+      "actual": [
+        17,
+        2,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "val.ind.chg.301000",
+      "check": "industry 301000 pct",
+      "expected": -57.69,
+      "actual": -57.69,
+      "pass": true
+    },
+    {
+      "id": "val.ind.chg.383100",
+      "check": "industry 383100 pct",
+      "expected": 45.45,
+      "actual": 45.45,
+      "pass": true
+    },
+    {
+      "id": "val.ind.chg.389100",
+      "check": "industry 389100 pct",
+      "expected": 20.0,
+      "actual": 20.0,
+      "pass": true
+    },
+    {
+      "id": "val.ind.chg.435500",
+      "check": "industry 435500 pct",
+      "expected": -68.97,
+      "actual": -68.97,
+      "pass": true
+    },
+    {
+      "id": "val.occ",
+      "check": "occupation detail comparable/overlap/non/unknown",
+      "expected": [
+        138,
+        133,
+        1,
+        4
+      ],
+      "actual": [
+        138,
+        133,
+        1,
+        4
+      ],
+      "pass": true
+    },
+    {
+      "id": "val.occ.unknown",
+      "check": "occupation unknown level 2025",
+      "expected": 3.9,
+      "actual": 3.9,
+      "pass": true
+    },
+    {
+      "id": "val.a30a31.2014",
+      "check": "84030=84031 total 2014",
+      "expected": 88.0,
+      "actual": 88.0,
+      "pass": true
+    },
+    {
+      "id": "val.a30a31.2015",
+      "check": "84030=84031 total 2015",
+      "expected": 73.0,
+      "actual": 73.0,
+      "pass": true
+    },
+    {
+      "id": "val.a30a31.2016",
+      "check": "84030=84031 total 2016",
+      "expected": 81.0,
+      "actual": 81.0,
+      "pass": true
+    },
+    {
+      "id": "val.a30a31.2017",
+      "check": "84030=84031 total 2017",
+      "expected": 93.0,
+      "actual": 93.0,
+      "pass": true
+    },
+    {
+      "id": "val.a30a31.2018",
+      "check": "84030=84031 total 2018",
+      "expected": 91.0,
+      "actual": 91.0,
+      "pass": true
+    },
+    {
+      "id": "val.a30a31.2019",
+      "check": "84030=84031 total 2019",
+      "expected": 93.0,
+      "actual": 93.0,
+      "pass": true
+    },
+    {
+      "id": "val.a30a31.2020",
+      "check": "84030=84031 total 2020",
+      "expected": 77.0,
+      "actual": 77.0,
+      "pass": true
+    },
+    {
+      "id": "val.a30a31.2021",
+      "check": "84030=84031 total 2021",
+      "expected": 82.0,
+      "actual": 82.0,
+      "pass": true
+    },
+    {
+      "id": "val.a30a31.2022",
+      "check": "84030=84031 total 2022",
+      "expected": 85.0,
+      "actual": 85.0,
+      "pass": true
+    },
+    {
+      "id": "val.a30a31.2023",
+      "check": "84030=84031 total 2023",
+      "expected": 85.0,
+      "actual": 85.0,
+      "pass": true
+    },
+    {
+      "id": "val.a30a31.2024",
+      "check": "84030=84031 total 2024",
+      "expected": 85.0,
+      "actual": 85.0,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g3.2014",
+      "check": "84030 group 3 sum closes 2014",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g3.2015",
+      "check": "84030 group 3 sum closes 2015",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g3.2016",
+      "check": "84030 group 3 sum closes 2016",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g3.2017",
+      "check": "84030 group 3 sum closes 2017",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g3.2018",
+      "check": "84030 group 3 sum closes 2018",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g3.2019",
+      "check": "84030 group 3 sum closes 2019",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g3.2020",
+      "check": "84030 group 3 sum closes 2020",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g3.2021",
+      "check": "84030 group 3 sum closes 2021",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g3.2022",
+      "check": "84030 group 3 sum closes 2022",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g3.2023",
+      "check": "84030 group 3 sum closes 2023",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g3.2024",
+      "check": "84030 group 3 sum closes 2024",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g4.2014",
+      "check": "84030 group 4 sum closes 2014",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g4.2015",
+      "check": "84030 group 4 sum closes 2015",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g4.2016",
+      "check": "84030 group 4 sum closes 2016",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g4.2017",
+      "check": "84030 group 4 sum closes 2017",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g4.2018",
+      "check": "84030 group 4 sum closes 2018",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g4.2019",
+      "check": "84030 group 4 sum closes 2019",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g4.2020",
+      "check": "84030 group 4 sum closes 2020",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g4.2021",
+      "check": "84030 group 4 sum closes 2021",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g4.2022",
+      "check": "84030 group 4 sum closes 2022",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g4.2023",
+      "check": "84030 group 4 sum closes 2023",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g4.2024",
+      "check": "84030 group 4 sum closes 2024",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g7.2014",
+      "check": "84030 group 7 sum closes 2014",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g7.2015",
+      "check": "84030 group 7 sum closes 2015",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g7.2016",
+      "check": "84030 group 7 sum closes 2016",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g7.2017",
+      "check": "84030 group 7 sum closes 2017",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g7.2018",
+      "check": "84030 group 7 sum closes 2018",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g7.2019",
+      "check": "84030 group 7 sum closes 2019",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g7.2020",
+      "check": "84030 group 7 sum closes 2020",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g7.2021",
+      "check": "84030 group 7 sum closes 2021",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g7.2022",
+      "check": "84030 group 7 sum closes 2022",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g7.2023",
+      "check": "84030 group 7 sum closes 2023",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a30.g7.2024",
+      "check": "84030 group 7 sum closes 2024",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.a31.size",
+      "check": "84031 size sum 2024",
+      "expected": 85.0,
+      "actual": 85.0,
+      "pass": true
+    },
+    {
+      "id": "val.a31.ind",
+      "check": "84031 industry sum 2024",
+      "expected": 83.0,
+      "actual": 83.0,
+      "pass": true
+    },
+    {
+      "id": "val.a87.2015",
+      "check": "83731 total 2015",
+      "expected": 2.1,
+      "actual": 2.1,
+      "pass": true
+    },
+    {
+      "id": "val.a87.gap.2015",
+      "check": "83731 component gap 2015",
+      "expected": 0.0,
+      "actual": 0.0,
+      "pass": true
+    },
+    {
+      "id": "val.a87.2017",
+      "check": "83731 total 2017",
+      "expected": 2.1,
+      "actual": 2.1,
+      "pass": true
+    },
+    {
+      "id": "val.a87.gap.2017",
+      "check": "83731 component gap 2017",
+      "expected": 0.0,
+      "actual": 0.0,
+      "pass": true
+    },
+    {
+      "id": "val.a87.2019",
+      "check": "83731 total 2019",
+      "expected": 2.1,
+      "actual": 2.1,
+      "pass": true
+    },
+    {
+      "id": "val.a87.gap.2019",
+      "check": "83731 component gap 2019",
+      "expected": 0.0,
+      "actual": 0.0,
+      "pass": true
+    },
+    {
+      "id": "val.a87.2021",
+      "check": "83731 total 2021",
+      "expected": 1.8,
+      "actual": 1.8,
+      "pass": true
+    },
+    {
+      "id": "val.a87.gap.2021",
+      "check": "83731 component gap 2021",
+      "expected": 0.1,
+      "actual": 0.1,
+      "pass": true
+    },
+    {
+      "id": "val.a87.2023",
+      "check": "83731 total 2023",
+      "expected": 1.9,
+      "actual": 1.9,
+      "pass": true
+    },
+    {
+      "id": "val.a87.gap.2023",
+      "check": "83731 component gap 2023",
+      "expected": 0.1,
+      "actual": 0.1,
+      "pass": true
+    },
+    {
+      "id": "val.a87.2025",
+      "check": "83731 total 2025",
+      "expected": 2.2,
+      "actual": 2.2,
+      "pass": true
+    },
+    {
+      "id": "val.a87.gap.2025",
+      "check": "83731 component gap 2025",
+      "expected": -0.2,
+      "actual": -0.2,
+      "pass": true
+    },
+    {
+      "id": "val.csv.cbs_employee_annual_series.csv",
+      "check": "CSV matches analysis cbs_employee_annual_series.csv",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.csv.cbs_absence4d_annual.csv",
+      "check": "CSV matches analysis cbs_absence4d_annual.csv",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.csv.cbs_selfemployed_biennial.csv",
+      "check": "CSV matches analysis cbs_selfemployed_biennial.csv",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "id": "val.bound.1415",
+      "check": "2014-2015 abs change -0.4",
+      "expected": -0.4,
+      "actual": -0.4,
+      "pass": true
+    },
+    {
+      "id": "val.bound.1425",
+      "check": "2014-2025 abs change -0.9",
+      "expected": -0.9,
+      "actual": -0.9,
+      "pass": true
+    },
+    {
+      "id": "val.bound.4plus",
+      "check": "4+ change 2015-2025 0.0",
+      "expected": 0.0,
+      "actual": 0.0,
+      "pass": true
+    },
+    {
+      "id": "val.bound.1to3",
+      "check": "1-3 day 2014 0.6 -> 2025 0.3",
+      "expected": [
+        0.6,
+        0.3
+      ],
+      "actual": [
+        0.6,
+        0.3
+      ],
+      "pass": true
+    },
+    {
+      "id": "val.bound.severe",
+      "check": "severe share 2015 30.0 -> 2025 36.0",
+      "expected": [
+        30.0,
+        36.0
+      ],
+      "actual": [
+        30.0,
+        36.0
+      ],
+      "pass": true
+    },
+    {
+      "id": "val.bound.log",
+      "check": "log decline share 40.71/59.29",
+      "expected": [
+        40.71,
+        59.29
+      ],
+      "actual": [
+        40.71,
+        59.29
+      ],
+      "pass": true
+    },
+    {
+      "id": "val.bound.implied",
+      "check": "implied denominator index 2024",
+      "expected": 118.06,
+      "actual": 118.06,
+      "pass": true
+    },
+    {
+      "id": "val.bound.cvs",
+      "check": "count vs share 2014-2024",
+      "expected": [
+        -3.41,
+        -18.18,
+        -29.41
+      ],
+      "actual": [
+        -3.41,
+        -18.18,
+        -29.41
+      ],
+      "pass": true
+    }
+  ]
+}

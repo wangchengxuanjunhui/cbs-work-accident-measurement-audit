@@ -1,0 +1,1729 @@
+key,title,year,value,lo,hi,missing
+A000161,01 Pedagogische beroepen,2014,2.5,1.9,3.3,False
+A000161,01 Pedagogische beroepen,2015,2.1,1.6,2.8,False
+A000161,01 Pedagogische beroepen,2016,1.4,1.0,2.0,False
+A000161,01 Pedagogische beroepen,2017,2.3,1.8,3.0,False
+A000161,01 Pedagogische beroepen,2018,2.1,1.7,2.5,False
+A000161,01 Pedagogische beroepen,2019,2.1,1.7,2.5,False
+A000161,01 Pedagogische beroepen,2020,1.8,1.4,2.2,False
+A000161,01 Pedagogische beroepen,2021,1.7,1.3,2.1,False
+A000161,01 Pedagogische beroepen,2022,1.7,1.4,2.1,False
+A000161,01 Pedagogische beroepen,2023,1.7,1.4,2.0,False
+A000161,01 Pedagogische beroepen,2024,1.5,1.2,1.8,False
+A000161,01 Pedagogische beroepen,2025,2.2,1.8,2.8,False
+A000162,011 Docenten,2014,1.8,1.3,2.6,False
+A000162,011 Docenten,2015,1.8,1.3,2.5,False
+A000162,011 Docenten,2016,1.2,0.8,1.8,False
+A000162,011 Docenten,2017,1.8,1.3,2.4,False
+A000162,011 Docenten,2018,1.8,1.5,2.2,False
+A000162,011 Docenten,2019,1.9,1.6,2.3,False
+A000162,011 Docenten,2020,1.3,1.1,1.7,False
+A000162,011 Docenten,2021,1.2,0.9,1.6,False
+A000162,011 Docenten,2022,1.5,1.2,1.9,False
+A000162,011 Docenten,2023,1.6,1.3,2.0,False
+A000162,011 Docenten,2024,1.2,1.0,1.5,False
+A000162,011 Docenten,2025,2.1,1.5,2.7,False
+A000163,0111 Docenten hoger onderwijs en hoog...,2014,0.4,0.1,2.9,False
+A000163,0111 Docenten hoger onderwijs en hoog...,2015,0.2,0.0,1.6,False
+A000163,0111 Docenten hoger onderwijs en hoog...,2016,1.5,0.5,4.6,False
+A000163,0111 Docenten hoger onderwijs en hoog...,2017,1.0,0.3,3.2,False
+A000163,0111 Docenten hoger onderwijs en hoog...,2018,0.7,0.1,4.6,False
+A000163,0111 Docenten hoger onderwijs en hoog...,2019,0.6,0.2,2.1,False
+A000163,0111 Docenten hoger onderwijs en hoog...,2020,0.7,0.3,1.8,False
+A000163,0111 Docenten hoger onderwijs en hoog...,2021,0.6,0.2,1.8,False
+A000163,0111 Docenten hoger onderwijs en hoog...,2022,1.1,0.3,3.5,False
+A000163,0111 Docenten hoger onderwijs en hoog...,2023,0.7,0.2,2.4,False
+A000163,0111 Docenten hoger onderwijs en hoog...,2024,0.5,0.1,1.5,False
+A000163,0111 Docenten hoger onderwijs en hoog...,2025,1.7,0.7,3.8,False
+A000164,0112 Docenten beroepsgerichte vakken ...,2014,1.1,0.3,4.2,False
+A000164,0112 Docenten beroepsgerichte vakken ...,2015,0.6,0.1,4.2,False
+A000164,0112 Docenten beroepsgerichte vakken ...,2016,0.9,0.2,3.7,False
+A000164,0112 Docenten beroepsgerichte vakken ...,2017,3.6,1.6,7.8,False
+A000164,0112 Docenten beroepsgerichte vakken ...,2018,2.1,1.0,4.6,False
+A000164,0112 Docenten beroepsgerichte vakken ...,2019,2.5,1.2,5.2,False
+A000164,0112 Docenten beroepsgerichte vakken ...,2020,1.4,0.5,3.7,False
+A000164,0112 Docenten beroepsgerichte vakken ...,2021,0.3,0.1,1.1,False
+A000164,0112 Docenten beroepsgerichte vakken ...,2022,0.5,0.1,2.2,False
+A000164,0112 Docenten beroepsgerichte vakken ...,2023,3.5,1.8,6.7,False
+A000164,0112 Docenten beroepsgerichte vakken ...,2024,0.7,0.2,1.9,False
+A000164,0112 Docenten beroepsgerichte vakken ...,2025,0.8,0.2,3.3,False
+A000165,0113 Docenten algemene vakken secunda...,2014,2.6,1.4,4.7,False
+A000165,0113 Docenten algemene vakken secunda...,2015,2.3,1.3,4.1,False
+A000165,0113 Docenten algemene vakken secunda...,2016,1.4,0.7,2.7,False
+A000165,0113 Docenten algemene vakken secunda...,2017,1.0,0.5,2.1,False
+A000165,0113 Docenten algemene vakken secunda...,2018,1.8,1.3,2.5,False
+A000165,0113 Docenten algemene vakken secunda...,2019,2.6,2.0,3.4,False
+A000165,0113 Docenten algemene vakken secunda...,2020,1.5,0.9,2.4,False
+A000165,0113 Docenten algemene vakken secunda...,2021,1.5,1.0,2.1,False
+A000165,0113 Docenten algemene vakken secunda...,2022,2.0,1.4,2.8,False
+A000165,0113 Docenten algemene vakken secunda...,2023,1.6,1.1,2.3,False
+A000165,0113 Docenten algemene vakken secunda...,2024,1.7,1.2,2.4,False
+A000165,0113 Docenten algemene vakken secunda...,2025,2.0,1.1,3.6,False
+A000166,0114 Leerkrachten basisonderwijs,2014,2.4,1.4,3.8,False
+A000166,0114 Leerkrachten basisonderwijs,2015,2.4,1.6,3.7,False
+A000166,0114 Leerkrachten basisonderwijs,2016,1.1,0.6,2.1,False
+A000166,0114 Leerkrachten basisonderwijs,2017,2.4,1.6,3.6,False
+A000166,0114 Leerkrachten basisonderwijs,2018,2.0,1.5,2.5,False
+A000166,0114 Leerkrachten basisonderwijs,2019,2.2,1.7,2.7,False
+A000166,0114 Leerkrachten basisonderwijs,2020,1.9,1.4,2.5,False
+A000166,0114 Leerkrachten basisonderwijs,2021,1.8,1.3,2.5,False
+A000166,0114 Leerkrachten basisonderwijs,2022,2.0,1.5,2.7,False
+A000166,0114 Leerkrachten basisonderwijs,2023,1.7,1.3,2.2,False
+A000166,0114 Leerkrachten basisonderwijs,2024,1.3,1.0,1.7,False
+A000166,0114 Leerkrachten basisonderwijs,2025,2.8,1.9,4.2,False
+A000167,0115 Onderwijskundigen en overige doc...,2014,0.7,0.2,2.7,False
+A000167,0115 Onderwijskundigen en overige doc...,2015,1.1,0.4,3.0,False
+A000167,0115 Onderwijskundigen en overige doc...,2016,1.2,0.4,3.1,False
+A000167,0115 Onderwijskundigen en overige doc...,2017,1.3,0.5,3.6,False
+A000167,0115 Onderwijskundigen en overige doc...,2018,2.4,1.3,4.3,False
+A000167,0115 Onderwijskundigen en overige doc...,2019,0.9,0.5,2.0,False
+A000167,0115 Onderwijskundigen en overige doc...,2020,0.2,0.1,0.6,False
+A000167,0115 Onderwijskundigen en overige doc...,2021,0.7,0.1,2.9,False
+A000167,0115 Onderwijskundigen en overige doc...,2022,0.3,0.1,1.0,False
+A000167,0115 Onderwijskundigen en overige doc...,2023,1.2,0.6,2.7,False
+A000167,0115 Onderwijskundigen en overige doc...,2024,1.2,0.5,2.8,False
+A000167,0115 Onderwijskundigen en overige doc...,2025,1.4,0.6,3.5,False
+A000168,012 Sportinstructeurs,2014,4.3,1.8,10.0,False
+A000168,012 Sportinstructeurs,2015,3.7,1.5,8.6,False
+A000168,012 Sportinstructeurs,2016,5.4,2.5,11.2,False
+A000168,012 Sportinstructeurs,2017,4.2,1.7,9.7,False
+A000168,012 Sportinstructeurs,2018,5.9,3.2,10.8,False
+A000168,012 Sportinstructeurs,2019,2.3,0.9,6.0,False
+A000168,012 Sportinstructeurs,2020,3.3,1.4,7.2,False
+A000168,012 Sportinstructeurs,2021,2.9,0.9,8.8,False
+A000168,012 Sportinstructeurs,2022,3.2,1.2,8.2,False
+A000168,012 Sportinstructeurs,2023,3.6,1.7,7.6,False
+A000168,012 Sportinstructeurs,2024,1.5,0.4,5.2,False
+A000168,012 Sportinstructeurs,2025,3.1,1.2,7.5,False
+A000170,013 Leidsters kinderopvang en onderwi.,2014,4.7,2.9,7.6,False
+A000170,013 Leidsters kinderopvang en onderwi.,2015,3.2,1.9,5.5,False
+A000170,013 Leidsters kinderopvang en onderwi.,2016,1.4,0.6,3.2,False
+A000170,013 Leidsters kinderopvang en onderwi.,2017,4.2,2.6,6.5,False
+A000170,013 Leidsters kinderopvang en onderwi.,2018,2.1,1.3,3.4,False
+A000170,013 Leidsters kinderopvang en onderwi.,2019,2.5,1.6,4.0,False
+A000170,013 Leidsters kinderopvang en onderwi.,2020,2.9,1.9,4.5,False
+A000170,013 Leidsters kinderopvang en onderwi.,2021,3.1,2.0,4.7,False
+A000170,013 Leidsters kinderopvang en onderwi.,2022,2.1,1.3,3.3,False
+A000170,013 Leidsters kinderopvang en onderwi.,2023,1.4,0.8,2.4,False
+A000170,013 Leidsters kinderopvang en onderwi.,2024,2.2,1.5,3.4,False
+A000170,013 Leidsters kinderopvang en onderwi.,2025,2.6,1.6,4.1,False
+A000171,0131 Leidsters kinderopvang en onderw...,2014,4.7,2.9,7.6,False
+A000171,0131 Leidsters kinderopvang en onderw...,2015,3.2,1.9,5.5,False
+A000171,0131 Leidsters kinderopvang en onderw...,2016,1.4,0.6,3.2,False
+A000171,0131 Leidsters kinderopvang en onderw...,2017,4.2,2.6,6.5,False
+A000171,0131 Leidsters kinderopvang en onderw...,2018,2.1,1.3,3.4,False
+A000171,0131 Leidsters kinderopvang en onderw...,2019,2.5,1.6,4.0,False
+A000171,0131 Leidsters kinderopvang en onderw...,2020,2.9,1.9,4.5,False
+A000171,0131 Leidsters kinderopvang en onderw...,2021,3.1,2.0,4.7,False
+A000171,0131 Leidsters kinderopvang en onderw...,2022,2.1,1.3,3.3,False
+A000171,0131 Leidsters kinderopvang en onderw...,2023,1.4,0.8,2.4,False
+A000171,0131 Leidsters kinderopvang en onderw...,2024,2.2,1.5,3.4,False
+A000171,0131 Leidsters kinderopvang en onderw...,2025,2.6,1.6,4.1,False
+A000172,02 Creatieve en taalkundige beroepen,2014,2.1,1.1,4.0,False
+A000172,02 Creatieve en taalkundige beroepen,2015,0.9,0.4,2.2,False
+A000172,02 Creatieve en taalkundige beroepen,2016,1.3,0.6,2.6,False
+A000172,02 Creatieve en taalkundige beroepen,2017,2.3,1.3,4.1,False
+A000172,02 Creatieve en taalkundige beroepen,2018,1.6,0.9,3.0,False
+A000172,02 Creatieve en taalkundige beroepen,2019,2.0,1.2,3.3,False
+A000172,02 Creatieve en taalkundige beroepen,2020,1.2,0.6,2.5,False
+A000172,02 Creatieve en taalkundige beroepen,2021,0.7,0.2,2.1,False
+A000172,02 Creatieve en taalkundige beroepen,2022,2.0,1.1,3.6,False
+A000172,02 Creatieve en taalkundige beroepen,2023,2.4,1.4,4.1,False
+A000172,02 Creatieve en taalkundige beroepen,2024,2.8,1.7,4.6,False
+A000172,02 Creatieve en taalkundige beroepen,2025,2.0,1.1,3.7,False
+A000173,021 Auteurs en kunstenaars,2014,2.6,1.2,5.9,False
+A000173,021 Auteurs en kunstenaars,2015,0.8,0.3,2.5,False
+A000173,021 Auteurs en kunstenaars,2016,0.8,0.3,2.5,False
+A000173,021 Auteurs en kunstenaars,2017,2.1,0.9,4.7,False
+A000173,021 Auteurs en kunstenaars,2018,1.4,0.6,3.5,False
+A000173,021 Auteurs en kunstenaars,2019,2.1,1.1,4.2,False
+A000173,021 Auteurs en kunstenaars,2020,1.1,0.4,3.1,False
+A000173,021 Auteurs en kunstenaars,2021,0.3,0.0,2.2,False
+A000173,021 Auteurs en kunstenaars,2022,1.2,0.3,4.2,False
+A000173,021 Auteurs en kunstenaars,2023,2.6,1.3,5.2,False
+A000173,021 Auteurs en kunstenaars,2024,3.2,1.6,6.2,False
+A000173,021 Auteurs en kunstenaars,2025,1.8,0.7,4.4,False
+A000179,022 Vakspecialisten op artistiek en c.,2014,1.4,0.5,3.8,False
+A000179,022 Vakspecialisten op artistiek en c.,2015,1.1,0.3,4.4,False
+A000179,022 Vakspecialisten op artistiek en c.,2016,1.9,0.8,4.6,False
+A000179,022 Vakspecialisten op artistiek en c.,2017,2.6,1.1,5.7,False
+A000179,022 Vakspecialisten op artistiek en c.,2018,1.8,0.8,4.4,False
+A000179,022 Vakspecialisten op artistiek en c.,2019,1.8,0.9,3.9,False
+A000179,022 Vakspecialisten op artistiek en c.,2020,1.3,0.5,3.6,False
+A000179,022 Vakspecialisten op artistiek en c.,2021,1.1,0.3,4.0,False
+A000179,022 Vakspecialisten op artistiek en c.,2022,2.7,1.4,5.3,False
+A000179,022 Vakspecialisten op artistiek en c.,2023,2.2,0.9,5.2,False
+A000179,022 Vakspecialisten op artistiek en c.,2024,2.4,1.1,5.0,False
+A000179,022 Vakspecialisten op artistiek en c.,2025,2.1,0.9,5.1,False
+A000182,03 Commerciële beroepen,2014,2.6,2.1,3.1,False
+A000182,03 Commerciële beroepen,2015,2.8,2.3,3.3,False
+A000182,03 Commerciële beroepen,2016,2.1,1.7,2.5,False
+A000182,03 Commerciële beroepen,2017,2.6,2.2,3.1,False
+A000182,03 Commerciële beroepen,2018,2.2,1.8,2.6,False
+A000182,03 Commerciële beroepen,2019,2.5,2.1,3.0,False
+A000182,03 Commerciële beroepen,2020,1.7,1.4,2.1,False
+A000182,03 Commerciële beroepen,2021,1.6,1.3,2.1,False
+A000182,03 Commerciële beroepen,2022,2.1,1.7,2.5,False
+A000182,03 Commerciële beroepen,2023,2.0,1.6,2.4,False
+A000182,03 Commerciële beroepen,2024,1.8,1.5,2.2,False
+A000182,03 Commerciële beroepen,2025,2.0,1.6,2.4,False
+A000183,"031 Adviseurs marketing, public relat.",2014,0.9,0.4,1.9,False
+A000183,"031 Adviseurs marketing, public relat.",2015,1.3,0.7,2.5,False
+A000183,"031 Adviseurs marketing, public relat.",2016,1.0,0.5,2.0,False
+A000183,"031 Adviseurs marketing, public relat.",2017,0.7,0.3,1.6,False
+A000183,"031 Adviseurs marketing, public relat.",2018,0.6,0.3,1.3,False
+A000183,"031 Adviseurs marketing, public relat.",2019,0.8,0.4,1.7,False
+A000183,"031 Adviseurs marketing, public relat.",2020,0.9,0.5,1.7,False
+A000183,"031 Adviseurs marketing, public relat.",2021,0.3,0.1,1.1,False
+A000183,"031 Adviseurs marketing, public relat.",2022,0.7,0.4,1.2,False
+A000183,"031 Adviseurs marketing, public relat.",2023,0.8,0.4,1.6,False
+A000183,"031 Adviseurs marketing, public relat.",2024,0.5,0.2,1.0,False
+A000183,"031 Adviseurs marketing, public relat.",2025,0.3,0.1,0.7,False
+A000184,"0311 Adviseurs marketing, public rela...",2014,0.9,0.4,1.9,False
+A000184,"0311 Adviseurs marketing, public rela...",2015,1.3,0.7,2.5,False
+A000184,"0311 Adviseurs marketing, public rela...",2016,1.0,0.5,2.0,False
+A000184,"0311 Adviseurs marketing, public rela...",2017,0.7,0.3,1.6,False
+A000184,"0311 Adviseurs marketing, public rela...",2018,0.6,0.3,1.3,False
+A000184,"0311 Adviseurs marketing, public rela...",2019,0.8,0.4,1.7,False
+A000184,"0311 Adviseurs marketing, public rela...",2020,0.9,0.5,1.7,False
+A000184,"0311 Adviseurs marketing, public rela...",2021,0.3,0.1,1.1,False
+A000184,"0311 Adviseurs marketing, public rela...",2022,0.7,0.4,1.2,False
+A000184,"0311 Adviseurs marketing, public rela...",2023,0.8,0.4,1.6,False
+A000184,"0311 Adviseurs marketing, public rela...",2024,0.5,0.2,1.0,False
+A000184,"0311 Adviseurs marketing, public rela...",2025,0.3,0.1,0.7,False
+A000185,032 Vertegenwoordigers en inkopers,2014,1.6,0.8,3.0,False
+A000185,032 Vertegenwoordigers en inkopers,2015,1.4,0.8,2.4,False
+A000185,032 Vertegenwoordigers en inkopers,2016,0.9,0.4,1.8,False
+A000185,032 Vertegenwoordigers en inkopers,2017,1.0,0.5,2.0,False
+A000185,032 Vertegenwoordigers en inkopers,2018,1.4,0.7,2.5,False
+A000185,032 Vertegenwoordigers en inkopers,2019,1.2,0.7,2.1,False
+A000185,032 Vertegenwoordigers en inkopers,2020,0.3,0.1,1.0,False
+A000185,032 Vertegenwoordigers en inkopers,2021,0.6,0.3,1.4,False
+A000185,032 Vertegenwoordigers en inkopers,2022,0.7,0.4,1.5,False
+A000185,032 Vertegenwoordigers en inkopers,2023,0.3,0.1,1.0,False
+A000185,032 Vertegenwoordigers en inkopers,2024,0.8,0.4,1.6,False
+A000185,032 Vertegenwoordigers en inkopers,2025,1.2,0.7,2.0,False
+A000186,0321 Vertegenwoordigers en inkopers,2014,1.6,0.8,3.0,False
+A000186,0321 Vertegenwoordigers en inkopers,2015,1.4,0.8,2.4,False
+A000186,0321 Vertegenwoordigers en inkopers,2016,0.9,0.4,1.8,False
+A000186,0321 Vertegenwoordigers en inkopers,2017,1.0,0.5,2.0,False
+A000186,0321 Vertegenwoordigers en inkopers,2018,1.4,0.7,2.5,False
+A000186,0321 Vertegenwoordigers en inkopers,2019,1.2,0.7,2.1,False
+A000186,0321 Vertegenwoordigers en inkopers,2020,0.3,0.1,1.0,False
+A000186,0321 Vertegenwoordigers en inkopers,2021,0.6,0.3,1.4,False
+A000186,0321 Vertegenwoordigers en inkopers,2022,0.7,0.4,1.5,False
+A000186,0321 Vertegenwoordigers en inkopers,2023,0.3,0.1,1.0,False
+A000186,0321 Vertegenwoordigers en inkopers,2024,0.8,0.4,1.6,False
+A000186,0321 Vertegenwoordigers en inkopers,2025,1.2,0.7,2.0,False
+A000187,033 Verkopers,2014,3.2,2.6,4.1,False
+A000187,033 Verkopers,2015,3.5,2.9,4.2,False
+A000187,033 Verkopers,2016,2.7,2.2,3.3,False
+A000187,033 Verkopers,2017,3.5,2.9,4.3,False
+A000187,033 Verkopers,2018,2.9,2.4,3.4,False
+A000187,033 Verkopers,2019,3.4,2.8,4.0,False
+A000187,033 Verkopers,2020,2.3,1.9,2.9,False
+A000187,033 Verkopers,2021,2.4,1.9,3.1,False
+A000187,033 Verkopers,2022,3.0,2.5,3.6,False
+A000187,033 Verkopers,2023,3.0,2.4,3.7,False
+A000187,033 Verkopers,2024,2.7,2.2,3.3,False
+A000187,033 Verkopers,2025,3.1,2.5,3.8,False
+A000188,0331 Winkeliers en teamleiders detail...,2014,3.4,1.8,6.4,False
+A000188,0331 Winkeliers en teamleiders detail...,2015,4.1,2.6,6.5,False
+A000188,0331 Winkeliers en teamleiders detail...,2016,3.1,1.8,5.3,False
+A000188,0331 Winkeliers en teamleiders detail...,2017,4.0,2.3,6.8,False
+A000188,0331 Winkeliers en teamleiders detail...,2018,3.9,2.6,5.8,False
+A000188,0331 Winkeliers en teamleiders detail...,2019,4.2,2.7,6.5,False
+A000188,0331 Winkeliers en teamleiders detail...,2020,2.3,1.3,3.9,False
+A000188,0331 Winkeliers en teamleiders detail...,2021,2.0,1.0,3.9,False
+A000188,0331 Winkeliers en teamleiders detail...,2022,3.1,1.9,5.1,False
+A000188,0331 Winkeliers en teamleiders detail...,2023,4.6,2.9,7.3,False
+A000188,0331 Winkeliers en teamleiders detail...,2024,3.2,1.9,5.2,False
+A000188,0331 Winkeliers en teamleiders detail...,2025,2.4,1.2,4.4,False
+A000189,0332 Verkoopmedewerkers detailhandel,2014,3.5,2.5,4.7,False
+A000189,0332 Verkoopmedewerkers detailhandel,2015,4.1,3.2,5.2,False
+A000189,0332 Verkoopmedewerkers detailhandel,2016,3.2,2.4,4.1,False
+A000189,0332 Verkoopmedewerkers detailhandel,2017,3.8,2.9,4.9,False
+A000189,0332 Verkoopmedewerkers detailhandel,2018,2.8,2.1,3.6,False
+A000189,0332 Verkoopmedewerkers detailhandel,2019,3.4,2.7,4.3,False
+A000189,0332 Verkoopmedewerkers detailhandel,2020,2.4,1.8,3.2,False
+A000189,0332 Verkoopmedewerkers detailhandel,2021,2.9,2.1,3.9,False
+A000189,0332 Verkoopmedewerkers detailhandel,2022,3.1,2.4,4.0,False
+A000189,0332 Verkoopmedewerkers detailhandel,2023,2.4,1.8,3.3,False
+A000189,0332 Verkoopmedewerkers detailhandel,2024,2.7,2.0,3.5,False
+A000189,0332 Verkoopmedewerkers detailhandel,2025,3.3,2.5,4.4,False
+A000190,0333 Kassamedewerkers,2014,1.6,0.7,3.5,False
+A000190,0333 Kassamedewerkers,2015,2.1,1.2,3.7,False
+A000190,0333 Kassamedewerkers,2016,1.4,0.6,3.1,False
+A000190,0333 Kassamedewerkers,2017,2.5,1.3,4.5,False
+A000190,0333 Kassamedewerkers,2018,2.6,1.5,4.3,False
+A000190,0333 Kassamedewerkers,2019,1.4,0.6,2.9,False
+A000190,0333 Kassamedewerkers,2020,1.2,0.5,3.0,False
+A000190,0333 Kassamedewerkers,2021,1.6,0.7,3.5,False
+A000190,0333 Kassamedewerkers,2022,1.9,0.9,4.1,False
+A000190,0333 Kassamedewerkers,2023,2.9,1.5,5.3,False
+A000190,0333 Kassamedewerkers,2024,3.6,2.0,6.2,False
+A000190,0333 Kassamedewerkers,2025,1.0,0.4,2.8,False
+A000191,0334 Callcentermedewerkers outbound e...,2014,3.6,2.4,5.5,False
+A000191,0334 Callcentermedewerkers outbound e...,2015,2.4,1.4,3.9,False
+A000191,0334 Callcentermedewerkers outbound e...,2016,2.2,1.3,3.6,False
+A000191,0334 Callcentermedewerkers outbound e...,2017,3.4,2.2,5.4,False
+A000191,0334 Callcentermedewerkers outbound e...,2018,2.4,1.6,3.7,False
+A000191,0334 Callcentermedewerkers outbound e...,2019,3.9,2.6,5.6,False
+A000191,0334 Callcentermedewerkers outbound e...,2020,2.7,1.7,4.3,False
+A000191,0334 Callcentermedewerkers outbound e...,2021,2.1,1.1,4.0,False
+A000191,0334 Callcentermedewerkers outbound e...,2022,3.2,2.1,4.9,False
+A000191,0334 Callcentermedewerkers outbound e...,2023,3.3,2.2,5.1,False
+A000191,0334 Callcentermedewerkers outbound e...,2024,1.9,1.1,3.4,False
+A000191,0334 Callcentermedewerkers outbound e...,2025,4.1,2.8,5.9,False
+A000192,04 Bedrijfseconomische en administrat...,2014,1.3,1.1,1.6,False
+A000192,04 Bedrijfseconomische en administrat...,2015,1.1,0.9,1.4,False
+A000192,04 Bedrijfseconomische en administrat...,2016,1.4,1.2,1.7,False
+A000192,04 Bedrijfseconomische en administrat...,2017,1.6,1.3,1.9,False
+A000192,04 Bedrijfseconomische en administrat...,2018,1.1,1.0,1.4,False
+A000192,04 Bedrijfseconomische en administrat...,2019,1.2,1.0,1.5,False
+A000192,04 Bedrijfseconomische en administrat...,2020,0.9,0.8,1.2,False
+A000192,04 Bedrijfseconomische en administrat...,2021,1.0,0.8,1.3,False
+A000192,04 Bedrijfseconomische en administrat...,2022,1.1,0.9,1.3,False
+A000192,04 Bedrijfseconomische en administrat...,2023,1.4,1.1,1.6,False
+A000192,04 Bedrijfseconomische en administrat...,2024,1.2,1.0,1.5,False
+A000192,04 Bedrijfseconomische en administrat...,2025,1.0,0.9,1.3,False
+A000193,041 Specialisten bedrijfsbeheer en ad.,2014,1.3,0.9,1.9,False
+A000193,041 Specialisten bedrijfsbeheer en ad.,2015,0.5,0.3,0.9,False
+A000193,041 Specialisten bedrijfsbeheer en ad.,2016,0.7,0.4,1.1,False
+A000193,041 Specialisten bedrijfsbeheer en ad.,2017,0.8,0.5,1.3,False
+A000193,041 Specialisten bedrijfsbeheer en ad.,2018,0.8,0.5,1.2,False
+A000193,041 Specialisten bedrijfsbeheer en ad.,2019,0.9,0.6,1.3,False
+A000193,041 Specialisten bedrijfsbeheer en ad.,2020,0.5,0.3,0.9,False
+A000193,041 Specialisten bedrijfsbeheer en ad.,2021,0.5,0.3,0.8,False
+A000193,041 Specialisten bedrijfsbeheer en ad.,2022,0.5,0.3,0.8,False
+A000193,041 Specialisten bedrijfsbeheer en ad.,2023,0.9,0.6,1.3,False
+A000193,041 Specialisten bedrijfsbeheer en ad.,2024,0.7,0.5,1.0,False
+A000193,041 Specialisten bedrijfsbeheer en ad.,2025,0.5,0.3,0.8,False
+A000194,0411 Accountants,2014,0.7,0.2,2.3,False
+A000194,0411 Accountants,2015,0.9,0.4,2.3,False
+A000194,0411 Accountants,2016,0.2,0.0,1.3,False
+A000194,0411 Accountants,2017,0.8,0.3,2.3,False
+A000194,0411 Accountants,2018,0.8,0.3,2.0,False
+A000194,0411 Accountants,2019,0.3,0.1,1.1,False
+A000194,0411 Accountants,2020,0.0,0.0,,False
+A000194,0411 Accountants,2021,0.2,0.0,1.1,False
+A000194,0411 Accountants,2022,0.5,0.1,1.5,False
+A000194,0411 Accountants,2023,0.4,0.1,1.2,False
+A000194,0411 Accountants,2024,0.5,0.2,1.4,False
+A000194,0411 Accountants,2025,0.2,0.0,1.0,False
+A000195,0412 Financieel specialisten en economen,2014,1.6,0.6,4.5,False
+A000195,0412 Financieel specialisten en economen,2015,0.0,0.0,,False
+A000195,0412 Financieel specialisten en economen,2016,0.7,0.2,2.2,False
+A000195,0412 Financieel specialisten en economen,2017,1.2,0.5,2.9,False
+A000195,0412 Financieel specialisten en economen,2018,0.5,0.2,1.6,False
+A000195,0412 Financieel specialisten en economen,2019,0.9,0.4,2.2,False
+A000195,0412 Financieel specialisten en economen,2020,0.7,0.3,1.9,False
+A000195,0412 Financieel specialisten en economen,2021,0.8,0.3,2.1,False
+A000195,0412 Financieel specialisten en economen,2022,0.1,0.0,0.9,False
+A000195,0412 Financieel specialisten en economen,2023,0.8,0.3,2.2,False
+A000195,0412 Financieel specialisten en economen,2024,0.3,0.1,1.2,False
+A000195,0412 Financieel specialisten en economen,2025,0.5,0.2,1.5,False
+A000196,0413 Bedrijfskundigen en organisatiea.,2014,1.2,0.6,2.5,False
+A000196,0413 Bedrijfskundigen en organisatiea.,2015,0.5,0.2,1.6,False
+A000196,0413 Bedrijfskundigen en organisatiea.,2016,0.3,0.1,1.1,False
+A000196,0413 Bedrijfskundigen en organisatiea.,2017,0.9,0.4,2.3,False
+A000196,0413 Bedrijfskundigen en organisatiea.,2018,0.5,0.2,1.3,False
+A000196,0413 Bedrijfskundigen en organisatiea.,2019,0.5,0.2,1.4,False
+A000196,0413 Bedrijfskundigen en organisatiea.,2020,0.6,0.3,1.4,False
+A000196,0413 Bedrijfskundigen en organisatiea.,2021,0.6,0.3,1.5,False
+A000196,0413 Bedrijfskundigen en organisatiea.,2022,0.5,0.2,1.4,False
+A000196,0413 Bedrijfskundigen en organisatiea.,2023,1.3,0.7,2.3,False
+A000196,0413 Bedrijfskundigen en organisatiea.,2024,1.2,0.7,2.2,False
+A000196,0413 Bedrijfskundigen en organisatiea.,2025,0.6,0.3,1.3,False
+A000197,0414 Beleidsadviseurs,2014,0.5,0.1,2.1,False
+A000197,0414 Beleidsadviseurs,2015,0.4,0.1,2.9,False
+A000197,0414 Beleidsadviseurs,2016,0.9,0.3,2.6,False
+A000197,0414 Beleidsadviseurs,2017,1.0,0.4,2.6,False
+A000197,0414 Beleidsadviseurs,2018,1.4,0.6,3.1,False
+A000197,0414 Beleidsadviseurs,2019,0.8,0.3,2.0,False
+A000197,0414 Beleidsadviseurs,2020,0.2,0.0,1.1,False
+A000197,0414 Beleidsadviseurs,2021,0.4,0.1,1.8,False
+A000197,0414 Beleidsadviseurs,2022,0.5,0.1,2.3,False
+A000197,0414 Beleidsadviseurs,2023,0.3,0.1,1.1,False
+A000197,0414 Beleidsadviseurs,2024,0.3,0.1,1.0,False
+A000197,0414 Beleidsadviseurs,2025,0.3,0.1,1.3,False
+A000198,0415 Specialisten personeels- en loop.,2014,2.8,1.5,5.5,False
+A000198,0415 Specialisten personeels- en loop.,2015,0.6,0.2,1.9,False
+A000198,0415 Specialisten personeels- en loop.,2016,1.6,0.8,3.5,False
+A000198,0415 Specialisten personeels- en loop.,2017,0.2,0.0,1.4,False
+A000198,0415 Specialisten personeels- en loop.,2018,1.0,0.5,2.2,False
+A000198,0415 Specialisten personeels- en loop.,2019,2.2,1.1,4.0,False
+A000198,0415 Specialisten personeels- en loop.,2020,1.2,0.5,2.5,False
+A000198,0415 Specialisten personeels- en loop.,2021,0.4,0.1,1.7,False
+A000198,0415 Specialisten personeels- en loop.,2022,0.6,0.2,1.7,False
+A000198,0415 Specialisten personeels- en loop.,2023,1.4,0.7,2.6,False
+A000198,0415 Specialisten personeels- en loop.,2024,0.8,0.3,1.7,False
+A000198,0415 Specialisten personeels- en loop.,2025,1.0,0.4,2.6,False
+A000199,042 Vakspecialisten bedrijfsbeheer en...,2014,1.2,0.8,1.9,False
+A000199,042 Vakspecialisten bedrijfsbeheer en...,2015,0.4,0.2,0.8,False
+A000199,042 Vakspecialisten bedrijfsbeheer en...,2016,1.1,0.7,1.7,False
+A000199,042 Vakspecialisten bedrijfsbeheer en...,2017,1.3,0.8,1.9,False
+A000199,042 Vakspecialisten bedrijfsbeheer en...,2018,0.9,0.6,1.3,False
+A000199,042 Vakspecialisten bedrijfsbeheer en...,2019,1.2,0.8,1.8,False
+A000199,042 Vakspecialisten bedrijfsbeheer en...,2020,0.7,0.4,1.3,False
+A000199,042 Vakspecialisten bedrijfsbeheer en...,2021,0.6,0.3,1.1,False
+A000199,042 Vakspecialisten bedrijfsbeheer en...,2022,0.8,0.5,1.3,False
+A000199,042 Vakspecialisten bedrijfsbeheer en...,2023,1.2,0.7,1.8,False
+A000199,042 Vakspecialisten bedrijfsbeheer en...,2024,0.9,0.6,1.4,False
+A000199,042 Vakspecialisten bedrijfsbeheer en...,2025,0.5,0.2,0.9,False
+A000200,0421 Boekhouders,2014,0.5,0.2,1.6,False
+A000200,0421 Boekhouders,2015,0.4,0.1,1.3,False
+A000200,0421 Boekhouders,2016,0.7,0.2,2.2,False
+A000200,0421 Boekhouders,2017,1.3,0.6,2.8,False
+A000200,0421 Boekhouders,2018,0.3,0.1,1.0,False
+A000200,0421 Boekhouders,2019,1.5,0.8,2.7,False
+A000200,0421 Boekhouders,2020,0.5,0.2,1.5,False
+A000200,0421 Boekhouders,2021,0.5,0.1,2.0,False
+A000200,0421 Boekhouders,2022,0.1,0.0,0.9,False
+A000200,0421 Boekhouders,2023,0.8,0.3,2.0,False
+A000200,0421 Boekhouders,2024,0.5,0.2,1.3,False
+A000200,0421 Boekhouders,2025,0.3,0.1,1.3,False
+A000201,0422 Zakelijke dienstverleners,2014,1.7,0.8,3.4,False
+A000201,0422 Zakelijke dienstverleners,2015,0.9,0.4,2.0,False
+A000201,0422 Zakelijke dienstverleners,2016,1.9,1.0,3.8,False
+A000201,0422 Zakelijke dienstverleners,2017,1.6,0.8,3.3,False
+A000201,0422 Zakelijke dienstverleners,2018,1.2,0.6,2.4,False
+A000201,0422 Zakelijke dienstverleners,2019,1.1,0.5,2.3,False
+A000201,0422 Zakelijke dienstverleners,2020,1.3,0.6,3.0,False
+A000201,0422 Zakelijke dienstverleners,2021,1.3,0.6,3.0,False
+A000201,0422 Zakelijke dienstverleners,2022,2.0,1.1,3.6,False
+A000201,0422 Zakelijke dienstverleners,2023,0.8,0.3,2.6,False
+A000201,0422 Zakelijke dienstverleners,2024,1.7,0.8,3.5,False
+A000201,0422 Zakelijke dienstverleners,2025,0.6,0.2,1.9,False
+A000202,0423 Directiesecretaresses,2014,1.4,0.7,2.6,False
+A000202,0423 Directiesecretaresses,2015,0.2,0.0,1.2,False
+A000202,0423 Directiesecretaresses,2016,0.8,0.4,1.9,False
+A000202,0423 Directiesecretaresses,2017,1.0,0.5,2.1,False
+A000202,0423 Directiesecretaresses,2018,1.0,0.6,2.0,False
+A000202,0423 Directiesecretaresses,2019,1.1,0.6,2.1,False
+A000202,0423 Directiesecretaresses,2020,0.5,0.2,1.5,False
+A000202,0423 Directiesecretaresses,2021,0.2,0.0,1.1,False
+A000202,0423 Directiesecretaresses,2022,0.7,0.3,1.6,False
+A000202,0423 Directiesecretaresses,2023,1.6,0.9,3.0,False
+A000202,0423 Directiesecretaresses,2024,0.8,0.4,1.8,False
+A000202,0423 Directiesecretaresses,2025,0.5,0.2,1.4,False
+A000203,043 Administratief personeel,2014,1.4,1.1,1.8,False
+A000203,043 Administratief personeel,2015,1.7,1.3,2.1,False
+A000203,043 Administratief personeel,2016,1.9,1.5,2.3,False
+A000203,043 Administratief personeel,2017,2.1,1.7,2.5,False
+A000203,043 Administratief personeel,2018,1.4,1.1,1.8,False
+A000203,043 Administratief personeel,2019,1.4,1.1,1.8,False
+A000203,043 Administratief personeel,2020,1.3,1.0,1.7,False
+A000203,043 Administratief personeel,2021,1.6,1.2,2.0,False
+A000203,043 Administratief personeel,2022,1.6,1.3,2.0,False
+A000203,043 Administratief personeel,2023,1.8,1.4,2.2,False
+A000203,043 Administratief personeel,2024,1.8,1.4,2.2,False
+A000203,043 Administratief personeel,2025,1.7,1.3,2.2,False
+A000204,0431 Administratief medewerkers,2014,1.8,1.2,2.8,False
+A000204,0431 Administratief medewerkers,2015,1.9,1.2,2.8,False
+A000204,0431 Administratief medewerkers,2016,2.2,1.6,3.1,False
+A000204,0431 Administratief medewerkers,2017,2.4,1.7,3.3,False
+A000204,0431 Administratief medewerkers,2018,1.7,1.2,2.4,False
+A000204,0431 Administratief medewerkers,2019,1.6,1.1,2.4,False
+A000204,0431 Administratief medewerkers,2020,2.1,1.4,3.1,False
+A000204,0431 Administratief medewerkers,2021,2.0,1.3,3.0,False
+A000204,0431 Administratief medewerkers,2022,1.8,1.2,2.7,False
+A000204,0431 Administratief medewerkers,2023,2.0,1.4,3.0,False
+A000204,0431 Administratief medewerkers,2024,1.7,1.1,2.7,False
+A000204,0431 Administratief medewerkers,2025,1.5,0.9,2.3,False
+A000205,0432 Secretaresses,2014,1.5,0.6,4.0,False
+A000205,0432 Secretaresses,2015,0.6,0.1,2.3,False
+A000205,0432 Secretaresses,2016,0.9,0.2,3.4,False
+A000205,0432 Secretaresses,2017,1.2,0.4,3.6,False
+A000205,0432 Secretaresses,2018,0.0,0.0,,False
+A000205,0432 Secretaresses,2019,0.9,0.3,2.8,False
+A000205,0432 Secretaresses,2020,0.5,0.1,2.0,False
+A000205,0432 Secretaresses,2021,0.3,0.0,2.2,False
+A000205,0432 Secretaresses,2022,2.0,0.7,5.4,False
+A000205,0432 Secretaresses,2023,1.3,0.4,4.0,False
+A000205,0432 Secretaresses,2024,0.5,0.1,3.8,False
+A000205,0432 Secretaresses,2025,1.3,0.3,5.7,False
+A000206,0433 Receptionisten en telefonisten,2014,1.5,0.8,2.7,False
+A000206,0433 Receptionisten en telefonisten,2015,2.2,1.4,3.4,False
+A000206,0433 Receptionisten en telefonisten,2016,1.5,0.9,2.5,False
+A000206,0433 Receptionisten en telefonisten,2017,1.5,0.9,2.5,False
+A000206,0433 Receptionisten en telefonisten,2018,0.9,0.5,1.6,False
+A000206,0433 Receptionisten en telefonisten,2019,0.9,0.5,1.7,False
+A000206,0433 Receptionisten en telefonisten,2020,0.5,0.2,1.2,False
+A000206,0433 Receptionisten en telefonisten,2021,1.9,1.1,3.2,False
+A000206,0433 Receptionisten en telefonisten,2022,1.5,0.9,2.4,False
+A000206,0433 Receptionisten en telefonisten,2023,1.9,1.2,3.0,False
+A000206,0433 Receptionisten en telefonisten,2024,1.2,0.7,2.2,False
+A000206,0433 Receptionisten en telefonisten,2025,1.7,0.9,2.9,False
+A000207,0434 Boekhoudkundig medewerkers,2014,0.4,0.1,1.0,False
+A000207,0434 Boekhoudkundig medewerkers,2015,1.2,0.6,2.3,False
+A000207,0434 Boekhoudkundig medewerkers,2016,0.2,0.1,0.9,False
+A000207,0434 Boekhoudkundig medewerkers,2017,0.9,0.4,1.9,False
+A000207,0434 Boekhoudkundig medewerkers,2018,0.7,0.3,1.5,False
+A000207,0434 Boekhoudkundig medewerkers,2019,0.1,0.0,0.7,False
+A000207,0434 Boekhoudkundig medewerkers,2020,0.7,0.3,1.5,False
+A000207,0434 Boekhoudkundig medewerkers,2021,0.5,0.2,1.3,False
+A000207,0434 Boekhoudkundig medewerkers,2022,0.7,0.3,1.7,False
+A000207,0434 Boekhoudkundig medewerkers,2023,0.3,0.1,1.3,False
+A000207,0434 Boekhoudkundig medewerkers,2024,0.2,0.1,0.8,False
+A000207,0434 Boekhoudkundig medewerkers,2025,0.4,0.1,1.2,False
+A000208,0435 Transportplanners en logistiek m.,2014,1.7,1.0,2.8,False
+A000208,0435 Transportplanners en logistiek m.,2015,1.8,1.2,2.9,False
+A000208,0435 Transportplanners en logistiek m.,2016,3.5,2.5,5.0,False
+A000208,0435 Transportplanners en logistiek m.,2017,3.5,2.5,5.0,False
+A000208,0435 Transportplanners en logistiek m.,2018,2.5,1.7,3.6,False
+A000208,0435 Transportplanners en logistiek m.,2019,2.7,1.9,3.8,False
+A000208,0435 Transportplanners en logistiek m.,2020,1.8,1.2,2.7,False
+A000208,0435 Transportplanners en logistiek m.,2021,1.9,1.2,2.9,False
+A000208,0435 Transportplanners en logistiek m.,2022,2.0,1.4,2.9,False
+A000208,0435 Transportplanners en logistiek m.,2023,2.4,1.7,3.4,False
+A000208,0435 Transportplanners en logistiek m.,2024,3.3,2.5,4.5,False
+A000208,0435 Transportplanners en logistiek m.,2025,2.7,1.9,3.7,False
+A000209,05 Managers,2014,1.1,0.7,1.6,False
+A000209,05 Managers,2015,1.1,0.7,1.6,False
+A000209,05 Managers,2016,0.8,0.5,1.2,False
+A000209,05 Managers,2017,1.2,0.8,1.7,False
+A000209,05 Managers,2018,1.2,0.8,1.7,False
+A000209,05 Managers,2019,1.8,1.4,2.4,False
+A000209,05 Managers,2020,1.0,0.7,1.6,False
+A000209,05 Managers,2021,1.5,1.1,2.2,False
+A000209,05 Managers,2022,1.3,0.9,1.8,False
+A000209,05 Managers,2023,1.4,1.0,1.9,False
+A000209,05 Managers,2024,1.4,1.0,1.8,False
+A000209,05 Managers,2025,1.6,1.2,2.1,False
+A000210,051 Algemeen directeuren,2014,0.0,0.0,,False
+A000210,051 Algemeen directeuren,2015,0.9,0.2,3.7,False
+A000210,051 Algemeen directeuren,2016,1.4,0.5,3.7,False
+A000210,051 Algemeen directeuren,2017,0.9,0.2,3.5,False
+A000210,051 Algemeen directeuren,2018,1.0,0.4,2.8,False
+A000210,051 Algemeen directeuren,2019,1.0,0.4,3.0,False
+A000210,051 Algemeen directeuren,2020,0.6,0.1,2.4,False
+A000210,051 Algemeen directeuren,2021,0.8,0.2,2.4,False
+A000210,051 Algemeen directeuren,2022,0.5,0.1,2.1,False
+A000210,051 Algemeen directeuren,2023,0.2,0.0,1.7,False
+A000210,051 Algemeen directeuren,2024,0.3,0.1,1.6,False
+A000210,051 Algemeen directeuren,2025,0.0,0.0,,False
+A000211,0511 Algemeen directeuren,2014,0.0,0.0,,False
+A000211,0511 Algemeen directeuren,2015,0.9,0.2,3.7,False
+A000211,0511 Algemeen directeuren,2016,1.4,0.5,3.7,False
+A000211,0511 Algemeen directeuren,2017,0.9,0.2,3.5,False
+A000211,0511 Algemeen directeuren,2018,1.0,0.4,2.8,False
+A000211,0511 Algemeen directeuren,2019,1.0,0.4,3.0,False
+A000211,0511 Algemeen directeuren,2020,0.6,0.1,2.4,False
+A000211,0511 Algemeen directeuren,2021,0.8,0.2,2.4,False
+A000211,0511 Algemeen directeuren,2022,0.5,0.1,2.1,False
+A000211,0511 Algemeen directeuren,2023,0.2,0.0,1.7,False
+A000211,0511 Algemeen directeuren,2024,0.3,0.1,1.6,False
+A000211,0511 Algemeen directeuren,2025,0.0,0.0,,False
+A000212,052 Managers op administratief en com...,2014,0.9,0.4,1.8,False
+A000212,052 Managers op administratief en com...,2015,1.0,0.5,2.1,False
+A000212,052 Managers op administratief en com...,2016,0.6,0.2,1.4,False
+A000212,052 Managers op administratief en com...,2017,0.7,0.3,1.6,False
+A000212,052 Managers op administratief en com...,2018,0.5,0.2,1.2,False
+A000212,052 Managers op administratief en com...,2019,1.3,0.7,2.3,False
+A000212,052 Managers op administratief en com...,2020,0.8,0.3,1.8,False
+A000212,052 Managers op administratief en com...,2021,0.3,0.1,1.0,False
+A000212,052 Managers op administratief en com...,2022,0.8,0.4,1.6,False
+A000212,052 Managers op administratief en com...,2023,0.9,0.5,1.8,False
+A000212,052 Managers op administratief en com...,2024,1.1,0.6,1.9,False
+A000212,052 Managers op administratief en com...,2025,0.9,0.4,1.7,False
+A000213,0521 Managers zakelijke en administra.,2014,1.3,0.6,2.9,False
+A000213,0521 Managers zakelijke en administra.,2015,0.6,0.2,1.9,False
+A000213,0521 Managers zakelijke en administra.,2016,0.2,0.0,1.3,False
+A000213,0521 Managers zakelijke en administra.,2017,0.3,0.0,2.1,False
+A000213,0521 Managers zakelijke en administra.,2018,0.6,0.2,1.7,False
+A000213,0521 Managers zakelijke en administra.,2019,2.1,1.1,3.9,False
+A000213,0521 Managers zakelijke en administra.,2020,0.8,0.3,2.3,False
+A000213,0521 Managers zakelijke en administra.,2021,0.2,0.0,1.2,False
+A000213,0521 Managers zakelijke en administra.,2022,0.8,0.3,2.0,False
+A000213,0521 Managers zakelijke en administra.,2023,1.5,0.7,3.1,False
+A000213,0521 Managers zakelijke en administra.,2024,0.9,0.4,2.1,False
+A000213,0521 Managers zakelijke en administra.,2025,0.4,0.2,1.2,False
+A000214,0522 Managers verkoop en marketing,2014,0.3,0.0,1.8,False
+A000214,0522 Managers verkoop en marketing,2015,1.6,0.7,3.7,False
+A000214,0522 Managers verkoop en marketing,2016,1.1,0.4,2.9,False
+A000214,0522 Managers verkoop en marketing,2017,1.1,0.4,3.1,False
+A000214,0522 Managers verkoop en marketing,2018,0.4,0.1,1.6,False
+A000214,0522 Managers verkoop en marketing,2019,0.0,0.0,,False
+A000214,0522 Managers verkoop en marketing,2020,0.7,0.2,2.9,False
+A000214,0522 Managers verkoop en marketing,2021,0.5,0.1,2.1,False
+A000214,0522 Managers verkoop en marketing,2022,0.9,0.3,2.4,False
+A000214,0522 Managers verkoop en marketing,2023,0.1,0.0,0.9,False
+A000214,0522 Managers verkoop en marketing,2024,1.3,0.6,2.9,False
+A000214,0522 Managers verkoop en marketing,2025,1.4,0.6,3.2,False
+A000215,053 Managers productie en gespecialis...,2014,1.7,1.0,2.8,False
+A000215,053 Managers productie en gespecialis...,2015,1.1,0.6,2.1,False
+A000215,053 Managers productie en gespecialis...,2016,0.6,0.3,1.4,False
+A000215,053 Managers productie en gespecialis...,2017,1.4,0.7,2.5,False
+A000215,053 Managers productie en gespecialis...,2018,1.2,0.7,2.1,False
+A000215,053 Managers productie en gespecialis...,2019,1.5,0.9,2.4,False
+A000215,053 Managers productie en gespecialis...,2020,0.8,0.3,1.8,False
+A000215,053 Managers productie en gespecialis...,2021,1.6,0.9,2.9,False
+A000215,053 Managers productie en gespecialis...,2022,1.2,0.7,2.0,False
+A000215,053 Managers productie en gespecialis...,2023,1.2,0.7,2.0,False
+A000215,053 Managers productie en gespecialis...,2024,1.2,0.7,2.0,False
+A000215,053 Managers productie en gespecialis...,2025,1.6,1.0,2.5,False
+A000222,"054 Managers horeca, detailhandel en.",2014,1.1,0.3,3.3,False
+A000222,"054 Managers horeca, detailhandel en.",2015,1.3,0.5,3.2,False
+A000222,"054 Managers horeca, detailhandel en.",2016,2.3,1.1,4.6,False
+A000222,"054 Managers horeca, detailhandel en.",2017,2.4,1.2,5.1,False
+A000222,"054 Managers horeca, detailhandel en.",2018,2.1,1.0,4.1,False
+A000222,"054 Managers horeca, detailhandel en.",2019,5.2,3.2,8.5,False
+A000222,"054 Managers horeca, detailhandel en.",2020,2.6,1.3,5.3,False
+A000222,"054 Managers horeca, detailhandel en.",2021,4.9,2.8,8.4,False
+A000222,"054 Managers horeca, detailhandel en.",2022,2.7,1.5,4.9,False
+A000222,"054 Managers horeca, detailhandel en.",2023,3.1,1.9,5.1,False
+A000222,"054 Managers horeca, detailhandel en.",2024,2.9,1.8,4.7,False
+A000222,"054 Managers horeca, detailhandel en.",2025,3.7,2.3,5.7,False
+A000226,055 Managers z.n.d.,2014,0.5,0.1,3.4,False
+A000226,055 Managers z.n.d.,2015,,,,True
+A000226,055 Managers z.n.d.,2016,0.0,0.0,,False
+A000226,055 Managers z.n.d.,2017,1.0,0.2,3.9,False
+A000226,055 Managers z.n.d.,2018,,,,True
+A000226,055 Managers z.n.d.,2019,,,,True
+A000226,055 Managers z.n.d.,2020,,,,True
+A000226,055 Managers z.n.d.,2021,,,,True
+A000226,055 Managers z.n.d.,2022,,,,True
+A000226,055 Managers z.n.d.,2023,,,,True
+A000226,055 Managers z.n.d.,2024,,,,True
+A000226,055 Managers z.n.d.,2025,,,,True
+A000228,"06 Openbaar bestuur, veiligheid en ju.",2014,3.9,2.8,5.4,False
+A000228,"06 Openbaar bestuur, veiligheid en ju.",2015,3.8,2.9,5.1,False
+A000228,"06 Openbaar bestuur, veiligheid en ju.",2016,4.1,3.1,5.3,False
+A000228,"06 Openbaar bestuur, veiligheid en ju.",2017,4.9,3.8,6.3,False
+A000228,"06 Openbaar bestuur, veiligheid en ju.",2018,4.1,3.2,5.3,False
+A000228,"06 Openbaar bestuur, veiligheid en ju.",2019,4.1,3.2,5.2,False
+A000228,"06 Openbaar bestuur, veiligheid en ju.",2020,3.5,2.6,4.6,False
+A000228,"06 Openbaar bestuur, veiligheid en ju.",2021,2.5,1.7,3.5,False
+A000228,"06 Openbaar bestuur, veiligheid en ju.",2022,3.1,2.3,4.1,False
+A000228,"06 Openbaar bestuur, veiligheid en ju.",2023,2.9,2.2,3.8,False
+A000228,"06 Openbaar bestuur, veiligheid en ju.",2024,3.0,2.2,3.9,False
+A000228,"06 Openbaar bestuur, veiligheid en ju.",2025,1.8,1.3,2.6,False
+A000229,061 Overheidsambtenaren en -bestuurders,2014,0.2,0.0,1.6,False
+A000229,061 Overheidsambtenaren en -bestuurders,2015,0.3,0.0,2.3,False
+A000229,061 Overheidsambtenaren en -bestuurders,2016,0.8,0.3,2.1,False
+A000229,061 Overheidsambtenaren en -bestuurders,2017,1.7,0.8,4.0,False
+A000229,061 Overheidsambtenaren en -bestuurders,2018,1.5,0.8,2.8,False
+A000229,061 Overheidsambtenaren en -bestuurders,2019,1.7,0.9,3.2,False
+A000229,061 Overheidsambtenaren en -bestuurders,2020,0.8,0.3,2.0,False
+A000229,061 Overheidsambtenaren en -bestuurders,2021,0.6,0.2,1.6,False
+A000229,061 Overheidsambtenaren en -bestuurders,2022,1.1,0.5,2.2,False
+A000229,061 Overheidsambtenaren en -bestuurders,2023,1.2,0.6,2.3,False
+A000229,061 Overheidsambtenaren en -bestuurders,2024,1.1,0.5,2.5,False
+A000229,061 Overheidsambtenaren en -bestuurders,2025,0.5,0.2,1.3,False
+A000230,0611 Overheidsbestuurders,2014,,,,True
+A000230,0611 Overheidsbestuurders,2015,1.1,0.2,7.6,False
+A000230,0611 Overheidsbestuurders,2016,1.6,0.4,6.0,False
+A000230,0611 Overheidsbestuurders,2017,,,,True
+A000230,0611 Overheidsbestuurders,2018,0.8,0.1,5.6,False
+A000230,0611 Overheidsbestuurders,2019,0.0,0.0,,False
+A000230,0611 Overheidsbestuurders,2020,0.8,0.1,5.3,False
+A000230,0611 Overheidsbestuurders,2021,0.0,0.0,,False
+A000230,0611 Overheidsbestuurders,2022,0.6,0.1,4.2,False
+A000230,0611 Overheidsbestuurders,2023,0.8,0.1,5.4,False
+A000230,0611 Overheidsbestuurders,2024,0.8,0.1,5.2,False
+A000230,0611 Overheidsbestuurders,2025,0.4,0.1,3.1,False
+A000231,0612 Overheidsambtenaren,2014,0.3,0.0,2.0,False
+A000231,0612 Overheidsambtenaren,2015,0.0,0.0,,False
+A000231,0612 Overheidsambtenaren,2016,0.5,0.1,1.9,False
+A000231,0612 Overheidsambtenaren,2017,1.9,0.7,4.6,False
+A000231,0612 Overheidsambtenaren,2018,1.7,0.9,3.3,False
+A000231,0612 Overheidsambtenaren,2019,2.1,1.1,4.0,False
+A000231,0612 Overheidsambtenaren,2020,0.8,0.3,2.3,False
+A000231,0612 Overheidsambtenaren,2021,0.8,0.3,2.1,False
+A000231,0612 Overheidsambtenaren,2022,1.2,0.6,2.6,False
+A000231,0612 Overheidsambtenaren,2023,1.2,0.6,2.6,False
+A000231,0612 Overheidsambtenaren,2024,1.3,0.5,3.0,False
+A000231,0612 Overheidsambtenaren,2025,0.5,0.2,1.5,False
+A000232,062 Juristen,2014,0.0,0.0,,False
+A000232,062 Juristen,2015,0.0,0.0,,False
+A000232,062 Juristen,2016,1.0,0.3,2.9,False
+A000232,062 Juristen,2017,1.0,0.3,3.2,False
+A000232,062 Juristen,2018,0.5,0.1,3.4,False
+A000232,062 Juristen,2019,0.7,0.2,2.6,False
+A000232,062 Juristen,2020,0.0,0.0,,False
+A000232,062 Juristen,2021,0.2,0.0,1.4,False
+A000232,062 Juristen,2022,0.0,0.0,,False
+A000232,062 Juristen,2023,0.6,0.1,2.4,False
+A000232,062 Juristen,2024,0.5,0.1,2.0,False
+A000232,062 Juristen,2025,0.4,0.1,2.5,False
+A000233,0621 Juristen,2014,0.0,0.0,,False
+A000233,0621 Juristen,2015,0.0,0.0,,False
+A000233,0621 Juristen,2016,1.0,0.3,2.9,False
+A000233,0621 Juristen,2017,1.0,0.3,3.2,False
+A000233,0621 Juristen,2018,0.5,0.1,3.4,False
+A000233,0621 Juristen,2019,0.7,0.2,2.6,False
+A000233,0621 Juristen,2020,0.0,0.0,,False
+A000233,0621 Juristen,2021,0.2,0.0,1.4,False
+A000233,0621 Juristen,2022,0.0,0.0,,False
+A000233,0621 Juristen,2023,0.6,0.1,2.4,False
+A000233,0621 Juristen,2024,0.5,0.1,2.0,False
+A000233,0621 Juristen,2025,0.4,0.1,2.5,False
+A000234,063 Beveiligingswerkers,2014,7.5,5.4,10.3,False
+A000234,063 Beveiligingswerkers,2015,7.0,5.3,9.3,False
+A000234,063 Beveiligingswerkers,2016,7.3,5.5,9.6,False
+A000234,063 Beveiligingswerkers,2017,7.7,5.9,10.0,False
+A000234,063 Beveiligingswerkers,2018,7.0,5.4,9.1,False
+A000234,063 Beveiligingswerkers,2019,6.8,5.2,8.9,False
+A000234,063 Beveiligingswerkers,2020,6.9,5.2,9.1,False
+A000234,063 Beveiligingswerkers,2021,4.7,3.3,6.8,False
+A000234,063 Beveiligingswerkers,2022,6.0,4.3,8.2,False
+A000234,063 Beveiligingswerkers,2023,5.4,4.0,7.3,False
+A000234,063 Beveiligingswerkers,2024,6.1,4.4,8.3,False
+A000234,063 Beveiligingswerkers,2025,4.1,2.8,5.9,False
+A000235,0631 Politie-inspecteurs,2014,,,,True
+A000235,0631 Politie-inspecteurs,2015,,,,True
+A000235,0631 Politie-inspecteurs,2016,,,,True
+A000235,0631 Politie-inspecteurs,2017,,,,True
+A000235,0631 Politie-inspecteurs,2018,,,,True
+A000235,0631 Politie-inspecteurs,2019,,,,True
+A000235,0631 Politie-inspecteurs,2020,,,,True
+A000235,0631 Politie-inspecteurs,2021,,,,True
+A000235,0631 Politie-inspecteurs,2022,,,,True
+A000235,0631 Politie-inspecteurs,2023,,,,True
+A000235,0631 Politie-inspecteurs,2024,,,,True
+A000235,0631 Politie-inspecteurs,2025,,,,True
+A000236,0632 Politie en brandweer,2014,10.2,6.4,15.9,False
+A000236,0632 Politie en brandweer,2015,11.5,7.5,17.2,False
+A000236,0632 Politie en brandweer,2016,16.5,11.8,22.5,False
+A000236,0632 Politie en brandweer,2017,10.4,6.8,15.5,False
+A000236,0632 Politie en brandweer,2018,10.1,6.8,14.8,False
+A000236,0632 Politie en brandweer,2019,10.7,7.3,15.4,False
+A000236,0632 Politie en brandweer,2020,9.9,6.7,14.4,False
+A000236,0632 Politie en brandweer,2021,9.4,5.9,14.5,False
+A000236,0632 Politie en brandweer,2022,10.4,6.6,15.9,False
+A000236,0632 Politie en brandweer,2023,7.4,4.5,12.0,False
+A000236,0632 Politie en brandweer,2024,8.8,5.4,14.0,False
+A000236,0632 Politie en brandweer,2025,5.6,3.0,10.2,False
+A000237,0633 Beveiligingspersoneel,2014,5.4,3.0,9.6,False
+A000237,0633 Beveiligingspersoneel,2015,4.5,2.7,7.4,False
+A000237,0633 Beveiligingspersoneel,2016,3.4,1.9,6.0,False
+A000237,0633 Beveiligingspersoneel,2017,5.7,3.6,8.9,False
+A000237,0633 Beveiligingspersoneel,2018,5.3,3.5,8.1,False
+A000237,0633 Beveiligingspersoneel,2019,5.4,3.4,8.5,False
+A000237,0633 Beveiligingspersoneel,2020,5.8,3.6,9.4,False
+A000237,0633 Beveiligingspersoneel,2021,2.5,1.2,5.3,False
+A000237,0633 Beveiligingspersoneel,2022,4.1,2.3,7.1,False
+A000237,0633 Beveiligingspersoneel,2023,4.0,2.4,6.8,False
+A000237,0633 Beveiligingspersoneel,2024,3.9,2.2,6.8,False
+A000237,0633 Beveiligingspersoneel,2025,3.7,2.1,6.7,False
+A000238,0634 Militaire beroepen,2014,,,,True
+A000238,0634 Militaire beroepen,2015,6.1,3.1,11.7,False
+A000238,0634 Militaire beroepen,2016,3.9,1.6,9.3,False
+A000238,0634 Militaire beroepen,2017,8.1,4.2,15.0,False
+A000238,0634 Militaire beroepen,2018,6.2,3.3,11.3,False
+A000238,0634 Militaire beroepen,2019,3.5,1.4,8.3,False
+A000238,0634 Militaire beroepen,2020,4.7,1.8,11.7,False
+A000238,0634 Militaire beroepen,2021,2.9,1.0,8.2,False
+A000238,0634 Militaire beroepen,2022,5.3,2.5,10.9,False
+A000238,0634 Militaire beroepen,2023,6.8,3.8,12.1,False
+A000238,0634 Militaire beroepen,2024,6.6,3.5,12.2,False
+A000238,0634 Militaire beroepen,2025,4.1,1.7,9.7,False
+A000239,07 Technische beroepen,2014,6.2,5.4,7.0,False
+A000239,07 Technische beroepen,2015,4.9,4.3,5.5,False
+A000239,07 Technische beroepen,2016,4.5,4.0,5.1,False
+A000239,07 Technische beroepen,2017,5.2,4.6,5.8,False
+A000239,07 Technische beroepen,2018,4.6,4.1,5.1,False
+A000239,07 Technische beroepen,2019,5.4,4.9,6.0,False
+A000239,07 Technische beroepen,2020,3.8,3.3,4.3,False
+A000239,07 Technische beroepen,2021,4.2,3.7,4.8,False
+A000239,07 Technische beroepen,2022,3.8,3.4,4.3,False
+A000239,07 Technische beroepen,2023,3.8,3.3,4.3,False
+A000239,07 Technische beroepen,2024,3.5,3.1,4.0,False
+A000239,07 Technische beroepen,2025,3.8,3.3,4.3,False
+A000240,071 Ingenieurs en onderzoekers wis.,2014,1.7,1.0,2.7,False
+A000240,071 Ingenieurs en onderzoekers wis.,2015,1.4,0.9,2.3,False
+A000240,071 Ingenieurs en onderzoekers wis.,2016,1.8,1.2,2.8,False
+A000240,071 Ingenieurs en onderzoekers wis.,2017,1.3,0.8,2.2,False
+A000240,071 Ingenieurs en onderzoekers wis.,2018,1.8,1.2,2.7,False
+A000240,071 Ingenieurs en onderzoekers wis.,2019,1.6,1.0,2.5,False
+A000240,071 Ingenieurs en onderzoekers wis.,2020,1.8,1.2,2.7,False
+A000240,071 Ingenieurs en onderzoekers wis.,2021,1.1,0.7,2.0,False
+A000240,071 Ingenieurs en onderzoekers wis.,2022,1.2,0.8,1.9,False
+A000240,071 Ingenieurs en onderzoekers wis.,2023,1.4,1.0,2.0,False
+A000240,071 Ingenieurs en onderzoekers wis.,2024,1.2,0.8,1.8,False
+A000240,071 Ingenieurs en onderzoekers wis.,2025,1.2,0.8,1.8,False
+A000241,0711 Biologen en natuurwetenschappers,2014,1.5,0.4,5.8,False
+A000241,0711 Biologen en natuurwetenschappers,2015,0.9,0.2,3.8,False
+A000241,0711 Biologen en natuurwetenschappers,2016,1.4,0.4,4.4,False
+A000241,0711 Biologen en natuurwetenschappers,2017,0.7,0.2,2.4,False
+A000241,0711 Biologen en natuurwetenschappers,2018,3.8,2.0,7.2,False
+A000241,0711 Biologen en natuurwetenschappers,2019,1.8,0.5,5.6,False
+A000241,0711 Biologen en natuurwetenschappers,2020,2.7,1.3,5.6,False
+A000241,0711 Biologen en natuurwetenschappers,2021,1.0,0.4,2.9,False
+A000241,0711 Biologen en natuurwetenschappers,2022,1.0,0.3,3.8,False
+A000241,0711 Biologen en natuurwetenschappers,2023,1.3,0.6,3.1,False
+A000241,0711 Biologen en natuurwetenschappers,2024,1.7,0.8,3.5,False
+A000241,0711 Biologen en natuurwetenschappers,2025,0.6,0.2,2.0,False
+A000242,0712 Ingenieurs (geen elektrotechniek),2014,1.4,0.7,2.6,False
+A000242,0712 Ingenieurs (geen elektrotechniek),2015,1.6,0.9,2.9,False
+A000242,0712 Ingenieurs (geen elektrotechniek),2016,1.8,1.0,3.1,False
+A000242,0712 Ingenieurs (geen elektrotechniek),2017,1.3,0.6,2.6,False
+A000242,0712 Ingenieurs (geen elektrotechniek),2018,1.6,0.9,2.9,False
+A000242,0712 Ingenieurs (geen elektrotechniek),2019,1.7,1.0,2.9,False
+A000242,0712 Ingenieurs (geen elektrotechniek),2020,1.7,1.0,3.0,False
+A000242,0712 Ingenieurs (geen elektrotechniek),2021,0.7,0.3,1.6,False
+A000242,0712 Ingenieurs (geen elektrotechniek),2022,1.3,0.8,2.3,False
+A000242,0712 Ingenieurs (geen elektrotechniek),2023,1.4,0.8,2.3,False
+A000242,0712 Ingenieurs (geen elektrotechniek),2024,1.1,0.6,1.9,False
+A000242,0712 Ingenieurs (geen elektrotechniek),2025,1.8,1.1,2.8,False
+A000243,0713 Elektrotechnisch ingenieurs,2014,4.5,1.6,12.0,False
+A000243,0713 Elektrotechnisch ingenieurs,2015,1.0,0.1,7.0,False
+A000243,0713 Elektrotechnisch ingenieurs,2016,3.1,1.2,8.1,False
+A000243,0713 Elektrotechnisch ingenieurs,2017,,,,True
+A000243,0713 Elektrotechnisch ingenieurs,2018,0.0,0.0,,False
+A000243,0713 Elektrotechnisch ingenieurs,2019,0.0,0.0,,False
+A000243,0713 Elektrotechnisch ingenieurs,2020,3.5,1.2,9.8,False
+A000243,0713 Elektrotechnisch ingenieurs,2021,2.2,0.3,13.7,False
+A000243,0713 Elektrotechnisch ingenieurs,2022,2.1,0.7,6.4,False
+A000243,0713 Elektrotechnisch ingenieurs,2023,0.5,0.1,3.4,False
+A000243,0713 Elektrotechnisch ingenieurs,2024,1.8,0.6,5.4,False
+A000243,0713 Elektrotechnisch ingenieurs,2025,1.2,0.4,3.8,False
+A000244,0714 Architecten,2014,0.8,0.1,5.6,False
+A000244,0714 Architecten,2015,1.3,0.3,5.2,False
+A000244,0714 Architecten,2016,1.7,0.4,6.7,False
+A000244,0714 Architecten,2017,1.8,0.6,5.7,False
+A000244,0714 Architecten,2018,1.0,0.2,4.0,False
+A000244,0714 Architecten,2019,2.2,0.9,5.3,False
+A000244,0714 Architecten,2020,0.4,0.1,2.9,False
+A000244,0714 Architecten,2021,2.2,0.8,5.7,False
+A000244,0714 Architecten,2022,0.4,0.0,2.4,False
+A000244,0714 Architecten,2023,2.0,0.9,4.5,False
+A000244,0714 Architecten,2024,1.0,0.3,3.0,False
+A000244,0714 Architecten,2025,0.3,0.0,2.3,False
+A000245,072 Vakspecialisten natuur en techniek,2014,5.3,4.0,7.1,False
+A000245,072 Vakspecialisten natuur en techniek,2015,2.9,2.0,4.1,False
+A000245,072 Vakspecialisten natuur en techniek,2016,3.3,2.4,4.6,False
+A000245,072 Vakspecialisten natuur en techniek,2017,3.9,2.8,5.5,False
+A000245,072 Vakspecialisten natuur en techniek,2018,4.3,3.3,5.5,False
+A000245,072 Vakspecialisten natuur en techniek,2019,4.2,3.2,5.5,False
+A000245,072 Vakspecialisten natuur en techniek,2020,2.4,1.7,3.5,False
+A000245,072 Vakspecialisten natuur en techniek,2021,2.9,2.0,4.3,False
+A000245,072 Vakspecialisten natuur en techniek,2022,2.8,2.0,3.8,False
+A000245,072 Vakspecialisten natuur en techniek,2023,3.7,2.8,4.9,False
+A000245,072 Vakspecialisten natuur en techniek,2024,2.4,1.7,3.4,False
+A000245,072 Vakspecialisten natuur en techniek,2025,3.5,2.6,4.7,False
+A000246,0721 Technici bouwkunde en natuur,2014,5.3,3.5,7.8,False
+A000246,0721 Technici bouwkunde en natuur,2015,1.7,1.0,3.0,False
+A000246,0721 Technici bouwkunde en natuur,2016,3.0,1.9,4.8,False
+A000246,0721 Technici bouwkunde en natuur,2017,3.4,2.1,5.6,False
+A000246,0721 Technici bouwkunde en natuur,2018,3.4,2.3,4.9,False
+A000246,0721 Technici bouwkunde en natuur,2019,3.9,2.6,5.6,False
+A000246,0721 Technici bouwkunde en natuur,2020,1.7,1.0,3.1,False
+A000246,0721 Technici bouwkunde en natuur,2021,2.7,1.6,4.3,False
+A000246,0721 Technici bouwkunde en natuur,2022,1.8,1.0,3.1,False
+A000246,0721 Technici bouwkunde en natuur,2023,2.1,1.2,3.5,False
+A000246,0721 Technici bouwkunde en natuur,2024,1.5,0.8,2.7,False
+A000246,0721 Technici bouwkunde en natuur,2025,2.7,1.8,4.1,False
+A000247,0722 Productieleiders industrie en bouw,2014,5.9,3.5,10.0,False
+A000247,0722 Productieleiders industrie en bouw,2015,4.5,2.5,7.9,False
+A000247,0722 Productieleiders industrie en bouw,2016,2.8,1.3,5.6,False
+A000247,0722 Productieleiders industrie en bouw,2017,3.9,1.9,7.8,False
+A000247,0722 Productieleiders industrie en bouw,2018,5.2,3.4,7.9,False
+A000247,0722 Productieleiders industrie en bouw,2019,4.2,2.6,6.8,False
+A000247,0722 Productieleiders industrie en bouw,2020,3.0,1.6,5.5,False
+A000247,0722 Productieleiders industrie en bouw,2021,3.5,1.6,7.4,False
+A000247,0722 Productieleiders industrie en bouw,2022,4.1,2.6,6.6,False
+A000247,0722 Productieleiders industrie en bouw,2023,5.7,3.7,8.6,False
+A000247,0722 Productieleiders industrie en bouw,2024,3.4,2.0,5.8,False
+A000247,0722 Productieleiders industrie en bouw,2025,4.3,2.7,6.8,False
+A000248,0723 Procesoperators,2014,4.5,2.4,8.4,False
+A000248,0723 Procesoperators,2015,4.1,2.0,8.2,False
+A000248,0723 Procesoperators,2016,5.4,3.0,9.6,False
+A000248,0723 Procesoperators,2017,5.2,2.8,9.5,False
+A000248,0723 Procesoperators,2018,6.0,3.5,10.1,False
+A000248,0723 Procesoperators,2019,5.5,3.0,9.6,False
+A000248,0723 Procesoperators,2020,4.4,2.0,9.2,False
+A000248,0723 Procesoperators,2021,2.8,1.0,7.3,False
+A000248,0723 Procesoperators,2022,3.8,1.8,7.8,False
+A000248,0723 Procesoperators,2023,5.8,3.3,9.8,False
+A000248,0723 Procesoperators,2024,4.2,2.1,8.3,False
+A000248,0723 Procesoperators,2025,5.1,2.5,10.2,False
+A000249,073 Bouwarbeiders,2014,10.3,7.8,13.5,False
+A000249,073 Bouwarbeiders,2015,7.3,5.6,9.5,False
+A000249,073 Bouwarbeiders,2016,7.5,5.8,9.8,False
+A000249,073 Bouwarbeiders,2017,5.2,3.8,7.1,False
+A000249,073 Bouwarbeiders,2018,6.0,4.7,7.7,False
+A000249,073 Bouwarbeiders,2019,6.9,5.4,8.6,False
+A000249,073 Bouwarbeiders,2020,5.2,3.9,7.0,False
+A000249,073 Bouwarbeiders,2021,6.7,5.0,8.9,False
+A000249,073 Bouwarbeiders,2022,5.6,4.3,7.2,False
+A000249,073 Bouwarbeiders,2023,3.7,2.6,5.2,False
+A000249,073 Bouwarbeiders,2024,5.0,3.8,6.5,False
+A000249,073 Bouwarbeiders,2025,5.4,4.0,7.2,False
+A000250,0731 Bouwarbeiders ruwbouw,2014,10.1,5.8,16.9,False
+A000250,0731 Bouwarbeiders ruwbouw,2015,7.0,3.8,12.5,False
+A000250,0731 Bouwarbeiders ruwbouw,2016,8.6,4.9,14.7,False
+A000250,0731 Bouwarbeiders ruwbouw,2017,5.9,3.0,11.2,False
+A000250,0731 Bouwarbeiders ruwbouw,2018,6.3,3.8,10.3,False
+A000250,0731 Bouwarbeiders ruwbouw,2019,8.5,5.5,13.0,False
+A000250,0731 Bouwarbeiders ruwbouw,2020,2.7,1.2,6.0,False
+A000250,0731 Bouwarbeiders ruwbouw,2021,5.5,3.0,10.0,False
+A000250,0731 Bouwarbeiders ruwbouw,2022,3.4,1.7,6.5,False
+A000250,0731 Bouwarbeiders ruwbouw,2023,2.3,0.9,6.0,False
+A000250,0731 Bouwarbeiders ruwbouw,2024,4.6,2.6,8.0,False
+A000250,0731 Bouwarbeiders ruwbouw,2025,3.2,1.5,6.6,False
+A000251,0732 Timmerlieden,2014,12.0,7.8,18.2,False
+A000251,0732 Timmerlieden,2015,7.2,4.4,11.7,False
+A000251,0732 Timmerlieden,2016,7.1,4.4,11.0,False
+A000251,0732 Timmerlieden,2017,5.9,3.6,9.6,False
+A000251,0732 Timmerlieden,2018,6.8,4.6,10.1,False
+A000251,0732 Timmerlieden,2019,6.0,3.9,9.2,False
+A000251,0732 Timmerlieden,2020,5.3,3.2,8.8,False
+A000251,0732 Timmerlieden,2021,8.2,5.3,12.6,False
+A000251,0732 Timmerlieden,2022,6.8,4.5,10.1,False
+A000251,0732 Timmerlieden,2023,5.5,3.3,8.9,False
+A000251,0732 Timmerlieden,2024,6.8,4.5,10.1,False
+A000251,0732 Timmerlieden,2025,4.6,2.7,7.7,False
+A000252,0733 Bouwarbeiders afbouw,2014,,,,True
+A000252,0733 Bouwarbeiders afbouw,2015,11.1,6.4,18.4,False
+A000252,0733 Bouwarbeiders afbouw,2016,,,,True
+A000252,0733 Bouwarbeiders afbouw,2017,5.0,2.2,11.0,False
+A000252,0733 Bouwarbeiders afbouw,2018,7.5,4.1,13.3,False
+A000252,0733 Bouwarbeiders afbouw,2019,7.2,3.8,13.4,False
+A000252,0733 Bouwarbeiders afbouw,2020,4.6,2.0,10.3,False
+A000252,0733 Bouwarbeiders afbouw,2021,,,,True
+A000252,0733 Bouwarbeiders afbouw,2022,7.7,4.2,13.5,False
+A000252,0733 Bouwarbeiders afbouw,2023,0.5,0.1,3.5,False
+A000252,0733 Bouwarbeiders afbouw,2024,4.0,1.8,8.8,False
+A000252,0733 Bouwarbeiders afbouw,2025,9.7,5.7,16.0,False
+A000253,0734 Loodgieters en pijpfitters,2014,11.8,5.9,22.4,False
+A000253,0734 Loodgieters en pijpfitters,2015,8.4,4.8,14.5,False
+A000253,0734 Loodgieters en pijpfitters,2016,7.6,4.1,13.5,False
+A000253,0734 Loodgieters en pijpfitters,2017,4.5,2.0,9.9,False
+A000253,0734 Loodgieters en pijpfitters,2018,5.0,2.6,9.3,False
+A000253,0734 Loodgieters en pijpfitters,2019,8.0,4.7,13.2,False
+A000253,0734 Loodgieters en pijpfitters,2020,7.2,3.8,13.2,False
+A000253,0734 Loodgieters en pijpfitters,2021,7.2,3.6,13.8,False
+A000253,0734 Loodgieters en pijpfitters,2022,8.0,4.7,13.4,False
+A000253,0734 Loodgieters en pijpfitters,2023,2.4,0.8,7.1,False
+A000253,0734 Loodgieters en pijpfitters,2024,2.9,1.2,7.0,False
+A000253,0734 Loodgieters en pijpfitters,2025,7.1,3.3,14.7,False
+A000254,0735 Schilders en metaalspuiters,2014,,,,True
+A000254,0735 Schilders en metaalspuiters,2015,2.6,0.8,8.1,False
+A000254,0735 Schilders en metaalspuiters,2016,,,,True
+A000254,0735 Schilders en metaalspuiters,2017,4.1,1.7,9.6,False
+A000254,0735 Schilders en metaalspuiters,2018,3.6,1.4,8.6,False
+A000254,0735 Schilders en metaalspuiters,2019,5.0,2.3,10.4,False
+A000254,0735 Schilders en metaalspuiters,2020,7.1,3.6,13.7,False
+A000254,0735 Schilders en metaalspuiters,2021,,,,True
+A000254,0735 Schilders en metaalspuiters,2022,0.8,0.1,5.6,False
+A000254,0735 Schilders en metaalspuiters,2023,6.7,3.3,13.3,False
+A000254,0735 Schilders en metaalspuiters,2024,5.5,2.3,12.3,False
+A000254,0735 Schilders en metaalspuiters,2025,4.2,1.7,10.1,False
+A000255,"074 Metaalarbeiders, machinemonteurs",2014,9.2,7.3,11.6,False
+A000255,"074 Metaalarbeiders, machinemonteurs",2015,7.9,6.3,9.9,False
+A000255,"074 Metaalarbeiders, machinemonteurs",2016,5.4,4.0,7.3,False
+A000255,"074 Metaalarbeiders, machinemonteurs",2017,7.9,6.1,10.2,False
+A000255,"074 Metaalarbeiders, machinemonteurs",2018,5.7,4.5,7.2,False
+A000255,"074 Metaalarbeiders, machinemonteurs",2019,7.4,5.9,9.3,False
+A000255,"074 Metaalarbeiders, machinemonteurs",2020,6.0,4.6,7.9,False
+A000255,"074 Metaalarbeiders, machinemonteurs",2021,5.8,4.3,7.8,False
+A000255,"074 Metaalarbeiders, machinemonteurs",2022,5.0,3.7,6.5,False
+A000255,"074 Metaalarbeiders, machinemonteurs",2023,5.2,3.9,6.9,False
+A000255,"074 Metaalarbeiders, machinemonteurs",2024,5.5,4.2,7.1,False
+A000255,"074 Metaalarbeiders, machinemonteurs",2025,5.6,4.2,7.3,False
+A000256,0741 Metaalbewerkers en constructiewe.,2014,8.7,5.3,14.0,False
+A000256,0741 Metaalbewerkers en constructiewe.,2015,8.1,5.2,12.4,False
+A000256,0741 Metaalbewerkers en constructiewe.,2016,5.8,3.2,10.1,False
+A000256,0741 Metaalbewerkers en constructiewe.,2017,8.4,4.7,14.6,False
+A000256,0741 Metaalbewerkers en constructiewe.,2018,6.1,3.7,9.8,False
+A000256,0741 Metaalbewerkers en constructiewe.,2019,7.2,4.3,11.9,False
+A000256,0741 Metaalbewerkers en constructiewe.,2020,7.5,4.4,12.6,False
+A000256,0741 Metaalbewerkers en constructiewe.,2021,4.4,1.6,11.3,False
+A000256,0741 Metaalbewerkers en constructiewe.,2022,3.9,1.9,7.9,False
+A000256,0741 Metaalbewerkers en constructiewe.,2023,5.7,3.3,9.8,False
+A000256,0741 Metaalbewerkers en constructiewe.,2024,4.4,2.2,8.6,False
+A000256,0741 Metaalbewerkers en constructiewe.,2025,5.0,2.6,9.5,False
+A000257,0742 Lassers en plaatwerkers,2014,6.1,2.9,12.3,False
+A000257,0742 Lassers en plaatwerkers,2015,5.3,2.2,12.2,False
+A000257,0742 Lassers en plaatwerkers,2016,1.4,0.4,5.5,False
+A000257,0742 Lassers en plaatwerkers,2017,8.4,4.6,14.7,False
+A000257,0742 Lassers en plaatwerkers,2018,3.4,1.5,7.5,False
+A000257,0742 Lassers en plaatwerkers,2019,9.7,5.9,15.5,False
+A000257,0742 Lassers en plaatwerkers,2020,7.5,3.8,14.3,False
+A000257,0742 Lassers en plaatwerkers,2021,,,,True
+A000257,0742 Lassers en plaatwerkers,2022,3.3,1.2,8.7,False
+A000257,0742 Lassers en plaatwerkers,2023,4.6,2.0,10.1,False
+A000257,0742 Lassers en plaatwerkers,2024,4.2,1.8,9.4,False
+A000257,0742 Lassers en plaatwerkers,2025,3.8,1.7,8.5,False
+A000258,0743 Automonteurs,2014,11.2,7.4,16.5,False
+A000258,0743 Automonteurs,2015,8.2,5.6,11.9,False
+A000258,0743 Automonteurs,2016,6.0,3.5,10.1,False
+A000258,0743 Automonteurs,2017,8.5,5.5,13.1,False
+A000258,0743 Automonteurs,2018,6.6,4.5,9.6,False
+A000258,0743 Automonteurs,2019,6.3,4.1,9.6,False
+A000258,0743 Automonteurs,2020,5.3,3.3,8.4,False
+A000258,0743 Automonteurs,2021,9.2,6.1,13.6,False
+A000258,0743 Automonteurs,2022,6.1,3.8,9.6,False
+A000258,0743 Automonteurs,2023,3.9,2.1,7.0,False
+A000258,0743 Automonteurs,2024,6.4,4.1,9.8,False
+A000258,0743 Automonteurs,2025,6.0,3.7,9.5,False
+A000259,0744 Machinemonteurs,2014,9.0,6.0,13.2,False
+A000259,0744 Machinemonteurs,2015,8.4,5.5,12.6,False
+A000259,0744 Machinemonteurs,2016,6.7,4.2,10.5,False
+A000259,0744 Machinemonteurs,2017,6.6,4.0,10.8,False
+A000259,0744 Machinemonteurs,2018,5.5,3.6,8.3,False
+A000259,0744 Machinemonteurs,2019,7.8,5.2,11.6,False
+A000259,0744 Machinemonteurs,2020,5.1,3.0,8.6,False
+A000259,0744 Machinemonteurs,2021,4.4,2.6,7.5,False
+A000259,0744 Machinemonteurs,2022,5.2,3.4,8.1,False
+A000259,0744 Machinemonteurs,2023,6.3,4.0,9.7,False
+A000259,0744 Machinemonteurs,2024,5.6,3.6,8.7,False
+A000259,0744 Machinemonteurs,2025,6.2,3.9,9.5,False
+A000260,075 Voedselverwerkende beroepen en ov...,2014,5.9,3.9,8.7,False
+A000260,075 Voedselverwerkende beroepen en ov...,2015,6.2,4.2,9.1,False
+A000260,075 Voedselverwerkende beroepen en ov...,2016,4.6,3.0,6.9,False
+A000260,075 Voedselverwerkende beroepen en ov...,2017,7.5,5.3,10.5,False
+A000260,075 Voedselverwerkende beroepen en ov...,2018,5.5,3.9,7.5,False
+A000260,075 Voedselverwerkende beroepen en ov...,2019,5.3,3.6,7.6,False
+A000260,075 Voedselverwerkende beroepen en ov...,2020,5.0,3.3,7.4,False
+A000260,075 Voedselverwerkende beroepen en ov...,2021,5.4,3.5,8.4,False
+A000260,075 Voedselverwerkende beroepen en ov...,2022,3.0,1.7,5.1,False
+A000260,075 Voedselverwerkende beroepen en ov...,2023,4.7,3.2,6.9,False
+A000260,075 Voedselverwerkende beroepen en ov...,2024,3.5,2.3,5.5,False
+A000260,075 Voedselverwerkende beroepen en ov...,2025,4.4,2.9,6.6,False
+A000266,076 Elektriciens en elektronicamonteurs,2014,4.4,2.7,7.1,False
+A000266,076 Elektriciens en elektronicamonteurs,2015,5.7,3.8,8.4,False
+A000266,076 Elektriciens en elektronicamonteurs,2016,3.6,2.1,5.9,False
+A000266,076 Elektriciens en elektronicamonteurs,2017,5.4,3.5,8.0,False
+A000266,076 Elektriciens en elektronicamonteurs,2018,4.4,2.9,6.4,False
+A000266,076 Elektriciens en elektronicamonteurs,2019,8.3,6.2,11.1,False
+A000266,076 Elektriciens en elektronicamonteurs,2020,4.1,2.6,6.2,False
+A000266,076 Elektriciens en elektronicamonteurs,2021,5.2,3.3,8.1,False
+A000266,076 Elektriciens en elektronicamonteurs,2022,6.4,4.6,9.0,False
+A000266,076 Elektriciens en elektronicamonteurs,2023,5.6,3.9,8.1,False
+A000266,076 Elektriciens en elektronicamonteurs,2024,6.8,4.9,9.4,False
+A000266,076 Elektriciens en elektronicamonteurs,2025,5.0,3.3,7.4,False
+A000267,0761 Elektriciens en elektronicamonteurs,2014,4.4,2.7,7.1,False
+A000267,0761 Elektriciens en elektronicamonteurs,2015,5.7,3.8,8.4,False
+A000267,0761 Elektriciens en elektronicamonteurs,2016,3.6,2.1,5.9,False
+A000267,0761 Elektriciens en elektronicamonteurs,2017,5.4,3.5,8.0,False
+A000267,0761 Elektriciens en elektronicamonteurs,2018,4.4,2.9,6.4,False
+A000267,0761 Elektriciens en elektronicamonteurs,2019,8.3,6.2,11.1,False
+A000267,0761 Elektriciens en elektronicamonteurs,2020,4.1,2.6,6.2,False
+A000267,0761 Elektriciens en elektronicamonteurs,2021,5.2,3.3,8.1,False
+A000267,0761 Elektriciens en elektronicamonteurs,2022,6.4,4.6,9.0,False
+A000267,0761 Elektriciens en elektronicamonteurs,2023,5.6,3.9,8.1,False
+A000267,0761 Elektriciens en elektronicamonteurs,2024,6.8,4.9,9.4,False
+A000267,0761 Elektriciens en elektronicamonteurs,2025,5.0,3.3,7.4,False
+A000268,077 Productiemachinebedieners en asse...,2014,6.3,4.3,9.0,False
+A000268,077 Productiemachinebedieners en asse...,2015,5.5,3.7,8.1,False
+A000268,077 Productiemachinebedieners en asse...,2016,6.3,4.5,8.8,False
+A000268,077 Productiemachinebedieners en asse...,2017,8.0,5.9,10.8,False
+A000268,077 Productiemachinebedieners en asse...,2018,5.7,4.3,7.7,False
+A000268,077 Productiemachinebedieners en asse...,2019,7.8,6.0,10.2,False
+A000268,077 Productiemachinebedieners en asse...,2020,4.2,2.7,6.3,False
+A000268,077 Productiemachinebedieners en asse...,2021,8.3,6.0,11.4,False
+A000268,077 Productiemachinebedieners en asse...,2022,5.9,4.2,8.3,False
+A000268,077 Productiemachinebedieners en asse...,2023,7.4,5.4,10.1,False
+A000268,077 Productiemachinebedieners en asse...,2024,4.6,3.1,6.8,False
+A000268,077 Productiemachinebedieners en asse...,2025,6.2,4.3,8.9,False
+A000269,0771 Productiemachinebedieners,2014,7.0,4.7,10.4,False
+A000269,0771 Productiemachinebedieners,2015,5.4,3.4,8.5,False
+A000269,0771 Productiemachinebedieners,2016,6.1,4.0,9.2,False
+A000269,0771 Productiemachinebedieners,2017,8.0,5.4,11.7,False
+A000269,0771 Productiemachinebedieners,2018,6.6,4.7,9.1,False
+A000269,0771 Productiemachinebedieners,2019,7.8,5.6,10.7,False
+A000269,0771 Productiemachinebedieners,2020,4.7,3.1,7.3,False
+A000269,0771 Productiemachinebedieners,2021,8.4,5.8,12.0,False
+A000269,0771 Productiemachinebedieners,2022,7.1,5.0,10.1,False
+A000269,0771 Productiemachinebedieners,2023,9.0,6.4,12.5,False
+A000269,0771 Productiemachinebedieners,2024,5.0,3.3,7.7,False
+A000269,0771 Productiemachinebedieners,2025,6.8,4.6,10.0,False
+A000270,0772 Assemblagemedewerkers,2014,3.9,1.4,10.3,False
+A000270,0772 Assemblagemedewerkers,2015,5.7,2.7,11.8,False
+A000270,0772 Assemblagemedewerkers,2016,6.6,3.6,11.8,False
+A000270,0772 Assemblagemedewerkers,2017,8.0,4.9,12.7,False
+A000270,0772 Assemblagemedewerkers,2018,3.9,2.1,7.2,False
+A000270,0772 Assemblagemedewerkers,2019,8.0,5.0,12.7,False
+A000270,0772 Assemblagemedewerkers,2020,1.4,0.3,5.5,False
+A000270,0772 Assemblagemedewerkers,2021,7.9,3.9,15.5,False
+A000270,0772 Assemblagemedewerkers,2022,1.8,0.5,6.2,False
+A000270,0772 Assemblagemedewerkers,2023,3.5,1.6,7.4,False
+A000270,0772 Assemblagemedewerkers,2024,3.1,1.2,7.9,False
+A000270,0772 Assemblagemedewerkers,2025,4.1,1.5,10.8,False
+A000271,078 Hulpkrachten bouw en industrie,2014,7.8,4.7,12.6,False
+A000271,078 Hulpkrachten bouw en industrie,2015,5.0,2.9,8.5,False
+A000271,078 Hulpkrachten bouw en industrie,2016,5.3,3.2,8.8,False
+A000271,078 Hulpkrachten bouw en industrie,2017,4.2,2.3,7.5,False
+A000271,078 Hulpkrachten bouw en industrie,2018,4.7,2.8,7.8,False
+A000271,078 Hulpkrachten bouw en industrie,2019,4.0,2.3,7.0,False
+A000271,078 Hulpkrachten bouw en industrie,2020,3.2,1.7,6.2,False
+A000271,078 Hulpkrachten bouw en industrie,2021,3.4,1.6,6.9,False
+A000271,078 Hulpkrachten bouw en industrie,2022,7.0,4.1,11.9,False
+A000271,078 Hulpkrachten bouw en industrie,2023,2.6,1.2,5.4,False
+A000271,078 Hulpkrachten bouw en industrie,2024,3.6,1.9,6.9,False
+A000271,078 Hulpkrachten bouw en industrie,2025,4.5,2.4,8.2,False
+A000272,0781 Hulpkrachten bouw en industrie,2014,7.8,4.7,12.6,False
+A000272,0781 Hulpkrachten bouw en industrie,2015,5.0,2.9,8.5,False
+A000272,0781 Hulpkrachten bouw en industrie,2016,5.3,3.2,8.8,False
+A000272,0781 Hulpkrachten bouw en industrie,2017,4.2,2.3,7.5,False
+A000272,0781 Hulpkrachten bouw en industrie,2018,4.7,2.8,7.8,False
+A000272,0781 Hulpkrachten bouw en industrie,2019,4.0,2.3,7.0,False
+A000272,0781 Hulpkrachten bouw en industrie,2020,3.2,1.7,6.2,False
+A000272,0781 Hulpkrachten bouw en industrie,2021,3.4,1.6,6.9,False
+A000272,0781 Hulpkrachten bouw en industrie,2022,7.0,4.1,11.9,False
+A000272,0781 Hulpkrachten bouw en industrie,2023,2.6,1.2,5.4,False
+A000272,0781 Hulpkrachten bouw en industrie,2024,3.6,1.9,6.9,False
+A000272,0781 Hulpkrachten bouw en industrie,2025,4.5,2.4,8.2,False
+A000273,08 ICT beroepen,2014,1.1,0.7,1.8,False
+A000273,08 ICT beroepen,2015,0.7,0.4,1.1,False
+A000273,08 ICT beroepen,2016,0.5,0.3,1.0,False
+A000273,08 ICT beroepen,2017,1.3,0.9,2.0,False
+A000273,08 ICT beroepen,2018,0.7,0.4,1.2,False
+A000273,08 ICT beroepen,2019,0.8,0.5,1.2,False
+A000273,08 ICT beroepen,2020,0.4,0.2,0.8,False
+A000273,08 ICT beroepen,2021,0.9,0.5,1.4,False
+A000273,08 ICT beroepen,2022,0.9,0.6,1.4,False
+A000273,08 ICT beroepen,2023,0.8,0.5,1.3,False
+A000273,08 ICT beroepen,2024,0.5,0.3,0.9,False
+A000273,08 ICT beroepen,2025,0.6,0.3,1.0,False
+A000274,081 Specialisten ICT,2014,1.2,0.7,2.0,False
+A000274,081 Specialisten ICT,2015,0.5,0.3,0.9,False
+A000274,081 Specialisten ICT,2016,0.4,0.2,0.8,False
+A000274,081 Specialisten ICT,2017,1.1,0.7,1.8,False
+A000274,081 Specialisten ICT,2018,0.7,0.3,1.2,False
+A000274,081 Specialisten ICT,2019,0.6,0.3,1.1,False
+A000274,081 Specialisten ICT,2020,0.3,0.1,0.7,False
+A000274,081 Specialisten ICT,2021,0.9,0.5,1.5,False
+A000274,081 Specialisten ICT,2022,0.7,0.4,1.2,False
+A000274,081 Specialisten ICT,2023,0.7,0.4,1.2,False
+A000274,081 Specialisten ICT,2024,0.5,0.3,0.9,False
+A000274,081 Specialisten ICT,2025,0.6,0.4,1.1,False
+A000275,0811 Software- en applicatieontwikkel.,2014,1.2,0.7,2.1,False
+A000275,0811 Software- en applicatieontwikkel.,2015,0.4,0.2,0.9,False
+A000275,0811 Software- en applicatieontwikkel.,2016,0.5,0.2,1.1,False
+A000275,0811 Software- en applicatieontwikkel.,2017,1.0,0.6,1.9,False
+A000275,0811 Software- en applicatieontwikkel.,2018,0.6,0.3,1.4,False
+A000275,0811 Software- en applicatieontwikkel.,2019,0.6,0.3,1.2,False
+A000275,0811 Software- en applicatieontwikkel.,2020,0.4,0.1,0.9,False
+A000275,0811 Software- en applicatieontwikkel.,2021,1.0,0.5,1.8,False
+A000275,0811 Software- en applicatieontwikkel.,2022,0.8,0.4,1.4,False
+A000275,0811 Software- en applicatieontwikkel.,2023,0.7,0.4,1.2,False
+A000275,0811 Software- en applicatieontwikkel.,2024,0.6,0.3,1.0,False
+A000275,0811 Software- en applicatieontwikkel.,2025,0.6,0.3,1.2,False
+A000276,0812 Databank- en netwerkspecialisten,2014,1.2,0.4,3.3,False
+A000276,0812 Databank- en netwerkspecialisten,2015,0.8,0.3,2.0,False
+A000276,0812 Databank- en netwerkspecialisten,2016,0.0,0.0,,False
+A000276,0812 Databank- en netwerkspecialisten,2017,1.3,0.5,2.9,False
+A000276,0812 Databank- en netwerkspecialisten,2018,0.7,0.2,1.8,False
+A000276,0812 Databank- en netwerkspecialisten,2019,0.5,0.2,1.7,False
+A000276,0812 Databank- en netwerkspecialisten,2020,0.3,0.1,1.0,False
+A000276,0812 Databank- en netwerkspecialisten,2021,0.5,0.1,1.8,False
+A000276,0812 Databank- en netwerkspecialisten,2022,0.6,0.2,1.6,False
+A000276,0812 Databank- en netwerkspecialisten,2023,0.9,0.3,2.8,False
+A000276,0812 Databank- en netwerkspecialisten,2024,0.5,0.1,1.6,False
+A000276,0812 Databank- en netwerkspecialisten,2025,0.7,0.2,2.1,False
+A000277,082 Vakspecialisten ICT,2014,0.4,0.1,2.9,False
+A000277,082 Vakspecialisten ICT,2015,1.9,0.8,4.1,False
+A000277,082 Vakspecialisten ICT,2016,1.3,0.3,5.1,False
+A000277,082 Vakspecialisten ICT,2017,2.7,1.3,5.4,False
+A000277,082 Vakspecialisten ICT,2018,0.8,0.2,2.8,False
+A000277,082 Vakspecialisten ICT,2019,1.7,0.7,4.0,False
+A000277,082 Vakspecialisten ICT,2020,1.1,0.4,3.4,False
+A000277,082 Vakspecialisten ICT,2021,0.8,0.2,3.4,False
+A000277,082 Vakspecialisten ICT,2022,2.0,0.8,4.9,False
+A000277,082 Vakspecialisten ICT,2023,1.3,0.5,3.5,False
+A000277,082 Vakspecialisten ICT,2024,0.4,0.1,2.0,False
+A000277,082 Vakspecialisten ICT,2025,0.0,0.0,,False
+A000278,0821 Gebruikersondersteuning ICT,2014,0.5,0.1,3.7,False
+A000278,0821 Gebruikersondersteuning ICT,2015,0.4,0.1,3.0,False
+A000278,0821 Gebruikersondersteuning ICT,2016,1.0,0.1,6.6,False
+A000278,0821 Gebruikersondersteuning ICT,2017,2.3,1.0,5.1,False
+A000278,0821 Gebruikersondersteuning ICT,2018,0.5,0.1,2.2,False
+A000278,0821 Gebruikersondersteuning ICT,2019,1.1,0.4,3.3,False
+A000278,0821 Gebruikersondersteuning ICT,2020,0.9,0.2,3.6,False
+A000278,0821 Gebruikersondersteuning ICT,2021,0.0,0.0,,False
+A000278,0821 Gebruikersondersteuning ICT,2022,1.0,0.3,3.2,False
+A000278,0821 Gebruikersondersteuning ICT,2023,0.7,0.2,3.0,False
+A000278,0821 Gebruikersondersteuning ICT,2024,0.1,0.0,0.5,False
+A000278,0821 Gebruikersondersteuning ICT,2025,0.0,0.0,,False
+A000279,0822 Radio- en televisietechnici,2014,,,,True
+A000279,0822 Radio- en televisietechnici,2015,,,,True
+A000279,0822 Radio- en televisietechnici,2016,,,,True
+A000279,0822 Radio- en televisietechnici,2017,,,,True
+A000279,0822 Radio- en televisietechnici,2018,,,,True
+A000279,0822 Radio- en televisietechnici,2019,,,,True
+A000279,0822 Radio- en televisietechnici,2020,,,,True
+A000279,0822 Radio- en televisietechnici,2021,,,,True
+A000279,0822 Radio- en televisietechnici,2022,,,,True
+A000279,0822 Radio- en televisietechnici,2023,,,,True
+A000279,0822 Radio- en televisietechnici,2024,,,,True
+A000279,0822 Radio- en televisietechnici,2025,,,,True
+A000280,09 Agrarische beroepen,2014,7.1,5.0,9.9,False
+A000280,09 Agrarische beroepen,2015,4.4,3.0,6.4,False
+A000280,09 Agrarische beroepen,2016,5.6,3.9,8.0,False
+A000280,09 Agrarische beroepen,2017,5.7,3.9,8.2,False
+A000280,09 Agrarische beroepen,2018,5.4,3.9,7.5,False
+A000280,09 Agrarische beroepen,2019,5.3,3.8,7.3,False
+A000280,09 Agrarische beroepen,2020,5.0,3.5,7.1,False
+A000280,09 Agrarische beroepen,2021,4.2,2.7,6.3,False
+A000280,09 Agrarische beroepen,2022,5.1,3.6,7.3,False
+A000280,09 Agrarische beroepen,2023,5.8,4.1,8.1,False
+A000280,09 Agrarische beroepen,2024,5.6,3.9,8.0,False
+A000280,09 Agrarische beroepen,2025,4.5,3.0,6.8,False
+A000281,"091 Tuinders, akkerbouwers en veetelers",2014,7.3,5.0,10.6,False
+A000281,"091 Tuinders, akkerbouwers en veetelers",2015,5.1,3.4,7.5,False
+A000281,"091 Tuinders, akkerbouwers en veetelers",2016,6.5,4.4,9.4,False
+A000281,"091 Tuinders, akkerbouwers en veetelers",2017,5.7,3.7,8.6,False
+A000281,"091 Tuinders, akkerbouwers en veetelers",2018,5.6,4.0,8.0,False
+A000281,"091 Tuinders, akkerbouwers en veetelers",2019,5.0,3.4,7.3,False
+A000281,"091 Tuinders, akkerbouwers en veetelers",2020,4.8,3.2,7.1,False
+A000281,"091 Tuinders, akkerbouwers en veetelers",2021,4.2,2.7,6.5,False
+A000281,"091 Tuinders, akkerbouwers en veetelers",2022,4.9,3.3,7.3,False
+A000281,"091 Tuinders, akkerbouwers en veetelers",2023,6.3,4.4,8.9,False
+A000281,"091 Tuinders, akkerbouwers en veetelers",2024,5.9,4.0,8.6,False
+A000281,"091 Tuinders, akkerbouwers en veetelers",2025,4.5,2.9,7.0,False
+A000282,0911 Land- en bosbouwers,2014,,,,True
+A000282,0911 Land- en bosbouwers,2015,,,,True
+A000282,0911 Land- en bosbouwers,2016,,,,True
+A000282,0911 Land- en bosbouwers,2017,,,,True
+A000282,0911 Land- en bosbouwers,2018,,,,True
+A000282,0911 Land- en bosbouwers,2019,,,,True
+A000282,0911 Land- en bosbouwers,2020,,,,True
+A000282,0911 Land- en bosbouwers,2021,,,,True
+A000282,0911 Land- en bosbouwers,2022,,,,True
+A000282,0911 Land- en bosbouwers,2023,,,,True
+A000282,0911 Land- en bosbouwers,2024,,,,True
+A000282,0911 Land- en bosbouwers,2025,,,,True
+A000283,"0912 Hoveniers, tuinders en kwekers",2014,6.9,4.4,10.7,False
+A000283,"0912 Hoveniers, tuinders en kwekers",2015,4.3,2.7,7.0,False
+A000283,"0912 Hoveniers, tuinders en kwekers",2016,5.3,3.3,8.5,False
+A000283,"0912 Hoveniers, tuinders en kwekers",2017,6.3,3.9,9.9,False
+A000283,"0912 Hoveniers, tuinders en kwekers",2018,5.3,3.4,8.0,False
+A000283,"0912 Hoveniers, tuinders en kwekers",2019,6.0,3.9,9.0,False
+A000283,"0912 Hoveniers, tuinders en kwekers",2020,4.2,2.6,6.8,False
+A000283,"0912 Hoveniers, tuinders en kwekers",2021,3.8,2.2,6.5,False
+A000283,"0912 Hoveniers, tuinders en kwekers",2022,5.1,3.3,8.0,False
+A000283,"0912 Hoveniers, tuinders en kwekers",2023,7.4,5.1,10.7,False
+A000283,"0912 Hoveniers, tuinders en kwekers",2024,5.3,3.3,8.5,False
+A000283,"0912 Hoveniers, tuinders en kwekers",2025,5.2,3.2,8.4,False
+A000284,0913 Veetelers,2014,,,,True
+A000284,0913 Veetelers,2015,,,,True
+A000284,0913 Veetelers,2016,,,,True
+A000284,0913 Veetelers,2017,,,,True
+A000284,0913 Veetelers,2018,,,,True
+A000284,0913 Veetelers,2019,,,,True
+A000284,0913 Veetelers,2020,,,,True
+A000284,0913 Veetelers,2021,,,,True
+A000284,0913 Veetelers,2022,,,,True
+A000284,0913 Veetelers,2023,,,,True
+A000284,0913 Veetelers,2024,,,,True
+A000284,0913 Veetelers,2025,,,,True
+A000285,092 Hulpkrachten landbouw,2014,6.3,3.0,12.9,False
+A000285,092 Hulpkrachten landbouw,2015,1.7,0.4,6.9,False
+A000285,092 Hulpkrachten landbouw,2016,2.8,1.0,7.5,False
+A000285,092 Hulpkrachten landbouw,2017,,,,True
+A000285,092 Hulpkrachten landbouw,2018,4.6,1.9,10.6,False
+A000285,092 Hulpkrachten landbouw,2019,6.3,3.4,11.6,False
+A000285,092 Hulpkrachten landbouw,2020,5.6,2.6,11.8,False
+A000285,092 Hulpkrachten landbouw,2021,,,,True
+A000285,092 Hulpkrachten landbouw,2022,,,,True
+A000285,092 Hulpkrachten landbouw,2023,3.6,1.1,10.7,False
+A000285,092 Hulpkrachten landbouw,2024,,,,True
+A000285,092 Hulpkrachten landbouw,2025,,,,True
+A000287,10 Zorg en welzijn beroepen,2014,4.9,4.3,5.6,False
+A000287,10 Zorg en welzijn beroepen,2015,3.9,3.4,4.4,False
+A000287,10 Zorg en welzijn beroepen,2016,4.3,3.8,4.9,False
+A000287,10 Zorg en welzijn beroepen,2017,4.3,3.8,4.9,False
+A000287,10 Zorg en welzijn beroepen,2018,4.9,4.4,5.4,False
+A000287,10 Zorg en welzijn beroepen,2019,4.2,3.7,4.7,False
+A000287,10 Zorg en welzijn beroepen,2020,3.5,3.1,4.0,False
+A000287,10 Zorg en welzijn beroepen,2021,3.5,3.1,4.0,False
+A000287,10 Zorg en welzijn beroepen,2022,3.3,2.9,3.8,False
+A000287,10 Zorg en welzijn beroepen,2023,3.4,3.0,3.8,False
+A000287,10 Zorg en welzijn beroepen,2024,3.3,2.9,3.7,False
+A000287,10 Zorg en welzijn beroepen,2025,3.1,2.7,3.6,False
+A000288,"101 Artsen, therapeuten en gespeciali...",2014,4.5,3.4,6.0,False
+A000288,"101 Artsen, therapeuten en gespeciali...",2015,3.6,2.7,4.8,False
+A000288,"101 Artsen, therapeuten en gespeciali...",2016,3.5,2.7,4.7,False
+A000288,"101 Artsen, therapeuten en gespeciali...",2017,3.9,3.0,5.1,False
+A000288,"101 Artsen, therapeuten en gespeciali...",2018,3.9,3.0,4.9,False
+A000288,"101 Artsen, therapeuten en gespeciali...",2019,3.2,2.5,4.1,False
+A000288,"101 Artsen, therapeuten en gespeciali...",2020,3.9,3.1,5.0,False
+A000288,"101 Artsen, therapeuten en gespeciali...",2021,2.8,2.1,3.8,False
+A000288,"101 Artsen, therapeuten en gespeciali...",2022,2.8,2.1,3.7,False
+A000288,"101 Artsen, therapeuten en gespeciali...",2023,2.7,2.1,3.5,False
+A000288,"101 Artsen, therapeuten en gespeciali...",2024,2.6,2.0,3.4,False
+A000288,"101 Artsen, therapeuten en gespeciali...",2025,2.7,2.0,3.6,False
+A000289,1011 Artsen,2014,3.1,1.6,5.9,False
+A000289,1011 Artsen,2015,4.4,2.8,6.9,False
+A000289,1011 Artsen,2016,2.6,1.4,4.7,False
+A000289,1011 Artsen,2017,4.6,2.9,7.2,False
+A000289,1011 Artsen,2018,5.1,3.4,7.5,False
+A000289,1011 Artsen,2019,2.5,1.5,4.2,False
+A000289,1011 Artsen,2020,3.2,2.0,5.1,False
+A000289,1011 Artsen,2021,2.6,1.4,4.6,False
+A000289,1011 Artsen,2022,3.4,2.2,5.4,False
+A000289,1011 Artsen,2023,2.2,1.3,3.6,False
+A000289,1011 Artsen,2024,2.1,1.2,3.6,False
+A000289,1011 Artsen,2025,3.1,1.9,5.1,False
+A000290,1012 Gespecialiseerd verpleegkundigen,2014,7.0,5.0,9.6,False
+A000290,1012 Gespecialiseerd verpleegkundigen,2015,4.1,2.8,5.9,False
+A000290,1012 Gespecialiseerd verpleegkundigen,2016,4.5,3.2,6.3,False
+A000290,1012 Gespecialiseerd verpleegkundigen,2017,4.5,3.2,6.4,False
+A000290,1012 Gespecialiseerd verpleegkundigen,2018,4.7,3.5,6.4,False
+A000290,1012 Gespecialiseerd verpleegkundigen,2019,4.5,3.3,6.1,False
+A000290,1012 Gespecialiseerd verpleegkundigen,2020,5.5,4.0,7.4,False
+A000290,1012 Gespecialiseerd verpleegkundigen,2021,3.5,2.3,5.1,False
+A000290,1012 Gespecialiseerd verpleegkundigen,2022,3.5,2.4,4.9,False
+A000290,1012 Gespecialiseerd verpleegkundigen,2023,3.5,2.5,4.9,False
+A000290,1012 Gespecialiseerd verpleegkundigen,2024,3.5,2.4,4.9,False
+A000290,1012 Gespecialiseerd verpleegkundigen,2025,3.1,2.1,4.5,False
+A000291,1013 Fysiotherapeuten,2014,0.5,0.1,3.5,False
+A000291,1013 Fysiotherapeuten,2015,1.4,0.6,3.5,False
+A000291,1013 Fysiotherapeuten,2016,2.4,1.1,5.0,False
+A000291,1013 Fysiotherapeuten,2017,1.6,0.6,3.8,False
+A000291,1013 Fysiotherapeuten,2018,0.5,0.2,1.6,False
+A000291,1013 Fysiotherapeuten,2019,1.3,0.6,3.0,False
+A000291,1013 Fysiotherapeuten,2020,1.5,0.7,3.3,False
+A000291,1013 Fysiotherapeuten,2021,1.8,0.8,4.2,False
+A000291,1013 Fysiotherapeuten,2022,0.7,0.2,2.3,False
+A000291,1013 Fysiotherapeuten,2023,1.6,0.7,3.6,False
+A000291,1013 Fysiotherapeuten,2024,1.4,0.6,3.1,False
+A000291,1013 Fysiotherapeuten,2025,1.4,0.6,3.2,False
+A000292,102 Specialisten op maatschappelijk g...,2014,3.1,1.8,5.3,False
+A000292,102 Specialisten op maatschappelijk g...,2015,2.5,1.5,4.1,False
+A000292,102 Specialisten op maatschappelijk g...,2016,2.7,1.6,4.4,False
+A000292,102 Specialisten op maatschappelijk g...,2017,2.8,1.8,4.5,False
+A000292,102 Specialisten op maatschappelijk g...,2018,3.4,2.3,4.9,False
+A000292,102 Specialisten op maatschappelijk g...,2019,2.8,1.9,4.2,False
+A000292,102 Specialisten op maatschappelijk g...,2020,2.2,1.5,3.4,False
+A000292,102 Specialisten op maatschappelijk g...,2021,1.6,0.9,2.7,False
+A000292,102 Specialisten op maatschappelijk g...,2022,1.2,0.6,2.3,False
+A000292,102 Specialisten op maatschappelijk g...,2023,2.4,1.6,3.6,False
+A000292,102 Specialisten op maatschappelijk g...,2024,2.4,1.6,3.5,False
+A000292,102 Specialisten op maatschappelijk g...,2025,1.8,1.1,2.8,False
+A000293,1021 Maatschappelijk werkers,2014,3.8,2.0,7.1,False
+A000293,1021 Maatschappelijk werkers,2015,2.7,1.5,5.0,False
+A000293,1021 Maatschappelijk werkers,2016,3.4,1.9,6.0,False
+A000293,1021 Maatschappelijk werkers,2017,2.2,1.0,4.6,False
+A000293,1021 Maatschappelijk werkers,2018,4.6,2.9,7.2,False
+A000293,1021 Maatschappelijk werkers,2019,3.8,2.4,6.1,False
+A000293,1021 Maatschappelijk werkers,2020,2.3,1.3,4.0,False
+A000293,1021 Maatschappelijk werkers,2021,1.7,0.9,3.3,False
+A000293,1021 Maatschappelijk werkers,2022,1.5,0.6,3.5,False
+A000293,1021 Maatschappelijk werkers,2023,2.8,1.7,4.5,False
+A000293,1021 Maatschappelijk werkers,2024,2.9,1.8,4.6,False
+A000293,1021 Maatschappelijk werkers,2025,2.4,1.4,4.1,False
+A000294,1022 Psychologen en sociologen,2014,2.1,0.8,5.5,False
+A000294,1022 Psychologen en sociologen,2015,2.2,0.9,5.2,False
+A000294,1022 Psychologen en sociologen,2016,1.7,0.6,4.8,False
+A000294,1022 Psychologen en sociologen,2017,3.7,2.0,6.6,False
+A000294,1022 Psychologen en sociologen,2018,1.9,0.9,3.8,False
+A000294,1022 Psychologen en sociologen,2019,1.5,0.7,3.3,False
+A000294,1022 Psychologen en sociologen,2020,2.2,1.2,4.0,False
+A000294,1022 Psychologen en sociologen,2021,1.3,0.5,3.5,False
+A000294,1022 Psychologen en sociologen,2022,0.7,0.3,1.9,False
+A000294,1022 Psychologen en sociologen,2023,1.9,0.9,3.9,False
+A000294,1022 Psychologen en sociologen,2024,1.7,0.9,3.3,False
+A000294,1022 Psychologen en sociologen,2025,1.0,0.4,2.5,False
+A000295,103 Vakspecialisten gezondheidszorg,2014,3.7,2.7,5.1,False
+A000295,103 Vakspecialisten gezondheidszorg,2015,3.1,2.2,4.2,False
+A000295,103 Vakspecialisten gezondheidszorg,2016,3.8,2.8,5.1,False
+A000295,103 Vakspecialisten gezondheidszorg,2017,4.0,3.1,5.2,False
+A000295,103 Vakspecialisten gezondheidszorg,2018,4.0,3.2,5.0,False
+A000295,103 Vakspecialisten gezondheidszorg,2019,2.9,2.2,3.9,False
+A000295,103 Vakspecialisten gezondheidszorg,2020,2.9,2.1,3.9,False
+A000295,103 Vakspecialisten gezondheidszorg,2021,3.0,2.1,4.1,False
+A000295,103 Vakspecialisten gezondheidszorg,2022,2.7,1.9,3.7,False
+A000295,103 Vakspecialisten gezondheidszorg,2023,3.4,2.5,4.4,False
+A000295,103 Vakspecialisten gezondheidszorg,2024,3.0,2.2,4.1,False
+A000295,103 Vakspecialisten gezondheidszorg,2025,2.0,1.4,2.9,False
+A000296,1031 Laboranten,2014,4.4,1.5,12.3,False
+A000296,1031 Laboranten,2015,2.1,0.7,6.5,False
+A000296,1031 Laboranten,2016,1.0,0.1,6.9,False
+A000296,1031 Laboranten,2017,1.6,0.4,6.2,False
+A000296,1031 Laboranten,2018,2.4,0.9,6.5,False
+A000296,1031 Laboranten,2019,1.3,0.3,5.4,False
+A000296,1031 Laboranten,2020,4.5,2.0,9.6,False
+A000296,1031 Laboranten,2021,3.2,1.0,9.8,False
+A000296,1031 Laboranten,2022,3.7,1.4,9.3,False
+A000296,1031 Laboranten,2023,3.6,1.3,9.8,False
+A000296,1031 Laboranten,2024,1.7,0.4,6.6,False
+A000296,1031 Laboranten,2025,1.9,0.4,8.3,False
+A000297,1032 Apothekersassistenten,2014,3.7,1.6,8.1,False
+A000297,1032 Apothekersassistenten,2015,0.8,0.2,3.3,False
+A000297,1032 Apothekersassistenten,2016,1.1,0.3,4.4,False
+A000297,1032 Apothekersassistenten,2017,0.4,0.1,3.0,False
+A000297,1032 Apothekersassistenten,2018,1.4,0.4,4.5,False
+A000297,1032 Apothekersassistenten,2019,1.0,0.2,4.0,False
+A000297,1032 Apothekersassistenten,2020,2.5,0.9,6.6,False
+A000297,1032 Apothekersassistenten,2021,1.6,0.4,6.3,False
+A000297,1032 Apothekersassistenten,2022,1.2,0.3,4.6,False
+A000297,1032 Apothekersassistenten,2023,1.7,0.5,5.1,False
+A000297,1032 Apothekersassistenten,2024,1.7,0.6,4.5,False
+A000297,1032 Apothekersassistenten,2025,2.7,0.9,7.6,False
+A000298,1033 Verpleegkundigen (mbo),2014,4.5,2.6,7.6,False
+A000298,1033 Verpleegkundigen (mbo),2015,5.1,3.3,7.8,False
+A000298,1033 Verpleegkundigen (mbo),2016,7.7,5.3,11.0,False
+A000298,1033 Verpleegkundigen (mbo),2017,6.1,4.2,8.8,False
+A000298,1033 Verpleegkundigen (mbo),2018,6.2,4.4,8.6,False
+A000298,1033 Verpleegkundigen (mbo),2019,5.2,3.6,7.5,False
+A000298,1033 Verpleegkundigen (mbo),2020,2.7,1.6,4.7,False
+A000298,1033 Verpleegkundigen (mbo),2021,3.8,2.2,6.6,False
+A000298,1033 Verpleegkundigen (mbo),2022,3.5,2.1,5.8,False
+A000298,1033 Verpleegkundigen (mbo),2023,4.6,3.0,6.9,False
+A000298,1033 Verpleegkundigen (mbo),2024,3.9,2.4,6.4,False
+A000298,1033 Verpleegkundigen (mbo),2025,2.5,1.3,4.8,False
+A000299,1034 Medisch praktijkassistenten,2014,2.2,1.0,5.0,False
+A000299,1034 Medisch praktijkassistenten,2015,3.1,1.7,5.4,False
+A000299,1034 Medisch praktijkassistenten,2016,3.0,1.6,5.5,False
+A000299,1034 Medisch praktijkassistenten,2017,3.7,2.3,6.0,False
+A000299,1034 Medisch praktijkassistenten,2018,3.2,2.0,5.1,False
+A000299,1034 Medisch praktijkassistenten,2019,2.3,1.3,4.2,False
+A000299,1034 Medisch praktijkassistenten,2020,2.7,1.5,4.8,False
+A000299,1034 Medisch praktijkassistenten,2021,2.6,1.4,4.6,False
+A000299,1034 Medisch praktijkassistenten,2022,1.9,1.0,3.7,False
+A000299,1034 Medisch praktijkassistenten,2023,3.4,2.1,5.5,False
+A000299,1034 Medisch praktijkassistenten,2024,3.1,1.8,5.2,False
+A000299,1034 Medisch praktijkassistenten,2025,2.2,1.2,4.1,False
+A000300,1035 Medisch vakspecialisten,2014,4.1,2.1,7.8,False
+A000300,1035 Medisch vakspecialisten,2015,1.4,0.5,3.8,False
+A000300,1035 Medisch vakspecialisten,2016,1.4,0.5,3.8,False
+A000300,1035 Medisch vakspecialisten,2017,4.3,2.4,7.8,False
+A000300,1035 Medisch vakspecialisten,2018,3.8,2.2,6.5,False
+A000300,1035 Medisch vakspecialisten,2019,1.4,0.6,3.4,False
+A000300,1035 Medisch vakspecialisten,2020,2.8,1.4,5.7,False
+A000300,1035 Medisch vakspecialisten,2021,2.9,1.5,5.5,False
+A000300,1035 Medisch vakspecialisten,2022,2.8,1.4,5.4,False
+A000300,1035 Medisch vakspecialisten,2023,2.3,1.1,4.7,False
+A000300,1035 Medisch vakspecialisten,2024,3.1,1.6,6.0,False
+A000300,1035 Medisch vakspecialisten,2025,0.9,0.3,2.4,False
+A000301,"104 Sociaal werkers, groeps- en woonb...",2014,7.5,5.8,9.6,False
+A000301,"104 Sociaal werkers, groeps- en woonb...",2015,6.2,4.8,7.8,False
+A000301,"104 Sociaal werkers, groeps- en woonb...",2016,7.1,5.7,8.7,False
+A000301,"104 Sociaal werkers, groeps- en woonb...",2017,5.9,4.7,7.5,False
+A000301,"104 Sociaal werkers, groeps- en woonb...",2018,6.9,5.7,8.3,False
+A000301,"104 Sociaal werkers, groeps- en woonb...",2019,6.5,5.3,7.9,False
+A000301,"104 Sociaal werkers, groeps- en woonb...",2020,5.1,4.0,6.4,False
+A000301,"104 Sociaal werkers, groeps- en woonb...",2021,5.2,4.0,6.6,False
+A000301,"104 Sociaal werkers, groeps- en woonb...",2022,5.3,4.2,6.7,False
+A000301,"104 Sociaal werkers, groeps- en woonb...",2023,4.5,3.5,5.7,False
+A000301,"104 Sociaal werkers, groeps- en woonb...",2024,4.7,3.7,6.0,False
+A000301,"104 Sociaal werkers, groeps- en woonb...",2025,5.2,4.2,6.6,False
+A000302,"1041 Sociaal werkers, groeps- en woon.",2014,7.5,5.8,9.6,False
+A000302,"1041 Sociaal werkers, groeps- en woon.",2015,6.2,4.8,7.8,False
+A000302,"1041 Sociaal werkers, groeps- en woon.",2016,7.1,5.7,8.7,False
+A000302,"1041 Sociaal werkers, groeps- en woon.",2017,5.9,4.7,7.5,False
+A000302,"1041 Sociaal werkers, groeps- en woon.",2018,6.9,5.7,8.3,False
+A000302,"1041 Sociaal werkers, groeps- en woon.",2019,6.5,5.3,7.9,False
+A000302,"1041 Sociaal werkers, groeps- en woon.",2020,5.1,4.0,6.4,False
+A000302,"1041 Sociaal werkers, groeps- en woon.",2021,5.2,4.0,6.6,False
+A000302,"1041 Sociaal werkers, groeps- en woon.",2022,5.3,4.2,6.7,False
+A000302,"1041 Sociaal werkers, groeps- en woon.",2023,4.5,3.5,5.7,False
+A000302,"1041 Sociaal werkers, groeps- en woon.",2024,4.7,3.7,6.0,False
+A000302,"1041 Sociaal werkers, groeps- en woon.",2025,5.2,4.2,6.6,False
+A000303,105 Verzorgenden,2014,5.1,3.9,6.7,False
+A000303,105 Verzorgenden,2015,3.7,2.8,5.0,False
+A000303,105 Verzorgenden,2016,4.0,3.0,5.3,False
+A000303,105 Verzorgenden,2017,4.5,3.5,5.9,False
+A000303,105 Verzorgenden,2018,5.8,4.7,7.0,False
+A000303,105 Verzorgenden,2019,5.1,4.1,6.4,False
+A000303,105 Verzorgenden,2020,2.9,2.2,3.9,False
+A000303,105 Verzorgenden,2021,4.3,3.4,5.6,False
+A000303,105 Verzorgenden,2022,4.0,3.1,5.3,False
+A000303,105 Verzorgenden,2023,3.7,2.8,4.7,False
+A000303,105 Verzorgenden,2024,3.6,2.8,4.7,False
+A000303,105 Verzorgenden,2025,3.5,2.6,4.7,False
+A000304,1051 Verzorgenden,2014,5.1,3.9,6.7,False
+A000304,1051 Verzorgenden,2015,3.7,2.8,5.0,False
+A000304,1051 Verzorgenden,2016,4.0,3.0,5.3,False
+A000304,1051 Verzorgenden,2017,4.5,3.5,5.9,False
+A000304,1051 Verzorgenden,2018,5.8,4.7,7.0,False
+A000304,1051 Verzorgenden,2019,5.1,4.1,6.4,False
+A000304,1051 Verzorgenden,2020,2.9,2.2,3.9,False
+A000304,1051 Verzorgenden,2021,4.3,3.4,5.6,False
+A000304,1051 Verzorgenden,2022,4.0,3.1,5.3,False
+A000304,1051 Verzorgenden,2023,3.7,2.8,4.7,False
+A000304,1051 Verzorgenden,2024,3.6,2.8,4.7,False
+A000304,1051 Verzorgenden,2025,3.5,2.6,4.7,False
+A000305,11 Dienstverlenende beroepen,2014,5.4,4.5,6.3,False
+A000305,11 Dienstverlenende beroepen,2015,4.9,4.2,5.8,False
+A000305,11 Dienstverlenende beroepen,2016,5.4,4.7,6.3,False
+A000305,11 Dienstverlenende beroepen,2017,5.6,4.8,6.5,False
+A000305,11 Dienstverlenende beroepen,2018,4.6,4.0,5.2,False
+A000305,11 Dienstverlenende beroepen,2019,5.4,4.8,6.2,False
+A000305,11 Dienstverlenende beroepen,2020,4.1,3.4,4.8,False
+A000305,11 Dienstverlenende beroepen,2021,4.1,3.3,5.0,False
+A000305,11 Dienstverlenende beroepen,2022,3.7,3.1,4.3,False
+A000305,11 Dienstverlenende beroepen,2023,4.4,3.8,5.1,False
+A000305,11 Dienstverlenende beroepen,2024,4.0,3.4,4.6,False
+A000305,11 Dienstverlenende beroepen,2025,4.2,3.6,4.9,False
+A000306,111 Medewerkers persoonlijke dienstve...,2014,6.9,5.6,8.4,False
+A000306,111 Medewerkers persoonlijke dienstve...,2015,5.7,4.7,6.8,False
+A000306,111 Medewerkers persoonlijke dienstve...,2016,6.3,5.3,7.6,False
+A000306,111 Medewerkers persoonlijke dienstve...,2017,7.5,6.3,9.0,False
+A000306,111 Medewerkers persoonlijke dienstve...,2018,5.5,4.6,6.4,False
+A000306,111 Medewerkers persoonlijke dienstve...,2019,5.8,5.0,6.9,False
+A000306,111 Medewerkers persoonlijke dienstve...,2020,4.4,3.6,5.4,False
+A000306,111 Medewerkers persoonlijke dienstve...,2021,4.0,3.1,5.2,False
+A000306,111 Medewerkers persoonlijke dienstve...,2022,4.4,3.6,5.4,False
+A000306,111 Medewerkers persoonlijke dienstve...,2023,5.0,4.2,6.0,False
+A000306,111 Medewerkers persoonlijke dienstve...,2024,4.8,4.1,5.8,False
+A000306,111 Medewerkers persoonlijke dienstve...,2025,4.4,3.7,5.3,False
+A000307,1111 Reisbegeleiders,2014,13.5,8.2,21.5,False
+A000307,1111 Reisbegeleiders,2015,5.9,2.9,11.8,False
+A000307,1111 Reisbegeleiders,2016,2.6,1.0,6.9,False
+A000307,1111 Reisbegeleiders,2017,12.1,7.2,19.7,False
+A000307,1111 Reisbegeleiders,2018,10.5,6.5,16.7,False
+A000307,1111 Reisbegeleiders,2019,8.7,5.4,13.7,False
+A000307,1111 Reisbegeleiders,2020,3.8,1.7,8.3,False
+A000307,1111 Reisbegeleiders,2021,,,,True
+A000307,1111 Reisbegeleiders,2022,7.0,3.5,13.4,False
+A000307,1111 Reisbegeleiders,2023,11.1,6.7,18.0,False
+A000307,1111 Reisbegeleiders,2024,5.7,2.9,10.8,False
+A000307,1111 Reisbegeleiders,2025,4.4,1.8,10.3,False
+A000308,1112 Koks,2014,14.2,9.4,20.8,False
+A000308,1112 Koks,2015,10.4,7.3,14.7,False
+A000308,1112 Koks,2016,10.3,6.9,15.2,False
+A000308,1112 Koks,2017,15.6,11.4,21.1,False
+A000308,1112 Koks,2018,10.1,7.4,13.7,False
+A000308,1112 Koks,2019,14.1,10.6,18.6,False
+A000308,1112 Koks,2020,8.3,5.9,11.7,False
+A000308,1112 Koks,2021,8.5,5.4,13.0,False
+A000308,1112 Koks,2022,7.0,4.8,10.0,False
+A000308,1112 Koks,2023,8.3,5.7,11.8,False
+A000308,1112 Koks,2024,9.4,6.9,12.8,False
+A000308,1112 Koks,2025,8.2,5.7,11.6,False
+A000309,1113 Kelners en barpersoneel,2014,4.9,3.6,6.7,False
+A000309,1113 Kelners en barpersoneel,2015,5.2,4.0,6.8,False
+A000309,1113 Kelners en barpersoneel,2016,5.7,4.4,7.4,False
+A000309,1113 Kelners en barpersoneel,2017,5.9,4.5,7.8,False
+A000309,1113 Kelners en barpersoneel,2018,4.7,3.7,5.9,False
+A000309,1113 Kelners en barpersoneel,2019,4.4,3.4,5.6,False
+A000309,1113 Kelners en barpersoneel,2020,3.3,2.3,4.6,False
+A000309,1113 Kelners en barpersoneel,2021,2.5,1.5,4.0,False
+A000309,1113 Kelners en barpersoneel,2022,3.7,2.7,5.0,False
+A000309,1113 Kelners en barpersoneel,2023,3.3,2.4,4.4,False
+A000309,1113 Kelners en barpersoneel,2024,4.1,3.1,5.3,False
+A000309,1113 Kelners en barpersoneel,2025,3.2,2.4,4.3,False
+A000310,1114 Kappers en schoonheidsspecialisten,2014,2.5,0.8,7.7,False
+A000310,1114 Kappers en schoonheidsspecialisten,2015,0.5,0.1,3.6,False
+A000310,1114 Kappers en schoonheidsspecialisten,2016,3.2,1.4,7.0,False
+A000310,1114 Kappers en schoonheidsspecialisten,2017,0.9,0.1,5.9,False
+A000310,1114 Kappers en schoonheidsspecialisten,2018,0.8,0.1,5.3,False
+A000310,1114 Kappers en schoonheidsspecialisten,2019,2.4,0.9,6.3,False
+A000310,1114 Kappers en schoonheidsspecialisten,2020,1.9,0.4,8.1,False
+A000310,1114 Kappers en schoonheidsspecialisten,2021,0.6,0.1,3.9,False
+A000310,1114 Kappers en schoonheidsspecialisten,2022,1.4,0.4,5.6,False
+A000310,1114 Kappers en schoonheidsspecialisten,2023,3.7,1.4,9.8,False
+A000310,1114 Kappers en schoonheidsspecialisten,2024,2.7,0.9,8.1,False
+A000310,1114 Kappers en schoonheidsspecialisten,2025,0.8,0.1,5.6,False
+A000311,1115 Conciërges en teamleiders schoon.,2014,4.8,2.6,8.4,False
+A000311,1115 Conciërges en teamleiders schoon.,2015,5.9,3.4,10.0,False
+A000311,1115 Conciërges en teamleiders schoon.,2016,4.8,2.4,9.3,False
+A000311,1115 Conciërges en teamleiders schoon.,2017,5.3,2.7,9.8,False
+A000311,1115 Conciërges en teamleiders schoon.,2018,4.3,2.6,6.9,False
+A000311,1115 Conciërges en teamleiders schoon.,2019,2.4,1.2,4.7,False
+A000311,1115 Conciërges en teamleiders schoon.,2020,4.1,2.4,7.0,False
+A000311,1115 Conciërges en teamleiders schoon.,2021,3.9,2.0,7.4,False
+A000311,1115 Conciërges en teamleiders schoon.,2022,5.0,3.0,8.3,False
+A000311,1115 Conciërges en teamleiders schoon.,2023,4.9,2.9,8.1,False
+A000311,1115 Conciërges en teamleiders schoon.,2024,3.1,1.7,5.5,False
+A000311,1115 Conciërges en teamleiders schoon.,2025,5.0,3.0,8.1,False
+A000312,1116 Verleners van overige persoonlij.,2014,,,,True
+A000312,1116 Verleners van overige persoonlij.,2015,4.7,2.2,10.0,False
+A000312,1116 Verleners van overige persoonlij.,2016,13.2,7.4,22.3,False
+A000312,1116 Verleners van overige persoonlij.,2017,,,,True
+A000312,1116 Verleners van overige persoonlij.,2018,4.1,1.5,10.7,False
+A000312,1116 Verleners van overige persoonlij.,2019,6.3,2.9,12.8,False
+A000312,1116 Verleners van overige persoonlij.,2020,6.5,3.4,12.0,False
+A000312,1116 Verleners van overige persoonlij.,2021,6.5,3.1,13.3,False
+A000312,1116 Verleners van overige persoonlij.,2022,2.5,0.8,7.4,False
+A000312,1116 Verleners van overige persoonlij.,2023,7.6,4.1,13.8,False
+A000312,1116 Verleners van overige persoonlij.,2024,4.8,2.3,9.9,False
+A000312,1116 Verleners van overige persoonlij.,2025,9.3,5.3,15.9,False
+A000313,112 Schoonmakers en keukenhulpen,2014,3.4,2.5,4.8,False
+A000313,112 Schoonmakers en keukenhulpen,2015,4.0,3.0,5.2,False
+A000313,112 Schoonmakers en keukenhulpen,2016,4.3,3.3,5.6,False
+A000313,112 Schoonmakers en keukenhulpen,2017,3.1,2.3,4.1,False
+A000313,112 Schoonmakers en keukenhulpen,2018,3.3,2.6,4.3,False
+A000313,112 Schoonmakers en keukenhulpen,2019,4.9,3.9,6.1,False
+A000313,112 Schoonmakers en keukenhulpen,2020,3.6,2.8,4.7,False
+A000313,112 Schoonmakers en keukenhulpen,2021,4.1,3.0,5.6,False
+A000313,112 Schoonmakers en keukenhulpen,2022,2.7,2.0,3.6,False
+A000313,112 Schoonmakers en keukenhulpen,2023,3.6,2.8,4.6,False
+A000313,112 Schoonmakers en keukenhulpen,2024,2.7,2.0,3.6,False
+A000313,112 Schoonmakers en keukenhulpen,2025,3.8,2.9,5.0,False
+A000314,1121 Schoonmakers,2014,2.5,1.6,3.9,False
+A000314,1121 Schoonmakers,2015,3.4,2.4,4.8,False
+A000314,1121 Schoonmakers,2016,3.8,2.8,5.3,False
+A000314,1121 Schoonmakers,2017,1.6,1.0,2.6,False
+A000314,1121 Schoonmakers,2018,2.3,1.6,3.2,False
+A000314,1121 Schoonmakers,2019,4.1,3.0,5.4,False
+A000314,1121 Schoonmakers,2020,3.1,2.2,4.2,False
+A000314,1121 Schoonmakers,2021,2.9,1.9,4.5,False
+A000314,1121 Schoonmakers,2022,2.0,1.3,2.9,False
+A000314,1121 Schoonmakers,2023,2.4,1.7,3.5,False
+A000314,1121 Schoonmakers,2024,2.1,1.4,3.1,False
+A000314,1121 Schoonmakers,2025,3.0,2.1,4.3,False
+A000315,1122 Keukenhulpen,2014,6.8,4.2,10.7,False
+A000315,1122 Keukenhulpen,2015,5.9,3.8,9.1,False
+A000315,1122 Keukenhulpen,2016,5.6,3.4,8.9,False
+A000315,1122 Keukenhulpen,2017,7.6,5.2,10.9,False
+A000315,1122 Keukenhulpen,2018,6.5,4.4,9.4,False
+A000315,1122 Keukenhulpen,2019,7.4,5.2,10.5,False
+A000315,1122 Keukenhulpen,2020,5.6,3.6,8.6,False
+A000315,1122 Keukenhulpen,2021,8.4,5.4,13.1,False
+A000315,1122 Keukenhulpen,2022,5.1,3.3,7.9,False
+A000315,1122 Keukenhulpen,2023,7.1,4.9,10.1,False
+A000315,1122 Keukenhulpen,2024,4.4,2.8,6.9,False
+A000315,1122 Keukenhulpen,2025,6.3,4.2,9.2,False
+A000316,12 Transport en logistiek beroepen,2014,4.7,3.8,5.7,False
+A000316,12 Transport en logistiek beroepen,2015,4.5,3.8,5.4,False
+A000316,12 Transport en logistiek beroepen,2016,4.0,3.3,4.8,False
+A000316,12 Transport en logistiek beroepen,2017,4.9,4.1,5.8,False
+A000316,12 Transport en logistiek beroepen,2018,5.3,4.6,6.1,False
+A000316,12 Transport en logistiek beroepen,2019,5.0,4.3,5.8,False
+A000316,12 Transport en logistiek beroepen,2020,4.8,4.1,5.6,False
+A000316,12 Transport en logistiek beroepen,2021,5.1,4.3,6.0,False
+A000316,12 Transport en logistiek beroepen,2022,5.3,4.6,6.2,False
+A000316,12 Transport en logistiek beroepen,2023,5.3,4.5,6.2,False
+A000316,12 Transport en logistiek beroepen,2024,4.0,3.4,4.8,False
+A000316,12 Transport en logistiek beroepen,2025,4.7,4.0,5.6,False
+A000317,121 Bestuurders voertuigen en bediene...,2014,5.8,4.5,7.4,False
+A000317,121 Bestuurders voertuigen en bediene...,2015,5.3,4.2,6.6,False
+A000317,121 Bestuurders voertuigen en bediene...,2016,4.1,3.2,5.3,False
+A000317,121 Bestuurders voertuigen en bediene...,2017,5.0,3.9,6.4,False
+A000317,121 Bestuurders voertuigen en bediene...,2018,6.2,5.2,7.4,False
+A000317,121 Bestuurders voertuigen en bediene...,2019,6.3,5.2,7.7,False
+A000317,121 Bestuurders voertuigen en bediene...,2020,5.5,4.4,6.8,False
+A000317,121 Bestuurders voertuigen en bediene...,2021,5.0,3.9,6.3,False
+A000317,121 Bestuurders voertuigen en bediene...,2022,5.0,4.1,6.2,False
+A000317,121 Bestuurders voertuigen en bediene...,2023,6.0,4.9,7.4,False
+A000317,121 Bestuurders voertuigen en bediene...,2024,4.3,3.4,5.4,False
+A000317,121 Bestuurders voertuigen en bediene...,2025,5.4,4.4,6.7,False
+A000318,1211 Dekofficieren en piloten,2014,,,,True
+A000318,1211 Dekofficieren en piloten,2015,2.5,0.8,7.5,False
+A000318,1211 Dekofficieren en piloten,2016,0.5,0.1,3.3,False
+A000318,1211 Dekofficieren en piloten,2017,10.7,5.9,18.6,False
+A000318,1211 Dekofficieren en piloten,2018,8.0,4.4,14.2,False
+A000318,1211 Dekofficieren en piloten,2019,4.9,2.0,11.4,False
+A000318,1211 Dekofficieren en piloten,2020,1.4,0.4,5.0,False
+A000318,1211 Dekofficieren en piloten,2021,4.7,1.8,11.9,False
+A000318,1211 Dekofficieren en piloten,2022,2.1,0.6,7.1,False
+A000318,1211 Dekofficieren en piloten,2023,4.3,1.9,9.6,False
+A000318,1211 Dekofficieren en piloten,2024,7.1,3.8,12.9,False
+A000318,1211 Dekofficieren en piloten,2025,4.8,2.1,10.4,False
+A000319,"1212 Chauffeurs auto's, taxi's en bes.",2014,5.4,2.7,10.5,False
+A000319,"1212 Chauffeurs auto's, taxi's en bes.",2015,4.4,2.4,7.9,False
+A000319,"1212 Chauffeurs auto's, taxi's en bes.",2016,2.3,1.1,4.5,False
+A000319,"1212 Chauffeurs auto's, taxi's en bes.",2017,3.9,2.0,7.2,False
+A000319,"1212 Chauffeurs auto's, taxi's en bes.",2018,6.1,4.0,9.1,False
+A000319,"1212 Chauffeurs auto's, taxi's en bes.",2019,3.8,2.0,7.0,False
+A000319,"1212 Chauffeurs auto's, taxi's en bes.",2020,3.8,2.0,6.9,False
+A000319,"1212 Chauffeurs auto's, taxi's en bes.",2021,5.0,3.2,7.8,False
+A000319,"1212 Chauffeurs auto's, taxi's en bes.",2022,6.1,4.1,9.0,False
+A000319,"1212 Chauffeurs auto's, taxi's en bes.",2023,7.7,5.5,10.7,False
+A000319,"1212 Chauffeurs auto's, taxi's en bes.",2024,3.6,2.3,5.6,False
+A000319,"1212 Chauffeurs auto's, taxi's en bes.",2025,6.4,4.4,9.1,False
+A000320,1213 Buschauffeurs en trambestuurders,2014,0.0,0.0,,False
+A000320,1213 Buschauffeurs en trambestuurders,2015,3.5,1.6,7.7,False
+A000320,1213 Buschauffeurs en trambestuurders,2016,2.6,0.9,6.7,False
+A000320,1213 Buschauffeurs en trambestuurders,2017,1.3,0.3,5.0,False
+A000320,1213 Buschauffeurs en trambestuurders,2018,4.0,1.8,8.5,False
+A000320,1213 Buschauffeurs en trambestuurders,2019,5.0,2.7,9.2,False
+A000320,1213 Buschauffeurs en trambestuurders,2020,4.7,2.3,9.1,False
+A000320,1213 Buschauffeurs en trambestuurders,2021,3.2,1.2,8.4,False
+A000320,1213 Buschauffeurs en trambestuurders,2022,3.0,1.3,6.7,False
+A000320,1213 Buschauffeurs en trambestuurders,2023,4.0,1.8,8.7,False
+A000320,1213 Buschauffeurs en trambestuurders,2024,2.9,1.0,8.2,False
+A000320,1213 Buschauffeurs en trambestuurders,2025,2.6,0.9,7.0,False
+A000321,1214 Vrachtwagenchauffeurs,2014,6.7,4.6,9.5,False
+A000321,1214 Vrachtwagenchauffeurs,2015,6.3,4.6,8.6,False
+A000321,1214 Vrachtwagenchauffeurs,2016,5.7,4.0,8.1,False
+A000321,1214 Vrachtwagenchauffeurs,2017,4.1,2.7,6.2,False
+A000321,1214 Vrachtwagenchauffeurs,2018,6.3,4.8,8.2,False
+A000321,1214 Vrachtwagenchauffeurs,2019,8.0,6.1,10.4,False
+A000321,1214 Vrachtwagenchauffeurs,2020,6.0,4.4,8.3,False
+A000321,1214 Vrachtwagenchauffeurs,2021,5.3,3.6,7.6,False
+A000321,1214 Vrachtwagenchauffeurs,2022,5.6,4.1,7.5,False
+A000321,1214 Vrachtwagenchauffeurs,2023,6.6,4.8,9.1,False
+A000321,1214 Vrachtwagenchauffeurs,2024,4.9,3.5,7.0,False
+A000321,1214 Vrachtwagenchauffeurs,2025,5.7,4.1,8.1,False
+A000322,1215 Bedieners mobiele machines,2014,7.2,4.6,11.1,False
+A000322,1215 Bedieners mobiele machines,2015,5.8,3.5,9.6,False
+A000322,1215 Bedieners mobiele machines,2016,4.8,2.9,7.7,False
+A000322,1215 Bedieners mobiele machines,2017,7.5,4.7,11.6,False
+A000322,1215 Bedieners mobiele machines,2018,6.5,4.5,9.3,False
+A000322,1215 Bedieners mobiele machines,2019,6.6,4.4,9.8,False
+A000322,1215 Bedieners mobiele machines,2020,7.7,5.1,11.5,False
+A000322,1215 Bedieners mobiele machines,2021,5.4,3.2,9.0,False
+A000322,1215 Bedieners mobiele machines,2022,4.5,2.8,7.3,False
+A000322,1215 Bedieners mobiele machines,2023,4.1,2.4,6.9,False
+A000322,1215 Bedieners mobiele machines,2024,3.9,2.3,6.7,False
+A000322,1215 Bedieners mobiele machines,2025,5.1,3.1,8.2,False
+A000323,122 Hulpkrachten transport en logistiek,2014,3.6,2.6,5.0,False
+A000323,122 Hulpkrachten transport en logistiek,2015,3.9,3.0,5.0,False
+A000323,122 Hulpkrachten transport en logistiek,2016,3.8,2.9,5.1,False
+A000323,122 Hulpkrachten transport en logistiek,2017,4.8,3.7,6.2,False
+A000323,122 Hulpkrachten transport en logistiek,2018,4.4,3.5,5.5,False
+A000323,122 Hulpkrachten transport en logistiek,2019,3.9,3.0,4.9,False
+A000323,122 Hulpkrachten transport en logistiek,2020,4.2,3.4,5.3,False
+A000323,122 Hulpkrachten transport en logistiek,2021,5.1,4.0,6.5,False
+A000323,122 Hulpkrachten transport en logistiek,2022,5.6,4.6,6.9,False
+A000323,122 Hulpkrachten transport en logistiek,2023,4.6,3.6,5.8,False
+A000323,122 Hulpkrachten transport en logistiek,2024,3.7,2.9,4.8,False
+A000323,122 Hulpkrachten transport en logistiek,2025,4.1,3.1,5.2,False
+A000324,"1221 Laders, lossers en vakkenvullers",2014,3.8,2.7,5.2,False
+A000324,"1221 Laders, lossers en vakkenvullers",2015,3.5,2.6,4.7,False
+A000324,"1221 Laders, lossers en vakkenvullers",2016,3.8,2.8,5.1,False
+A000324,"1221 Laders, lossers en vakkenvullers",2017,4.3,3.2,5.7,False
+A000324,"1221 Laders, lossers en vakkenvullers",2018,3.6,2.7,4.6,False
+A000324,"1221 Laders, lossers en vakkenvullers",2019,3.1,2.3,4.2,False
+A000324,"1221 Laders, lossers en vakkenvullers",2020,3.3,2.5,4.3,False
+A000324,"1221 Laders, lossers en vakkenvullers",2021,5.0,3.9,6.4,False
+A000324,"1221 Laders, lossers en vakkenvullers",2022,5.8,4.7,7.1,False
+A000324,"1221 Laders, lossers en vakkenvullers",2023,4.4,3.4,5.6,False
+A000324,"1221 Laders, lossers en vakkenvullers",2024,3.6,2.8,4.7,False
+A000324,"1221 Laders, lossers en vakkenvullers",2025,3.6,2.7,4.8,False
+A000325,1222 Vuilnisophalers en dagbladenbezo.,2014,2.5,0.9,7.0,False
+A000325,1222 Vuilnisophalers en dagbladenbezo.,2015,6.6,3.8,11.3,False
+A000325,1222 Vuilnisophalers en dagbladenbezo.,2016,4.2,2.0,8.6,False
+A000325,1222 Vuilnisophalers en dagbladenbezo.,2017,7.7,4.6,12.6,False
+A000325,1222 Vuilnisophalers en dagbladenbezo.,2018,9.2,6.1,13.8,False
+A000325,1222 Vuilnisophalers en dagbladenbezo.,2019,7.6,5.0,11.4,False
+A000325,1222 Vuilnisophalers en dagbladenbezo.,2020,9.7,6.6,14.0,False
+A000325,1222 Vuilnisophalers en dagbladenbezo.,2021,,,,True
+A000325,1222 Vuilnisophalers en dagbladenbezo.,2022,4.1,1.7,9.3,False
+A000325,1222 Vuilnisophalers en dagbladenbezo.,2023,7.5,3.7,14.6,False
+A000325,1222 Vuilnisophalers en dagbladenbezo.,2024,4.9,2.0,11.4,False
+A000325,1222 Vuilnisophalers en dagbladenbezo.,2025,9.1,5.0,16.0,False
+A000326,13 Beroepsklasse overig,2014,2.9,1.9,4.3,False
+A000326,13 Beroepsklasse overig,2015,4.4,3.0,6.5,False
+A000326,13 Beroepsklasse overig,2016,3.9,2.4,6.1,False
+A000326,13 Beroepsklasse overig,2017,2.6,1.5,4.3,False
+A000326,13 Beroepsklasse overig,2018,6.1,4.0,9.1,False
+A000326,13 Beroepsklasse overig,2019,3.7,2.3,6.1,False
+A000326,13 Beroepsklasse overig,2020,3.4,1.9,5.8,False
+A000326,13 Beroepsklasse overig,2021,3.0,1.7,5.1,False
+A000326,13 Beroepsklasse overig,2022,4.6,2.6,7.9,False
+A000326,13 Beroepsklasse overig,2023,6.6,3.7,11.4,False
+A000326,13 Beroepsklasse overig,2024,3.7,1.8,7.2,False
+A000326,13 Beroepsklasse overig,2025,3.5,1.6,7.3,False
+A000327,131 Beroepssegment overig,2014,2.9,1.9,4.3,False
+A000327,131 Beroepssegment overig,2015,4.4,3.0,6.5,False
+A000327,131 Beroepssegment overig,2016,3.9,2.4,6.1,False
+A000327,131 Beroepssegment overig,2017,2.6,1.5,4.3,False
+A000327,131 Beroepssegment overig,2018,6.1,4.0,9.1,False
+A000327,131 Beroepssegment overig,2019,3.7,2.3,6.1,False
+A000327,131 Beroepssegment overig,2020,3.4,1.9,5.8,False
+A000327,131 Beroepssegment overig,2021,3.0,1.7,5.1,False
+A000327,131 Beroepssegment overig,2022,4.6,2.6,7.9,False
+A000327,131 Beroepssegment overig,2023,6.6,3.7,11.4,False
+A000327,131 Beroepssegment overig,2024,3.7,1.8,7.2,False
+A000327,131 Beroepssegment overig,2025,3.5,1.6,7.3,False
+A000328,1311 Beroepsgroep overig,2014,2.9,1.9,4.3,False
+A000328,1311 Beroepsgroep overig,2015,4.4,3.0,6.5,False
+A000328,1311 Beroepsgroep overig,2016,3.9,2.4,6.1,False
+A000328,1311 Beroepsgroep overig,2017,2.6,1.5,4.3,False
+A000328,1311 Beroepsgroep overig,2018,6.1,4.0,9.1,False
+A000328,1311 Beroepsgroep overig,2019,3.7,2.3,6.1,False
+A000328,1311 Beroepsgroep overig,2020,3.4,1.9,5.8,False
+A000328,1311 Beroepsgroep overig,2021,3.0,1.7,5.1,False
+A000328,1311 Beroepsgroep overig,2022,4.6,2.6,7.9,False
+A000328,1311 Beroepsgroep overig,2023,6.6,3.7,11.4,False
+A000328,1311 Beroepsgroep overig,2024,3.7,1.8,7.2,False
+A000328,1311 Beroepsgroep overig,2025,3.5,1.6,7.3,False

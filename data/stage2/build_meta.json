@@ -1,0 +1,314 @@
+{
+  "task": "B-41",
+  "generated": "2026-12-27",
+  "stage": "阶段2-B-工作事故调查测量审计",
+  "source_manifest": "stage2_cbs_cache_manifest.json",
+  "source_manifest_sha256": "36360cdc50f4812ed14e636f79c9d5377df10cbb9c50013a2eb47fab36539de7",
+  "inputs": {
+    "n_cbs_files": 42,
+    "cbs_bytes": 4120547,
+    "cbs_aggregate_sha256": "686a4cc85507727f28990d1ee94c826d287bff8e27b0b3b580f21a662939679b",
+    "stage1_aggregate_match": true,
+    "n_official_docs": 27,
+    "official_docs_bytes": 11796022,
+    "n_panels": 15,
+    "panels": {
+      "employee_annual_panel.csv": {
+        "rows": 12,
+        "cols": 34,
+        "bytes": 2242,
+        "sha256": "3a2d6e960411793376b7aff956614453b3844bd8e56216274b1568254af716fe"
+      },
+      "employee_components_panel.csv": {
+        "rows": 96,
+        "cols": 7,
+        "bytes": 5798,
+        "sha256": "a16b21126d4649dd19c127747c832f427c1806378959cfadd0a1dd422c756278"
+      },
+      "industry_annual_panel.csv": {
+        "rows": 348,
+        "cols": 9,
+        "bytes": 22248,
+        "sha256": "c07c3d2368625707e8dff8eaf229bd30feaef397a0ca4db231a17718272fb5ef"
+      },
+      "industry_2024_2025_panel.csv": {
+        "rows": 28,
+        "cols": 14,
+        "bytes": 2470,
+        "sha256": "2233c94ac4588e51437931613be0ea33cf77c91ebee3a3732ab1545e0a62fa91"
+      },
+      "occupation_levels_panel.csv": {
+        "rows": 72,
+        "cols": 7,
+        "bytes": 4202,
+        "sha256": "86163faafe5dbdc77718aa37ae367166053a285c422007b4ae95fe093ab1a1ce"
+      },
+      "occupation_detail_panel.csv": {
+        "rows": 1728,
+        "cols": 7,
+        "bytes": 108117,
+        "sha256": "ab28aa24f955b67efa36d9f08f2e539953c05b5a8bac69a5b6393292c1c051b2"
+      },
+      "demographics_panel.csv": {
+        "rows": 252,
+        "cols": 9,
+        "bytes": 16260,
+        "sha256": "37b66cfb777620a1e212fc6f7a2637626a8bf673e5bd31fb76cf2794871c6fb7"
+      },
+      "worker_characteristics_panel.csv": {
+        "rows": 180,
+        "cols": 7,
+        "bytes": 11520,
+        "sha256": "96a0fe3d060396cf127a07b32c70ad3d29ad6f3c0c4c05d217020a4a57153c74"
+      },
+      "absence4d_annual_panel.csv": {
+        "rows": 11,
+        "cols": 26,
+        "bytes": 1158,
+        "sha256": "2ea0ecc339094f06d092667e5903bfb6fbbb93e94c3ec45d7ae85002de2cac07"
+      },
+      "absence4d_breakdown_panel.csv": {
+        "rows": 583,
+        "cols": 9,
+        "bytes": 55655,
+        "sha256": "b2b250832ddf422240324ae5d6848159f82748b7dfbeba6a22025830f1a7a53b"
+      },
+      "firm_characteristics_panel.csv": {
+        "rows": 396,
+        "cols": 9,
+        "bytes": 34971,
+        "sha256": "2de1caf091e83dce5bf814a7ed209b04598a97a0b51554a9e756ad445662adb5"
+      },
+      "self_employed_panel.csv": {
+        "rows": 126,
+        "cols": 9,
+        "bytes": 7899,
+        "sha256": "b9d2f350c3d3a1146e8275b9a2bb1223caf5e24e06ccbd85eb83324556e72dd9"
+      },
+      "self_employed_type_panel.csv": {
+        "rows": 30,
+        "cols": 7,
+        "bytes": 2124,
+        "sha256": "a7c4ddf0a58bfa1ff5a595d64ade824e6980d21c48cf37baea0f002bfe4be778"
+      },
+      "suppression_panel.csv": {
+        "rows": 82,
+        "cols": 6,
+        "bytes": 4226,
+        "sha256": "8d7c9f8131e195e7954b781427bf715e1c6d5a979d72ec6a182369c581511da3"
+      },
+      "reconciliation_panel.csv": {
+        "rows": 12,
+        "cols": 16,
+        "bytes": 982,
+        "sha256": "35d4d289600d9f140784accab5b9abfde201986c1730bced7aaa8800e0956cc9"
+      }
+    },
+    "table_meta": {
+      "83158NED": {
+        "title": "Arbeidsongevallen werknemers; bedrijfstak",
+        "period": "2014-2025",
+        "modified": "2026-04-15T06:30:00",
+        "frequency": "Perjaar",
+        "n_rows": 1080,
+        "data_sha256": "a551fb7f95f42d0550a5076972bc3ad2840733fe1a83bb6ca934344c54e038d0",
+        "tableinfos_sha256": "98a18ccedee1aa5902836eee760ccd3c18e2004e4dfcaaafe24ab3822fc48c56",
+        "dims": [
+          "BedrijfstakkenBranchesSBI2008"
+        ],
+        "short_description_sha256": "94659aaea4f615448f7c80bdc8f224bf0554ec9e4bd9282e2bc4ad377e1f3c12"
+      },
+      "84433NED": {
+        "title": "Arbeidsongevallen werknemers; beroep",
+        "period": "2014-2025",
+        "modified": "2026-04-15T06:30:00",
+        "frequency": "Perjaar",
+        "n_rows": 5400,
+        "data_sha256": "5d389f2923016373804a370aecd3124efca4c89aa9d86e6ac64944171834cbdb",
+        "tableinfos_sha256": "36a7b3bd836c4a919becc5c4866368d4188e082d167bfe51d11946227556c0cd",
+        "dims": [
+          "Beroep"
+        ],
+        "short_description_sha256": "2a578815b81841daaf478124edbc47c159894bc170d7c630fce53caf22502d39"
+      },
+      "83052NED": {
+        "title": "Arbeidsongevallen werknemers; geslacht en leeftijd",
+        "period": "2014-2025",
+        "modified": "2026-04-15T06:30:00",
+        "frequency": "Perjaar",
+        "n_rows": 756,
+        "data_sha256": "cb3a5b11c20be3de45a200a71ce2e4058afb18e07b6a43f37bc8e8eaa17ca7dd",
+        "tableinfos_sha256": "061da8cbb4af9879d59f11e0c51f21b7416cf1b8fe1ad93dc38de5638eb4ca39",
+        "dims": [
+          "Geslacht",
+          "Leeftijd"
+        ],
+        "short_description_sha256": "1d140720ee8f8971714badbcadd9c57bdeeca538effb704b05d77817417d6ece"
+      },
+      "85568NED": {
+        "title": "Arbeidsongevallen werknemers; herkomst en arbeidsduur",
+        "period": "2014-2025",
+        "modified": "2026-04-15T06:30:00",
+        "frequency": "Perjaar",
+        "n_rows": 540,
+        "data_sha256": "08ad49b4b4d0cf50cf6fd9f79da535c4283fad97b90983b7681be299bbe56a69",
+        "tableinfos_sha256": "c3de552e43f8faa2e71422fd8965ec2aa659205c3aa720ffdb9c002242cb6823",
+        "dims": [
+          "KenmerkenWerknemers"
+        ],
+        "short_description_sha256": "5cd6b5e6e5ab1cc02ccf6c7f747d7a432f7a3ffac284ee7f45484decfd6d600b"
+      },
+      "84030NED": {
+        "title": "Arbeidsongevallen 4 dagen verzuim of meer; werknemers, kenmerken ongeval",
+        "period": "2014-2024",
+        "modified": "2026-01-14T06:30:00",
+        "frequency": "Perjaar",
+        "n_rows": 1749,
+        "data_sha256": "1ca7a244e9081d217a7673efe323862e00048573f714744921e3fb1e6e9baa54",
+        "tableinfos_sha256": "b215d4cead2e2babb3703d147b8497a773b8b4074766311146de29aae720c7a9",
+        "dims": [
+          "KenmerkenArbeidsongeval"
+        ],
+        "short_description_sha256": "781ab19cfdaba4c39ce42693fd9e51e387e40c46337a4916cda193385fcf4ad9"
+      },
+      "84031NED": {
+        "title": "Arbeidsongevallen 4 dagen verzuim of meer; werknemers, bedrijfskenmerken",
+        "period": "2014-2024",
+        "modified": "2026-01-14T06:30:00",
+        "frequency": "Perjaar",
+        "n_rows": 1188,
+        "data_sha256": "45dda1b4d5c9650f3ad20ef9c14b49271cebf24e1fa8ef2425d7f4dc6b1e1276",
+        "tableinfos_sha256": "c6fb45fc3d2dd198680e43dcd7b60871c7b83571a2a26bcd8cd0911d7ebe816c",
+        "dims": [
+          "Bedrijfskenmerken"
+        ],
+        "short_description_sha256": "49dab457ca6020ffc6005f02a36d4a9d63d37f14c68d1dbfc34f6f1500d0315c"
+      },
+      "83731NED": {
+        "title": "Arbeidsongevallen zelfstandig ondernemers; geslacht en leeftijd",
+        "period": "2015,2017, 2019, 2021, 2023, 2025",
+        "modified": "2025-07-03T06:30:00",
+        "frequency": "Pertweejaar",
+        "n_rows": 378,
+        "data_sha256": "fd2a8d567f1e213d479553a66dcc8f17ed0fc5e6817b40b6e5d3f838fb739669",
+        "tableinfos_sha256": "23a2402d62fea92748c6da85a9b5ac09f9a5700bd964d19d82d7f11d333433f3",
+        "dims": [
+          "Geslacht",
+          "Leeftijd"
+        ],
+        "short_description_sha256": "8ba5e307c1d014200abf4176b0e7eb22e9eef7b74738418d20d2927ad3d53bf8"
+      },
+      "83732NED": {
+        "title": "Arbeidsongevallen zelfstandig ondernemers; type ondernemer",
+        "period": "2015, 2017, 2019, 2021, 2023, 2025",
+        "modified": "2025-07-03T06:30:00",
+        "frequency": "Pertweejaar",
+        "n_rows": 90,
+        "data_sha256": "63604d6c621ea7dae0f7f0d6cbc9b3dc44df63f4a8c5335590a4887a48312019",
+        "tableinfos_sha256": "cda5a88ffaf9dbfccdf0b72df5ca6884880520f739a3ff6ef678bead2d84021c",
+        "dims": [
+          "TypeZelfstandigOndernemer"
+        ],
+        "short_description_sha256": "23e702213c48a13ac1051769c8bececf4f896b90142adff206d1edff03689054"
+      }
+    }
+  },
+  "panels": {
+    "employee_annual_panel.csv": {
+      "rows": 12,
+      "cols": 34,
+      "bytes": 2242,
+      "sha256": "3a2d6e960411793376b7aff956614453b3844bd8e56216274b1568254af716fe"
+    },
+    "employee_components_panel.csv": {
+      "rows": 96,
+      "cols": 7,
+      "bytes": 5798,
+      "sha256": "a16b21126d4649dd19c127747c832f427c1806378959cfadd0a1dd422c756278"
+    },
+    "industry_annual_panel.csv": {
+      "rows": 348,
+      "cols": 9,
+      "bytes": 22248,
+      "sha256": "c07c3d2368625707e8dff8eaf229bd30feaef397a0ca4db231a17718272fb5ef"
+    },
+    "industry_2024_2025_panel.csv": {
+      "rows": 28,
+      "cols": 14,
+      "bytes": 2470,
+      "sha256": "2233c94ac4588e51437931613be0ea33cf77c91ebee3a3732ab1545e0a62fa91"
+    },
+    "occupation_levels_panel.csv": {
+      "rows": 72,
+      "cols": 7,
+      "bytes": 4202,
+      "sha256": "86163faafe5dbdc77718aa37ae367166053a285c422007b4ae95fe093ab1a1ce"
+    },
+    "occupation_detail_panel.csv": {
+      "rows": 1728,
+      "cols": 7,
+      "bytes": 108117,
+      "sha256": "ab28aa24f955b67efa36d9f08f2e539953c05b5a8bac69a5b6393292c1c051b2"
+    },
+    "demographics_panel.csv": {
+      "rows": 252,
+      "cols": 9,
+      "bytes": 16260,
+      "sha256": "37b66cfb777620a1e212fc6f7a2637626a8bf673e5bd31fb76cf2794871c6fb7"
+    },
+    "worker_characteristics_panel.csv": {
+      "rows": 180,
+      "cols": 7,
+      "bytes": 11520,
+      "sha256": "96a0fe3d060396cf127a07b32c70ad3d29ad6f3c0c4c05d217020a4a57153c74"
+    },
+    "absence4d_annual_panel.csv": {
+      "rows": 11,
+      "cols": 26,
+      "bytes": 1158,
+      "sha256": "2ea0ecc339094f06d092667e5903bfb6fbbb93e94c3ec45d7ae85002de2cac07"
+    },
+    "absence4d_breakdown_panel.csv": {
+      "rows": 583,
+      "cols": 9,
+      "bytes": 55655,
+      "sha256": "b2b250832ddf422240324ae5d6848159f82748b7dfbeba6a22025830f1a7a53b"
+    },
+    "firm_characteristics_panel.csv": {
+      "rows": 396,
+      "cols": 9,
+      "bytes": 34971,
+      "sha256": "2de1caf091e83dce5bf814a7ed209b04598a97a0b51554a9e756ad445662adb5"
+    },
+    "self_employed_panel.csv": {
+      "rows": 126,
+      "cols": 9,
+      "bytes": 7899,
+      "sha256": "b9d2f350c3d3a1146e8275b9a2bb1223caf5e24e06ccbd85eb83324556e72dd9"
+    },
+    "self_employed_type_panel.csv": {
+      "rows": 30,
+      "cols": 7,
+      "bytes": 2124,
+      "sha256": "a7c4ddf0a58bfa1ff5a595d64ade824e6980d21c48cf37baea0f002bfe4be778"
+    },
+    "suppression_panel.csv": {
+      "rows": 82,
+      "cols": 6,
+      "bytes": 4226,
+      "sha256": "8d7c9f8131e195e7954b781427bf715e1c6d5a979d72ec6a182369c581511da3"
+    },
+    "reconciliation_panel.csv": {
+      "rows": 12,
+      "cols": 16,
+      "bytes": 982,
+      "sha256": "35d4d289600d9f140784accab5b9abfde201986c1730bced7aaa8800e0956cc9"
+    }
+  },
+  "assertions": {
+    "total": 444,
+    "failed": 0,
+    "failed_labels": []
+  },
+  "results_sha256": "c1ad63f64e612799702a91f54c482bf0204fa34986de4ed5ead355c4eeaf607d"
+}

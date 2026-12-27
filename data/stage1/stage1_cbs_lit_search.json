@@ -1,0 +1,3372 @@
+{
+  "note": "Stage 1 formal search 2026-12-27. OpenAlex and Semantic Scholar returned rate-limit errors in paper_search tool calls; recorded separately. No full text read except official PDFs/HTML.",
+  "europepmc": [
+    {
+      "label": "EPMC1_NL_occupational_accident",
+      "query": "(TITLE:\"occupational accident\" OR TITLE:\"occupational accidents\" OR TITLE:\"work accident\" OR TITLE:\"work accidents\" OR TITLE:\"occupational injury\" OR TITLE:\"work-related injury\" OR TITLE:\"work injury\") AND (ABSTRACT:Netherlands OR TITLE:Netherlands OR AFF:Netherlands)",
+      "hitCount": 9,
+      "hits": [
+        {
+          "title": "Investigated serious occupational accidents in the Netherlands, 1998-2009.",
+          "authors": "Bellamy LJ, Manuel HJ, Oh JI.",
+          "year": "2014",
+          "journal": "International journal of occupational safety and ergonomics : JOSE",
+          "doi": "10.1080/10803548.2014.11077033",
+          "pmid": "24629867",
+          "pmcid": null,
+          "cited_by": 2,
+          "abstract": "Since 2003, a project has been underway to analyse the most serious occupational accidents in The Netherlands. All the serious occupational accidents investigated by the Dutch Labour Inspectorate for the 12 years of 1998-2009 inclusive have been entered into a database, a total of 20 030 investigations. This database uses a model of safety barriers supported by barrier tasks and management deliver"
+        },
+        {
+          "title": "Occupational accidents in the Netherlands: incidence, mental harm, and their relationship with psychosocial factors at work.",
+          "authors": "van der Klauw M, Oude Hengel K, Roozeboom MB, Koppes LL, Venema A.",
+          "year": "2016",
+          "journal": "International journal of injury control and safety promotion",
+          "doi": "10.1080/17457300.2014.966119",
+          "pmid": "25531558",
+          "pmcid": null,
+          "cited_by": 3,
+          "abstract": "This study investigated the incidence of mental harm due to occupational accidents and the relation between psychosocial factors at work and the occurrence of occupational accidents in the Netherlands for the construction industry and health and welfare sector. Analyses revealed that occupational accidents in the construction industry more often involved physical harm, whereas accidents in the hea"
+        },
+        {
+          "title": "Reciprocal associations between depression, anxiety and work-related injury.",
+          "authors": "Gerasimaviciute V, Bültmann U, Diamond PM, Tullar JM, Delclos GL, Gimeno Ruiz de Porras D, Amick Iii BC.",
+          "year": "2020",
+          "journal": "Injury prevention : journal of the International Society for Child and Adolescent Injury Prevention",
+          "doi": "10.1136/injuryprev-2019-043403",
+          "pmid": "31685530",
+          "pmcid": "PMC8856579",
+          "cited_by": 8,
+          "abstract": "<h4>Objective</h4>To examine the reciprocal longitudinal associations between depression or anxiety with work-related injury (WRI) at a large employer in the southwestern United States.<h4>Method</h4>Three administrative datasets (2011-2013) were merged: employee eligibility, medical and prescription claims, and workers' compensation claims. The sample contained 69 066 active employees. Depression"
+        },
+        {
+          "title": "Uncertainty Assessment in the Quantification of Risk Rates of Occupational Accidents.",
+          "authors": "Papazoglou IA, Aneziris O, Bellamy L, Ale BJ, Oh JI.",
+          "year": "2015",
+          "journal": "Risk analysis : an official publication of the Society for Risk Analysis",
+          "doi": "10.1111/risa.12354",
+          "pmid": "25715816",
+          "pmcid": null,
+          "cited_by": 4,
+          "abstract": "Occupational risk rates per hour of exposure have been quantified for 63 occupational accident types for the Dutch working population. Data were obtained from the analysis of more than 9,000 accidents that occurred over a period of six years in the Netherlands and resulted in three types of reportable consequences under Dutch law: (a) fatal injury, (b) permanent injury, and (c) serious recoverable"
+        },
+        {
+          "title": "Risk Management of Hazardous Materials in Manufacturing Processes: Links and Transitional Spaces between Occupational Accidents and Major Accidents.",
+          "authors": "Brocal F, González C, Reniers G, Cozzani V, Sebastián MA.",
+          "year": "2018",
+          "journal": "Materials (Basel, Switzerland)",
+          "doi": "10.3390/ma11101915",
+          "pmid": "30304816",
+          "pmcid": "PMC6213351",
+          "cited_by": 3,
+          "abstract": "Manufacturing processes involving chemical agents are evolving at great speed. In this context, managing chemical risk is especially important towards preventing both occupational accidents and major accidents. Directive 89/391/EEC and Directive 2012/18/EU, respectively, are enforced in the European Union (EU) to this end. These directives may be further complemented by the recent ISO 45001:2018 s"
+        },
+        {
+          "title": "Flight schedules and occupational accidents among cabin crew: a longitudinal study.",
+          "authors": "van Drongelen A, Boot CR, Pas LW, Penders GB, Hlobil H, van der Beek AJ, Smid T.",
+          "year": "2013",
+          "journal": "Aviation, space, and environmental medicine",
+          "doi": "10.3357/asem.3670.2013",
+          "pmid": "24459800",
+          "pmcid": null,
+          "cited_by": 2,
+          "abstract": "<h4>Background</h4>Flight schedules of cabin crew involve early starts, long working hours, night flights, and the crossing of time zones, all of which might contribute to the risk of onboard occupational accidents. Because it is unclear if cumulative flight schedule exposure affects the incidence of occupational accidents, the objective of this study is to examine this association among cabin cre"
+        },
+        {
+          "title": "Psychosocial work characteristics as risk factors for being injured in an occupational accident.",
+          "authors": "Swaen GM, van Amelsvoort LP, Bültmann U, Slangen JJ, Kant IJ.",
+          "year": "2004",
+          "journal": "Journal of occupational and environmental medicine",
+          "doi": "10.1097/01.jom.0000128150.94272.12",
+          "pmid": "15213513",
+          "pmcid": null,
+          "cited_by": 63,
+          "abstract": "The aim of this study was to investigate the relationship between psychosocial work characteristics and the risk for being injured in an occupational accident. We performed this study within the framework of the Maastricht Cohort Study of Fatigue at Work, a prospective cohort study on employees (n = 7051) from a wide range of companies and organizations. One hundred eight workers reported being in"
+        },
+        {
+          "title": "Fatigue as a risk factor for being injured in an occupational accident: results from the Maastricht Cohort Study.",
+          "authors": "Swaen GM, Van Amelsvoort LG, Bültmann U, Kant IJ.",
+          "year": "2003",
+          "journal": "Occupational and environmental medicine",
+          "doi": "10.1136/oem.60.suppl_1.i88",
+          "pmid": "12782753",
+          "pmcid": "PMC1765730",
+          "cited_by": 143,
+          "abstract": "<h4>Aims</h4>To determine whether fatigue and need for recovery are risk factors for being injured in an occupational accident.<h4>Methods</h4>These associations were investigated within the Maastricht Cohort Study of \"Fatigue at Work\", a prospective cohort study of employees from a wide range of companies and organisations. For 7051 employees information was available on fatigue as measured with "
+        },
+        {
+          "title": "Serratus anterior paralysis as an occupational injury in scaffolders: two case reports.",
+          "authors": "Elders LA, Van der Meché FG, Burdorf A.",
+          "year": "2001",
+          "journal": "American journal of industrial medicine",
+          "doi": "10.1002/ajim.10021",
+          "pmid": "11757048",
+          "pmcid": null,
+          "cited_by": 9,
+          "abstract": "<h4>Background</h4>Shoulder complaints in scaffolders are very common and may result in permanent disability.<h4>Methods</h4>We present two case reports of patients who developed acute shoulder complaints. After lifting weights up to 50 kg both patients suffered an isolated lesion of the long thoracic nerve resulting in serratus anterior paralysis.<h4>Results</h4>Physical signs are unilateral wing"
+        }
+      ]
+    },
+    {
+      "label": "EPMC2_underreporting",
+      "query": "(TITLE:underreporting OR TITLE:under-reporting OR TITLE:reporting) AND (TITLE:occupational OR TITLE:work OR TITLE:workplace) AND (TITLE:injury OR TITLE:injuries OR TITLE:accident OR TITLE:accidents)",
+      "hitCount": 82,
+      "hits": [
+        {
+          "title": "Analysing occupational injuries onboard in Türkiye: human factors and under-reporting issues.",
+          "authors": "Türkistanlı TT, Pehlivan D.",
+          "year": "2025",
+          "journal": "Injury prevention : journal of the International Society for Child and Adolescent Injury Prevention",
+          "doi": "10.1136/ip-2025-045673",
+          "pmid": "40250981",
+          "pmcid": null,
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>Maritime transportation remains one of the most hazardous industries globally, with work-related incidents posing significant risks.<h4>Material and method</h4>This research investigates onboard occupational injuries in the Turkish maritime sector, focusing on cases between 2013 and 2024. The study analyzes onboard injuries using the Human Factors Analysis and Classification Sys"
+        },
+        {
+          "title": "Spatial Discrepancies Between Health and Social Security Reports as Markers of Potential Underreporting of Occupational Injuries in Brazil, 2022-2023.",
+          "authors": "Morales LMP, Rodrigues SC, Freitas RS, de Miranda CB, Garcia KKS.",
+          "year": "2026",
+          "journal": "Public health challenges",
+          "doi": "10.1002/puh2.70400",
+          "pmid": "42824802",
+          "pmcid": "PMC13627980",
+          "cited_by": 0,
+          "abstract": "<h4>Introduction</h4>Occupational injuries remain a major public health problem in Brazil, and underreporting limits the capacity of surveillance systems to support prevention and response. This study aimed to identify spatial discrepancies between health reports and social security reports of occupational injuries in Brazil.<h4>Methods</h4>This cross-sectional ecological study uses municipality-l"
+        },
+        {
+          "title": "Hidden harm: Quantifying occupational injury under-reporting in veterinary workplaces through modified capture-recapture analysis.",
+          "authors": "Tulloch JSP, Whiting M, Jackson R, Schofield I.",
+          "year": "2026",
+          "journal": "Veterinary journal (London, England : 1997)",
+          "doi": "10.1016/j.tvjl.2026.106637",
+          "pmid": "41796890",
+          "pmcid": null,
+          "cited_by": 2,
+          "abstract": "<h4>Introduction</h4>Occupational injuries are prevalent within the veterinary sector, though their true extent is unknown as evidence indicates widespread under-reporting of injuries. This study aimed to: assess injury under-reporting across roles in a group of UK veterinary practices; and audit the type, frequency, and outcomes of workplace injuries within a large veterinary organisation.<h4>Met"
+        },
+        {
+          "title": "Hidden Harm: Quantifying occupational injury under-reporting in veterinary workplaces through modified capture-recapture analysis",
+          "authors": "Tulloch JS, Whiting M, Jackson R, Schofield I.",
+          "year": "2025",
+          "journal": "medRxiv",
+          "doi": "10.1101/2025.11.18.25340469",
+          "pmid": null,
+          "pmcid": null,
+          "cited_by": 0,
+          "abstract": "<h4>Introduction</h4>  Occupational injuries are prevalent within the veterinary sector, though their true extent is unknown as evidence indicates widespread under-reporting of injuries. This study aimed to: assess injury under-reporting across roles in UK veterinary practices; and audit the type, frequency, and outcomes of workplace injuries within a large veterinary organisation. <h4>Methods</h4"
+        },
+        {
+          "title": "Asymmetric impact of the 2012 Occupational Health and Safety Law on occupational injury and disease reporting in Türkiye: An interrupted time series analysis with emphasis on emerging female occupational disease patterns.",
+          "authors": "Deniz FE, Töreyin ZN, Akgün M.",
+          "year": "2026",
+          "journal": "Scandinavian journal of work, environment & health",
+          "doi": "10.5271/sjweh.4331",
+          "pmid": "42815036",
+          "pmcid": "PMC13738665",
+          "cited_by": 0,
+          "abstract": "<h4>Objective(s)</h4>This study aimed to characterize 18-year trends in occupational injury (OI) and recognized occupational disease (OD) in Türkiye's compensation-based surveillance, with emphasis on emerging female disease patterns and on the impact of the 2012 Occupational Health and Safety (OHS) Law.<h4>Methods</h4>We extracted nationwide annual data (2007-2024) from Social Security Institutio"
+        },
+        {
+          "title": "When Do Workplace Injuries Occur? A Temporal Analysis of the First Reporting Year of the Injury Tracking Application Case Data in the United States.",
+          "authors": "Alahmad B, Wagner GR, Michaels D.",
+          "year": "2026",
+          "journal": "Journal of occupational and environmental medicine",
+          "doi": "10.1097/jom.0000000000003648",
+          "pmid": "41436399",
+          "pmcid": null,
+          "cited_by": 1,
+          "abstract": "<h4>Objectives</h4>In 2023, OSHA began requiring large establishments (≥100 employees) to submit detailed case reports of injuries electronically. These reports have been organized into a publicly available data system, called the Injury Tracking Application (ITA).<h4>Methods</h4>We analyzed timestamps of 738,828 injuries to investigate injury patterns by month, weekday, hour, and daylight-saving "
+        },
+        {
+          "title": "Needlestick and other percutaneous sharps injuries among nurses and midwives across 26 hospitals in Sierra Leone: a cross-sectional study of burden, reporting, and associated workplace factors.",
+          "authors": "Ikoona EN, Namulemo L, Sinnah MM, Vandi MA, Sahr F.",
+          "year": "2026",
+          "journal": "BMC nursing",
+          "doi": "10.1186/s12912-026-05303-6",
+          "pmid": "43079406",
+          "pmcid": "PMC13794614",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>Needlestick and other percutaneous sharps injuries expose nurses and midwives to bloodborne pathogens. Evidence across Sierra Leonean hospitals remains limited. We assessed injury burden, post-exposure response, and associated workplace factors.<h4>Methods</h4>We conducted a hospital-based cross-sectional survey of nurses and midwives in 26 purposively selected hospitals from 3 "
+        },
+        {
+          "title": "Fatal work-related motor vehicle crashes in the United States, 2011-2014: Analysis of matched data from the Census of Fatal Occupational Injuries and the Fatality Analysis Reporting System.",
+          "authors": "Rodríguez-Acosta RL, Byler CG, Pratt SG.",
+          "year": "2025",
+          "journal": "Journal of safety research",
+          "doi": "10.1016/j.jsr.2025.03.009",
+          "pmid": "40483073",
+          "pmcid": "PMC12453134",
+          "cited_by": 1,
+          "abstract": "<h4>Introduction</h4>Motor vehicle crashes (MVCs) are the leading cause of work-related fatalities in the United States. The Bureau of Labor Statistics (BLS), the National Institute for Occupational Safety and Health (NIOSH), and the National Highway Traffic Safety Administration (NHTSA) matched and analyzed the Census of Fatal Occupational Injuries (CFOI) and the Fatality Analysis Reporting Syste"
+        },
+        {
+          "title": "Evaluation of underreporting occupational accidents among workers who handle laboratory animals.",
+          "authors": "Lessa FS, Succi IB, da Silva GMS.",
+          "year": "2024",
+          "journal": "Revista brasileira de medicina do trabalho : publicacao oficial da Associacao Nacional de Medicina do Trabalho-ANAMT",
+          "doi": "10.47626/1679-4435-2024-1275",
+          "pmid": "39958424",
+          "pmcid": "PMC11822970",
+          "cited_by": 1,
+          "abstract": "<h4>Introduction</h4>Occupational accidents pose a substantial health risk and represent a critical public health concern. While reporting occupational accidents is legally mandated, occupational accidents are significantly underreported, leading to institutional challenges and obstacles in planning and implementing preventive policies.<h4>Objectives</h4>To evaluate how often workers who handle la"
+        },
+        {
+          "title": "Gaps in Workplace Injury Reporting Among Physicians to the United States Bureau of Labor Statistics.",
+          "authors": "Gabrielson AT, Chrouser K, Hallbeck MS, Cohen T, Corwin C.",
+          "year": "2025",
+          "journal": "Journal of occupational and environmental medicine",
+          "doi": "10.1097/jom.0000000000003295",
+          "pmid": "39639519",
+          "pmcid": null,
+          "cited_by": 2,
+          "abstract": "<h4>Objective</h4>This study aimed to identify gaps in nonfatal injury and illness (NII) reporting between physicians and other occupations.<h4>Methods</h4>Bureau of Labor Statistics data (2011-2019) were analyzed, comparing annualized NII incidence rates using incidence rate ratios (IRR), with physicians as the reference.<h4>Results</h4>Between 2011 and 2019, physicians reported significantly low"
+        },
+        {
+          "title": "Underreporting of work accidents associated with blood-borne risk factors.",
+          "authors": "Vieira C, Góis J, Laranjeira P, Pinho P, Norton P.",
+          "year": "2022",
+          "journal": "La Medicina del lavoro",
+          "doi": "10.23749/mdl.v113i3.13257",
+          "pmid": "35766643",
+          "pmcid": "PMC9437658",
+          "cited_by": 4,
+          "abstract": "<h4>Background</h4>Work accidents (WA) due to percutaneous or mucocutaneous injury are extremely frequent among health professionals. The notification of these accidents ensures not only the compliance with legal requirements, but it also enables health institutions to develop, implement and evaluate strategies to prevent them. This study aimed to estimate the proportion of underreporting of work "
+        },
+        {
+          "title": "Strategies used by nurses regarding underreporting of rural work accidents due to pesticide use.",
+          "authors": "Brito DC, Xavier DM, Redü AO, Lourenção LG, Soares FG, Gomes GC, Perin LF.",
+          "year": "2024",
+          "journal": "Revista brasileira de enfermagem",
+          "doi": "10.1590/0034-7167-2023-0384",
+          "pmid": "38896714",
+          "pmcid": "PMC11178317",
+          "cited_by": 0,
+          "abstract": "<h4>Objective</h4>To learn the strategies used regarding underreporting of pesticide use in rural areas.<h4>Methods</h4>A qualitative study was carried out in eight primary healthcare units in rural areas and two emergency care units in a municipality in southern Brazil. Data collection took place in 2023 through interviews. Twenty professional nurses participated. The data was submitted to conten"
+        },
+        {
+          "title": "Under-reporting of non-fatal occupational injuries among precarious and non-precarious workers in Sweden.",
+          "authors": "Kreshpaj B, Bodin T, Wegman DH, Matilla-Santander N, Burstrom B, Kjellberg K, Davis L, Hemmingsson T, Jonsson J, Håkansta C, Orellana C.",
+          "year": "2022",
+          "journal": "Occupational and environmental medicine",
+          "doi": "10.1136/oemed-2021-107856",
+          "pmid": "34544894",
+          "pmcid": "PMC8685629",
+          "cited_by": 16,
+          "abstract": "<h4>Background</h4>Under-reporting of occupational injuries (OIs) among precariously employed workers in Sweden challenges effective surveillance of OIs and targeted preventive measures.<h4>Objective</h4>To estimate the magnitude of under-reporting of OIs among precarious and non-precarious workers in Sweden in 2013.<h4>Methods</h4>Capture-recapture methods were applied using the national OIs regi"
+        },
+        {
+          "title": "Organisational factors and under-reporting of occupational injuries in Sweden: a population-based study using capture-recapture methodology.",
+          "authors": "Orellana C, Kreshpaj B, Burstrom B, Davis L, Frumento P, Hemmingsson T, Johansson G, Kjellberg K, Wegman DH, Bodin T.",
+          "year": "2021",
+          "journal": "Occupational and environmental medicine",
+          "doi": "10.1136/oemed-2020-107257",
+          "pmid": "33790030",
+          "pmcid": "PMC8458053",
+          "cited_by": 14,
+          "abstract": "<h4>Objective</h4>To estimate the magnitude of under-reporting of non-fatal occupational injuries (OIs) by different organisational factors in Sweden for the year 2013.<h4>Methods</h4>Capture-recapture methods were applied using two data sources: (1) the national OI register and (2) records from a labour market insurance company. To assure comparability of data sources, the analysis was restricted"
+        },
+        {
+          "title": "The Effect Of Labor Unions On Nursing Home Compliance With OSHA's Workplace Injury And Illness Reporting Requirement.",
+          "authors": "Dean A, McCallum J, Venkataramani AS, Michaels D.",
+          "year": "2023",
+          "journal": "Health affairs (Project Hope)",
+          "doi": "10.1377/hlthaff.2023.00255",
+          "pmid": "37669485",
+          "pmcid": null,
+          "cited_by": 6,
+          "abstract": "All US nursing homes are required to report workplace injury and illness data to the Occupational Safety And Health Administration (OSHA). Nevertheless, the compliance rate for US nursing homes during the period 2016-21 was only 40 percent. We examined whether unionization increases the probability that nursing homes will comply with that requirement. Using a difference-in-differences design and p"
+        }
+      ]
+    },
+    {
+      "label": "EPMC3_NEA",
+      "query": "(\"Nationale Enquête Arbeidsomstandigheden\" OR \"Netherlands Working Conditions Survey\" OR \"Nationale Enquete Arbeidsomstandigheden\")",
+      "hitCount": 72,
+      "hits": [
+        {
+          "title": "Vulnerability profiles of workers and the relation with burnout symptoms: results from the Netherlands working conditions survey.",
+          "authors": "Bouwens L, van Zon SKR, Peijen R, Vooijs M.",
+          "year": "2024",
+          "journal": "International archives of occupational and environmental health",
+          "doi": "10.1007/s00420-024-02071-1",
+          "pmid": "38797814",
+          "pmcid": "PMC11245419",
+          "cited_by": 2,
+          "abstract": "<h4>Introduction</h4>Unfavorable working conditions may place workers in a vulnerable position in the labour market, but studies on the clustering of these factors and their relation to burnout symptoms are lacking. This study aims to identify subgroups of workers in potentially vulnerable positions in the labour market and examine whether burnout symptoms differ across the established subgroups.<"
+        },
+        {
+          "title": "Beroepsziektemeldingen vanwege COVID-19 bij NCVB.",
+          "authors": "Tamminga S, Schutte M, Visser S, Kezic S, de Groene G, Maas J, de Wind A, van der Molen H.",
+          "year": "2021",
+          "journal": "Tijdschrift voor bedrijfs- en verzekeringsgeneeskunde",
+          "doi": "10.1007/s12498-020-1316-8",
+          "pmid": "33398217",
+          "pmcid": "PMC7773795",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Association between working from home and musculoskeletal complaints: a longitudinal within-between association analysis.",
+          "authors": "van Veen M, Oude Hengel K, Proper KI, Monteiro Sanchez Dalla Riva G, Brouwer S, van Ooijen R, van Zon SKR, Coenen P.",
+          "year": "2026",
+          "journal": "Occupational and environmental medicine",
+          "doi": "10.1136/oemed-2026-111266",
+          "pmid": "43228578",
+          "pmcid": null,
+          "cited_by": 0,
+          "abstract": "<h4>Objectives</h4>This longitudinal study examined the association between working from home (WFH) and musculoskeletal complaints (MSCs) and the moderating role of having an ergonomic home workstation.<h4>Methods</h4>We used data from 5717 hybrid workers who participated in the Netherlands Working Conditions Survey COVID-19 between November 2019 and June 2023. WFH was operationalised as a percent"
+        },
+        {
+          "title": "Occupations and work-related factors in relation to the incidence of type 2 diabetes: an exploratory study among 274,662 Dutch workers.",
+          "authors": "de Crom TOE, Huizing A, Wan W, Eekhout I, Pronk A, Oude Hengel K, Ge C.",
+          "year": "2026",
+          "journal": "BMJ public health",
+          "doi": "10.1136/bmjph-2025-004421",
+          "pmid": "42781599",
+          "pmcid": "PMC13599979",
+          "cited_by": 0,
+          "abstract": "<h4>Introduction</h4>This study aimed to explore occupations at risk of type 2 diabetes and investigate associations between work-related factors (ie, night shift work, psychosocial factors and physical demands) and the risk of developing type 2 diabetes.<h4>Methods</h4>Self-reported data on demographics, current occupation (ISCO-08) and work-related factors from 274 662 Dutch workers were retriev"
+        },
+        {
+          "title": "Werk, <i>gender</i> en gezondheid.",
+          "authors": "Hulshof C, Lagro-Janssen T.",
+          "year": "2021",
+          "journal": "Tijdschrift voor bedrijfs- en verzekeringsgeneeskunde",
+          "doi": "10.1007/s12498-021-1454-7",
+          "pmid": "35035105",
+          "pmcid": "PMC8744575",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Persoons- en ziektegebonden factoren geassocieerd met de verzuimduur na COVID-19.",
+          "authors": "van Stralen M, Noordik E, Roelen C.",
+          "year": "2021",
+          "journal": "Tijdschrift voor bedrijfs- en verzekeringsgeneeskunde",
+          "doi": "10.1007/s12498-021-1406-2",
+          "pmid": "34127885",
+          "pmcid": "PMC8190747",
+          "cited_by": 1,
+          "abstract": ""
+        },
+        {
+          "title": "Long-term effects of on-the-job skills (mis)match on employee wellbeing and employability: a 7-wave longitudinal study.",
+          "authors": "Koopmans L, van den Tooren M, Preenen P.",
+          "year": "2025",
+          "journal": "Frontiers in psychology",
+          "doi": "10.3389/fpsyg.2025.1591769",
+          "pmid": "41479979",
+          "pmcid": "PMC12753319",
+          "cited_by": 2,
+          "abstract": "On-the-job skills match, in which employee knowledge and proficiencies (skills) are well-matched with the needs of the job, is often considered more beneficial, both for employees as well as for organizations and society, than a mismatch. A mismatch can be underqualification (when the skill level is below that which is required in the job) and overqualification (when someone has too many skills fo"
+        },
+        {
+          "title": "Physical and mental determinants of dropout and retention among nursing students: protocol of the SPRiNG cohort study.",
+          "authors": "Bakker EJM, Kox JHAM, Miedema HS, Bierma-Zeinstra S, Runhaar J, Boot CRL, van der Beek AJ, Roelofs PDDM.",
+          "year": "2018",
+          "journal": "BMC nursing",
+          "doi": "10.1186/s12912-018-0296-9",
+          "pmid": "29977155",
+          "pmcid": "PMC6014022",
+          "cited_by": 28,
+          "abstract": "<h4>Background</h4>The shortage of nursing professionals is of growing concern. The causes of this include the demanding physical and mental workload, leading to a dropout of nurses that may start during their education. However, it is unclear to what extent nursing students already perceive a physical and mental workload leading to health problems during their nursing education and placement, and"
+        },
+        {
+          "title": "Influenza vaccination of school teachers: A scoping review and an impact estimation.",
+          "authors": "Huiberts A, van Cleef B, Tjon-A-Tsien A, Dijkstra F, Schreuder I, Fanoy E, van Gageldonk A, van der Hoek W, van Asten L.",
+          "year": "2022",
+          "journal": "PloS one",
+          "doi": "10.1371/journal.pone.0272332",
+          "pmid": "35951517",
+          "pmcid": "PMC9371289",
+          "cited_by": 7,
+          "abstract": "<h4>Introduction</h4>Influenza vaccination, besides protecting traditional risk groups, can protect employees and reduce illness-related absence, which is especially relevant in sectors with staff shortages. This study describes current knowledge of influenza vaccination in teachers and estimates its potential impact.<h4>Methods</h4>We conducted a scoping review of the considerations for and impac"
+        },
+        {
+          "title": "Testing psychosocial work adversities as a necessary condition for work-related emotional exhaustion in young workers: a cross-sectional necessary condition analysis on a national general working population-based survey.",
+          "authors": "Schelvis RMC, van Veen M, Tamminga SJ, Oude Hengel KM, Nieuwenhuijsen K, Boot CRL, Dul J.",
+          "year": "2025",
+          "journal": "BMJ open",
+          "doi": "10.1136/bmjopen-2024-094485",
+          "pmid": "41224313",
+          "pmcid": "PMC12612735",
+          "cited_by": 2,
+          "abstract": "<h4>Objectives</h4>Being exposed to adverse psychosocial working conditions contributes to poor mental health in young workers. This study explores whether psychosocial work adversities are a necessary condition for work-related emotional exhaustion in young workers.<h4>Design</h4>Data from the 'Netherlands Working Condition Survey 2021' was used. By applying a novel method called Necessary Condit"
+        },
+        {
+          "title": "Work characteristics and emotional exhaustion among young workers: a latent class analysis.",
+          "authors": "van Veen M, Schelvis RM, Hoekstra T, Bongers PM, Boot CR, Oude Hengel KM.",
+          "year": "2023",
+          "journal": "BMJ open",
+          "doi": "10.1136/bmjopen-2023-074386",
+          "pmid": "37852771",
+          "pmcid": "PMC10603524",
+          "cited_by": 3,
+          "abstract": "<h4>Objectives</h4>This study aims to assess the heterogeneity of psychosocial working conditions of young workers by identifying subgroups of work characteristic configurations within young workers and to assess these subgroups' associations with emotional exhaustion.<h4>Design</h4>Latent class analysis. Groups were formed based on 12 work characteristics (8 job demands and 4 job resources), educ"
+        },
+        {
+          "title": "Perimenopause: Symptoms, work ability and health among 4010 Dutch workers.",
+          "authors": "Oude Hengel KM, Soeter M, In der Maur M, van Oostrom SH, Loef B, Hooftman WE.",
+          "year": "2023",
+          "journal": "Maturitas",
+          "doi": "10.1016/j.maturitas.2023.107793",
+          "pmid": "37393659",
+          "pmcid": null,
+          "cited_by": 12,
+          "abstract": "<h4>Objective</h4>In this study we examined the associations between menopausal symptoms and work ability and health among a general population of Dutch female workers.<h4>Study design</h4>This nationwide cross-sectional study was a follow-up of the Netherlands Working Conditions Survey 2020. In 2021, 4010 Dutch female employees aged 40-67 years completed an online survey on a variety of topics, i"
+        },
+        {
+          "title": "Working from home during the COVID -19 pandemic in the Netherlands",
+          "authors": null,
+          "year": "2022",
+          "journal": "Safety and health at work",
+          "doi": null,
+          "pmid": null,
+          "pmcid": "PMC8817385",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Cognitive functioning, sleep quality, and work performance in non-clinical burnout: The role of working memory.",
+          "authors": "van Dijk DM, van Rhenen W, Murre JMJ, Verwijk E.",
+          "year": "2020",
+          "journal": "PloS one",
+          "doi": "10.1371/journal.pone.0231906",
+          "pmid": "32325479",
+          "pmcid": "PMC7180070",
+          "cited_by": 30,
+          "abstract": "We investigated the relationship between cognitive functioning, work performance, and sleep in non-clinical burnout. In a working population, an online survey was conducted with additional online neuropsychological tests of varying complexity, measuring attention and different components of working memory, of which the coordinating subcomponent the 'Central Executive' is thought to be the most vul"
+        },
+        {
+          "title": "Impact of COVID-19 on psychosocial work factors and emotional exhaustion among healthcare workers : Fleur van Elk",
+          "authors": "van Elk F, Robroek S, Burdorf A, Hengel K.",
+          "year": "2022",
+          "journal": "European journal of public health",
+          "doi": null,
+          "pmid": null,
+          "pmcid": "PMC9593575",
+          "cited_by": 0,
+          "abstract": "Abstract <h4>Background</h4> Healthcare workers are at risk to develop mental health problems and to experience adverse psychosocial working conditions during the COVID-19 pandemic. This study aims to investigate across subgroups of healthcare workers i) differences in psychosocial working conditions and emotional exhaustion, ii) changes in psychosocial working conditions and emotional exhaustion "
+        }
+      ]
+    },
+    {
+      "label": "EPMC4_surveillance",
+      "query": "(TITLE:surveillance AND (TITLE:occupational OR TITLE:work OR TITLE:workplace) AND (TITLE:injury OR TITLE:injuries OR TITLE:accident OR TITLE:accidents))",
+      "hitCount": 102,
+      "hits": [
+        {
+          "title": "Commuting crashes in Spanish occupational road traffic injury surveillance: an integrated descriptive analysis, 2020-2024.",
+          "authors": "Ledesma AS, Laviada NF.",
+          "year": "2026",
+          "journal": "Traffic injury prevention",
+          "doi": "10.1080/15389588.2026.2717387",
+          "pmid": "42665283",
+          "pmcid": null,
+          "cited_by": 0,
+          "abstract": "<h4>Objectives</h4>To describe the relative recorded contribution of commuting crashes to occupational road traffic injuries (ORTIs) in Spain between 2020 and 2024 using recent official surveillance reports, and to summarize available subgroup patterns by age, sex, occupation, and economic activity when comparable information was reported.<h4>Methods</h4>An integrated descriptive synthesis was con"
+        },
+        {
+          "title": "Dimethylacetamide-associated liver injury in workers: clinical patterns of latency, selective occurrence, and implications for occupational surveillance.",
+          "authors": "Sung JM, Kang YJ, Lee W.",
+          "year": "2026",
+          "journal": "Journal of occupational health",
+          "doi": "10.1093/joccuh/uiag043",
+          "pmid": "42803533",
+          "pmcid": "PMC13728918",
+          "cited_by": 0,
+          "abstract": "<h4>Objectives</h4>N,N-Dimethylacetamide (DMAc) is a widely used industrial solvent and recognized occupational hepatotoxicant. Human evidence, however, appears inconsistent: clinically oriented reports describe overt liver injury in selected workers, whereas large epidemiologic studies often report null or nonspecific group-level biochemical findings. This review aimed to interpret these evidence"
+        },
+        {
+          "title": "Accidents at Work: A Meta-Analysis to Improve Risk Assessment and Health Surveillance",
+          "authors": "Malta G, Fruscione S, Plescia F, Argo A, Cannizzaro E.",
+          "year": "2024",
+          "journal": "Preprints.org",
+          "doi": "10.20944/preprints202402.0558.v1",
+          "pmid": null,
+          "pmcid": null,
+          "cited_by": 0,
+          "abstract": "Occupational accidents, despite continuous safety updates, are still a scourge in the occupational and forensic spheres, constituting, among other things, the subject of a large share of litigation. Demographic data can help to understand the areas where the application of health surveillance is lacking. This meta-analysis sets out to analyze data from studies on accidents at work, focusing on the"
+        },
+        {
+          "title": "Occupational Injury Risk Mitigation: Machine Learning Approach and Feature Optimization for Smart Workplace Surveillance.",
+          "authors": "Khairuddin MZF, Lu Hui P, Hasikin K, Abd Razak NA, Lai KW, Mohd Saudi AS, Ibrahim SS.",
+          "year": "2022",
+          "journal": "International journal of environmental research and public health",
+          "doi": "10.3390/ijerph192113962",
+          "pmid": "36360843",
+          "pmcid": "PMC9653932",
+          "cited_by": 8,
+          "abstract": "Forecasting the severity of occupational injuries shall be all industries' top priority. The use of machine learning is theoretically valuable to assist the predictive analysis, thus, this study attempts to propose a feature-optimized predictive model for anticipating occupational injury severity. A public database of 66,405 occupational injury records from OSHA is analyzed using five sets of mach"
+        },
+        {
+          "title": "Counting Farm Injuries and Fatalities: An Assessment of Irish Occupational Health and Safety Surveillance Data Systems.",
+          "authors": "Mohammadrezaei M, Meredith D, McNamara J.",
+          "year": "2024",
+          "journal": "Journal of agromedicine",
+          "doi": "10.1080/1059924x.2024.2317862",
+          "pmid": "38380903",
+          "pmcid": null,
+          "cited_by": 0,
+          "abstract": "<h4>Objective</h4>Generation of reliable data underpins the effectiveness of Occupational Health and Safety (OHS) surveillance systems. Despite the importance of understanding OHS data systems, there are few papers that provide overviews of their structure and/or content. This paper introduces a basic framework for assessing OHS data systems that will be of use to researchers internationally. We a"
+        },
+        {
+          "title": "Ensuring data quality and maximizing efficiency in coding agricultural and forestry injuries: Lessons to improve occupational injury surveillance.",
+          "authors": "Scott E, Hirabayashi L, Luschen K, Krupa N, Jenkins P.",
+          "year": "2022",
+          "journal": "Journal of safety research",
+          "doi": "10.1016/j.jsr.2022.09.006",
+          "pmid": "36481023",
+          "pmcid": null,
+          "cited_by": 8,
+          "abstract": "<h4>Introduction</h4>Specialized occupational injury surveillance systems are filling the gap in the undercount of work-related injuries in industries such as agriculture and forestry. To ensure data quality and maximize efficiency in the operation of a regional occupational injury surveillance system, the need for continued dual coding of occupational injury records was assessed.<h4>Methods</h4>K"
+        },
+        {
+          "title": "Using a severity threshold to improve occupational injury surveillance: Assessment of a severe traumatic injury-based occupational health indicator across the International Classification of Diseases lexicon transition.",
+          "authors": "Sears JM, Victoroff TM, Bowman SM, Marsh SM, Borjan M, Reilly A, Fletcher A.",
+          "year": "2024",
+          "journal": "American journal of industrial medicine",
+          "doi": "10.1002/ajim.23545",
+          "pmid": "37850904",
+          "pmcid": "PMC11342867",
+          "cited_by": 1,
+          "abstract": "<h4>Background</h4>Traumatic injury is a leading cause of death and disability among US workers. Severe injuries are less subject to systematic ascertainment bias related to factors such as reporting barriers, inpatient admission criteria, and workers' compensation coverage. A state-based occupational health indicator (OHI #22) was initiated in 2012 to track work-related severe traumatic injury ho"
+        },
+        {
+          "title": "Sharps Injury Rates Reported Among US Workers: National Electronic Injury Surveillance System-Occupational Supplement 2006 to 2020.",
+          "authors": "Kennedy EJ, Hendricks KJ, Casey M.",
+          "year": "2023",
+          "journal": "Journal of occupational and environmental medicine",
+          "doi": "10.1097/jom.0000000000002816",
+          "pmid": "36806612",
+          "pmcid": null,
+          "cited_by": 2,
+          "abstract": "<h4>Objective</h4>To examine sharps injury (SI) rates among US workers treated in hospital emergency departments.<h4>Methods</h4>A national probability-based sample of approximately 67 US hospital emergency departments from the National Electronic Injury Surveillance System-Occupational Supplement was used to examine annual national estimates of SI rates (number of injuries/10,000 full-time equiva"
+        },
+        {
+          "title": "Occupational injury surveillance pyramid description and association of medical care utilization with low income among work-related injuries.",
+          "authors": "Huang Z, Friedman LS.",
+          "year": "2020",
+          "journal": "American journal of industrial medicine",
+          "doi": "10.1002/ajim.23075",
+          "pmid": "31773758",
+          "pmcid": null,
+          "cited_by": 2,
+          "abstract": "<h4>Background</h4>A more comprehensive characterization of total work-related injury burden would ideally include all levels of medical care. Additionally, studies have suggested differential utilization of medical care among various socioeconomic groups, and it is unclear how this translates to work-related injuries.<h4>Methods</h4>The 2004-2016 National Health Interview Survey data were used to"
+        },
+        {
+          "title": "Evaluation of a technical advisory board for an occupational injury surveillance research project: A qualitative study.",
+          "authors": "Vaughan A, Bovbjerg V, Doza S, Kincl L.",
+          "year": "2022",
+          "journal": "Health science reports",
+          "doi": "10.1002/hsr2.777",
+          "pmid": "35949683",
+          "pmcid": "PMC9358660",
+          "cited_by": 3,
+          "abstract": "<h4>Background and aims</h4>Advisory boards play a key role in guiding and informing research programs, including occupational health surveillance. It is important to evaluate the effectiveness of these advisory boards. This report details the organization of the Risk Information System for Commercial (RISC) Fishing Technical Advisory Board (TAB), the approach taken to evaluate the TAB, and the re"
+        },
+        {
+          "title": "Surveillance of acute nonfatal occupational inhalation injuries treated in US hospital emergency departments, 2014-2017.",
+          "authors": "Hendricks KJ, Layne LA, Schleiff PL, Javurek ABR.",
+          "year": "2022",
+          "journal": "American journal of industrial medicine",
+          "doi": "10.1002/ajim.23400",
+          "pmid": "35633303",
+          "pmcid": null,
+          "cited_by": 2,
+          "abstract": "<h4>Background</h4>Acute nonfatal occupational inhalation injuries are caused by exposures to airborne toxicants and contaminants in the workplace. A 1990s study found that US emergency department (ED)-based inhalation injury rates were higher than those seen in the United Kingdom and Canada. This study examines 4 years of hospital ED data to estimate current rates of occupational inhalation injur"
+        },
+        {
+          "title": "The risk of injuries during work and its association with precipitation: New insight from a sentinel-based surveillance and a case-crossover design.",
+          "authors": "Tian T, Lin X, Huang T, Zhang K, Shi C, Wang P, Chen S, Guo T, Li Z, Qin P, Liang B, Zhang W, Hao Y.",
+          "year": "2023",
+          "journal": "Frontiers in public health",
+          "doi": "10.3389/fpubh.2023.1117948",
+          "pmid": "36935708",
+          "pmcid": "PMC10018157",
+          "cited_by": 3,
+          "abstract": "<h4>Background</h4>Injuries during work are often exogenous and can be easily influenced by environmental factors, especially weather conditions. Precipitation, a crucial weather factor, has been linked to unintentional injuries, yet evidence of its effect on work-related injuries is limited. Therefore, we aimed to clarify the impact of precipitation on injuries during work as well as its variatio"
+        },
+        {
+          "title": "Employer knowledge of federal requirements for recording work-related injuries and illnesses: Implications for occupational injury surveillance data.",
+          "authors": "Wuellner S, Phipps P.",
+          "year": "2018",
+          "journal": "American journal of industrial medicine",
+          "doi": "10.1002/ajim.22824",
+          "pmid": "29527706",
+          "pmcid": null,
+          "cited_by": 12,
+          "abstract": "<h4>Background</h4>Accuracy of the Bureau of Labor Statistics Survey of Occupational Injuries and Illnesses (SOII) data is dependent on employer compliance with workplace injury and illness recordkeeping requirements. Characterization of employer recordkeeping can inform efforts to improve the data.<h4>Methods</h4>We interviewed representative samples of SOII respondents from four states to identi"
+        },
+        {
+          "title": "The Italian National Surveillance System for Occupational Injuries: Conceptual Framework and Fatal Outcomes, 2002-2016.",
+          "authors": "Campo G, Cegolon L, De Merich D, Fedeli U, Pellicci M, Heymann WC, Pavanello S, Guglielmi A, Mastrangelo G.",
+          "year": "2020",
+          "journal": "International journal of environmental research and public health",
+          "doi": "10.3390/ijerph17207631",
+          "pmid": "33092014",
+          "pmcid": "PMC7589703",
+          "cited_by": 10,
+          "abstract": "<i>Background:</i> A national database of work-related injuries has been established in Italy since 2002, collecting information on the injured person, his/her work tasks, the workplace and the risk factors contributing to incident dynamics, according to a model called Infor.Mo. <i>Methods:</i> A descriptive study of occupational fatal injuries, excluding work-related fatal traffic injuries, that "
+        },
+        {
+          "title": "The Italian National Surveillance System for Occupational Injuries: Conceptual Framework and Fatal Outcomes, 2002–2016",
+          "authors": "Campo G, Cegolon L, De Merich D, Fedeli U, Pellicci M, Pavanello S, Guglielmi A, Mastrangelo G.",
+          "year": "2020",
+          "journal": "medRxiv",
+          "doi": "10.1101/2020.06.15.20129726",
+          "pmid": null,
+          "pmcid": null,
+          "cited_by": 0,
+          "abstract": "<h4>ABSTRACT</h4>  <h4>Background</h4>  A national database of work related injuries was established in Italy since 2002, collecting information on the injured person, his/her work tasks, the workplace as well as risk factors contributing to accident dynamics, according to a model called Infor.Mo. <h4>Methods</h4>  The present is a qualitative description of occupational fatal injuries, excluding "
+        }
+      ]
+    },
+    {
+      "label": "EPMC5_self_employed",
+      "query": "(\"self-employed\" OR \"self employed\" OR \"self-employment\") AND (\"occupational accident\" OR \"occupational accidents\" OR \"work accident\" OR \"work accidents\" OR \"occupational injury\" OR \"work-related injury\")",
+      "hitCount": 803,
+      "hits": [
+        {
+          "title": "Spatial and multilevel determinants of delayed healthcare access following occupational accidents in Brazil.",
+          "authors": "Fentaw Ahmed A, da Silva EN, Farias JS, Mendonça AVM, de Andrade NF, Debalkie Animut M, Nogueira Cruvinel VR.",
+          "year": "2026",
+          "journal": "PloS one",
+          "doi": "10.1371/journal.pone.0360805",
+          "pmid": "42912752",
+          "pmcid": "PMC13693904",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>Delayed healthcare-seeking following occupational accidents increases the risk of complications, disability, and mortality. Although occupational injuries remain a major public health concern in Brazil, national evidence on the spatial distribution and multilevel determinants of Delayed healthcare-seeking is limited. This study aimed to assess the prevalence, geographic distribu"
+        },
+        {
+          "title": "Profile and costs of occupational accidents reported and treated at a university hospital in Pernambuco.",
+          "authors": "Dias ACDS, Gonçalves RE, Dos Santos IN, Torres FG, Morgado CMP, Ribeiro IC.",
+          "year": "2024",
+          "journal": "Revista brasileira de medicina do trabalho : publicacao oficial da Associacao Nacional de Medicina do Trabalho-ANAMT",
+          "doi": "10.47626/1679-4435-2023-1243",
+          "pmid": "39958415",
+          "pmcid": "PMC11822974",
+          "cited_by": 0,
+          "abstract": "<h4>Introduction</h4>Accidents at work are considered preventable in many situations and can cause injuries to the worker and burden the public health system and social security systems.<h4>Objectives</h4>To describe the profile and costs of occupational accidents notified and treated at a university hospital in the state of Pernambuco from 2018 to 2021.<h4>Methods</h4>Exploratory, ex post facto, "
+        },
+        {
+          "title": "Socioeconomic impact of upper and lower extremity fractures among temporary migrant workers: A prospective longitudinal cohort study.",
+          "authors": "Lari A, Mohammad H, Bahbahani R, Alenezi N, AlQattan A, Alherz M.",
+          "year": "2026",
+          "journal": "Injury",
+          "doi": "10.1016/j.injury.2026.113766",
+          "pmid": "42913114",
+          "pmcid": null,
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>Temporary migrant workers may be particularly vulnerable to financial and occupational consequences after fracture. This study evaluated longitudinal income changes and socioeconomic outcomes following appendicular fractures in this population.<h4>Methods</h4>This prospective cohort study included temporary migrant workers in Kuwait aged 18-65 years presenting with appendicular "
+        },
+        {
+          "title": "The Rising Burden of Motorcycle Crashes and Rider Injuries in Türkiye (2018-2025): An Ecological Analysis of Routinely Collected National Statistics with Implications for Injury Prevention and Trauma Care.",
+          "authors": "Doğan M, Parlak ME, Etli Y.",
+          "year": "2026",
+          "journal": "Healthcare (Basel, Switzerland)",
+          "doi": "10.3390/healthcare14183072",
+          "pmid": "42793613",
+          "pmcid": "PMC13606858",
+          "cited_by": 0,
+          "abstract": "<b>Background/Objectives:</b> Türkiye's registered motorcycle fleet more than doubled after the COVID-19 pandemic amid rapid growth of the platform delivery economy. In a national ecological analysis of routinely collected official statistics (2018-2025), we quantified the resulting mortality and injury burden; the injury burden is operationalised as police-recorded injured persons, a proxy for em"
+        },
+        {
+          "title": "Forecasting occupational accidents in Turkey using multivariate ARMAX and NLARX models.",
+          "authors": "Kaplanvural S, Tosyalı E, Ekmekçi İ.",
+          "year": "2026",
+          "journal": "Scientific reports",
+          "doi": "10.1038/s41598-026-36210-0",
+          "pmid": "41554825",
+          "pmcid": "PMC12891674",
+          "cited_by": 0,
+          "abstract": "Occupational accidents remain a critical issue in Turkey, with significant social and economic consequences, and understanding accident trends is essential for developing effective prevention strategies. This study employed both linear AutoRegressive Moving Average with Exogenous Input (ARMAX) and Nonlinear AutoRegressive with Exogenous Input (NLARX) models to forecast future occupational accident"
+        },
+        {
+          "title": "Analysis of the Climate Impact on Occupational Health and Safety Using Heat Stress Indexes.",
+          "authors": "Ferrari GN, Dos Santos GC, Ossani PC, Leal GCL, Galdamez EVC.",
+          "year": "2025",
+          "journal": "International journal of environmental research and public health",
+          "doi": "10.3390/ijerph22010130",
+          "pmid": "39857582",
+          "pmcid": "PMC11765340",
+          "cited_by": 2,
+          "abstract": "Workers may be exposed to conditions that put their physical and mental integrity at risk, from workplace settings to climate characteristics. Heat stress is a harmful health condition caused by exceeding the human body's tolerance limits, leading to illness and increasing the chance of work accidents. Heat stress indexes, such as the Humidex and the Heat Index (HI), are used to measure these impa"
+        },
+        {
+          "title": "Injuries at work amongst workers aged over 60 years in Victoria, Australia, 2013-2024.",
+          "authors": "Wah W, Berecki-Gisolf J, Walker-Bone K.",
+          "year": "2026",
+          "journal": "Injury prevention : journal of the International Society for Child and Adolescent Injury Prevention",
+          "doi": "10.1136/ip-2025-045955",
+          "pmid": "42225394",
+          "pmcid": null,
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>Labour force participation among adults aged 60+ years is rising due to economic and legislative factors. However, older workers face elevated injury risks and are not always covered by workers' compensation, especially those in family businesses or self-employed roles. This study examined work-related injury rates and trends in older workers in Victoria, Australia.<h4>Methods</"
+        },
+        {
+          "title": "Sickness absence after work accidents and post-traumatic stress among white-collar workers in the retail and wholesale industry; a longitudinal Swedish cohort study.",
+          "authors": "Farrants K, Alexanderson K.",
+          "year": "2024",
+          "journal": "BMC public health",
+          "doi": "10.1186/s12889-024-19865-0",
+          "pmid": "39227810",
+          "pmcid": "PMC11370135",
+          "cited_by": 2,
+          "abstract": "<h4>Background</h4>Most studies about accidents and about PTSD, respectively, have been conducted either on blue-collar workers, or on the entire working population. There are very few such studies on white-collar workers.<h4>Aim</h4>To examine diagnosis-specific sickness absence (SA) and disability pension (DP) after a work accident or PTSD, respectively, among white-collar workers in the private"
+        },
+        {
+          "title": "Epidemiology of occupational accidents involving exposure to biological material in Goiânia, Goiás, from 2014 to 2024.",
+          "authors": "Chaves VG, Carvalho EWF, Pelegrine GP, de Oliveira SV.",
+          "year": "2025",
+          "journal": "Revista brasileira de medicina do trabalho : publicacao oficial da Associacao Nacional de Medicina do Trabalho-ANAMT",
+          "doi": "10.47626/1679-4435-2025-1485",
+          "pmid": "41425304",
+          "pmcid": "PMC12713554",
+          "cited_by": 0,
+          "abstract": "<h4>Introduction</h4>Occupational accidents involving exposure to biological material occur when workers come into contact with blood or other bodily fluids. The literature indicates that most of these events affect health professionals and could be prevented.<h4>Objectives</h4>To describe the epidemiological profile of occupational accidents involving exposure to biological material reported to t"
+        },
+        {
+          "title": "Data profile: the Korean Workers' Compensation-National Health Insurance Service (KoWorC-NHIS) cohort.",
+          "authors": "Min J, Kim EM, Kim J, Jang J, Choi Y, Kim I.",
+          "year": "2024",
+          "journal": "Epidemiology and health",
+          "doi": "10.4178/epih.e2024071",
+          "pmid": "39210786",
+          "pmcid": "PMC11826001",
+          "cited_by": 2,
+          "abstract": "The Korean Workers' Compensation-National Health Insurance Service (KoWorC-NHIS) cohort was established to investigate the longitudinal health outcomes of Korean workers who have been compensated for occupational injuries or diseases. This cohort study, which utilized data spanning from 2004 to 2015, merged workers' compensation insurance claim data with the National Health Insurance Database (NHI"
+        },
+        {
+          "title": "Association between working hours, income, and work-related injury among freelancers in Japan: a cross-sectional study.",
+          "authors": "Watanabe K, Yokoyama K, Tsutsumi A.",
+          "year": "2025",
+          "journal": "Journal of occupational health",
+          "doi": "10.1093/joccuh/uiaf032",
+          "pmid": "40511709",
+          "pmcid": "PMC12229265",
+          "cited_by": 1,
+          "abstract": "<h4>Objectives</h4>Limited empirical data are available regarding the safety of self-employed workers in Japan. This study investigated the associations between working hours, income, and work-related injuries among freelancers.<h4>Methods</h4>A cross-sectional study was conducted using data from an internet survey conducted in 2022. Self-employed individuals who did not work as employees or earn "
+        },
+        {
+          "title": "Factors for Returning to Work for Patients with Physical Disabilities and Brain Damage After Industrial Accidents.",
+          "authors": "Koo D, Choi JH, Choi ES, Park D.",
+          "year": "2025",
+          "journal": "Healthcare (Basel, Switzerland)",
+          "doi": "10.3390/healthcare14010074",
+          "pmid": "41517005",
+          "pmcid": "PMC12785851",
+          "cited_by": 0,
+          "abstract": "<b>Background/Objectives</b>: Return to work (RTW) after an industrial accident is crucial for an individual's well-being and socioeconomic recovery. This study investigated factors influencing RTW among workers who sustained physical or brain lesion-related disabilities following industrial accidents. <b>Methods</b>: Using five-year panel data (2018-2022) from the Panel Study of Workers' Compensa"
+        },
+        {
+          "title": "Comparison of workers' compensation systems in Singapore and Japan.",
+          "authors": "Chua KL, Tan AKW, Mori K, Nagano C, Horie S, Koh DSQ.",
+          "year": "2026",
+          "journal": "Journal of occupational health",
+          "doi": "10.1093/joccuh/uiag038",
+          "pmid": "42436617",
+          "pmcid": "PMC13464671",
+          "cited_by": 0,
+          "abstract": "<h4>Objectives</h4>Singapore and Japan have well-established workers' compensation systems that differ significantly in their structure and approach. We sought to identify key differences between the 2 systems, highlight successful practices for consideration, and critically assess the advantages and disadvantages of each approach.<h4>Methods</h4>A comparative analysis of workers' compensation sys"
+        },
+        {
+          "title": "The association between core functions of algorithmic management and work-related health problems: indications for effects beyond well-known psychosocial stressors.",
+          "authors": "Müller A, Danailova I, Ertel M, Gündel H, Heming M, Kemter A, Scheepers L, Röttgen C.",
+          "year": "2026",
+          "journal": "Frontiers in public health",
+          "doi": "10.3389/fpubh.2026.1886482",
+          "pmid": "42719120",
+          "pmcid": "PMC13553848",
+          "cited_by": 0,
+          "abstract": "<h4>Introduction</h4>Algorithmic management (AM) marks a transformation in work organization as managerial decisions increasingly rely on data-driven algorithms. While research suggests that AM may affect employee health, empirical evidence remains fragmented. This study examines whether associations between AM and work-related health impairments generalize across occupations.<h4>Methods</h4>Data "
+        },
+        {
+          "title": "Delivery app workers: working conditions and resistance to the control of digital platforms.",
+          "authors": "de Camargo CC, de Lucca SR.",
+          "year": "2025",
+          "journal": "Revista brasileira de medicina do trabalho : publicacao oficial da Associacao Nacional de Medicina do Trabalho-ANAMT",
+          "doi": "10.47626/1679-4435-2025-1493",
+          "pmid": "41078480",
+          "pmcid": "PMC12510467",
+          "cited_by": 0,
+          "abstract": "<h4>Introduction</h4>The article addresses the work mediated by digital platforms from the narratives of delivery deliverers in Campinas-São Paulo, Brazil.<h4>Objectives</h4>The objective of the study was the influence of algorithmic management on the activities of these workers, and the strategies of resistance to increasing exploitation.<h4>Methods</h4>Qualitative research. 100 platform riders w"
+        }
+      ]
+    },
+    {
+      "label": "EPMC6_measurement",
+      "query": "(\"data quality\" OR comparability OR \"measurement audit\" OR \"survey redesign\") AND (\"occupational accident\" OR \"occupational accidents\" OR \"work accident\" OR \"work accidents\" OR \"occupational injury\")",
+      "hitCount": 683,
+      "hits": [
+        {
+          "title": "Occupational injury patterns in a hospital-based cross-sectional study in Türkiye: sectoral characteristics, injury profiles, and determinants of multiple injuries (2019-2023).",
+          "authors": "Aydogan HC, Unat Öztürk Z, Yaşar Teke H.",
+          "year": "2026",
+          "journal": "Archives of public health = Archives belges de sante publique",
+          "doi": "10.1186/s13690-026-02121-9",
+          "pmid": "42902414",
+          "pmcid": "PMC13685222",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>Occupational accidents remain a major public health and economic burden, particularly in middle-income countries. While healthcare workers and high-energy industrial sectors are often examined separately, hospital-based injury data derived from forensic medical records provide a structured opportunity to compare sector-specific injury patterns within a unified analytical framewo"
+        },
+        {
+          "title": "Commuting Accidents and Sickness Absence Among Health and Social Care Workers in Spain: The Role of Age and Accident Characteristics.",
+          "authors": "de Las Heras JM, Fontaneda I, Sierra-Medina MJ, Camino MA.",
+          "year": "2026",
+          "journal": "Healthcare (Basel, Switzerland)",
+          "doi": "10.3390/healthcare14213709",
+          "pmid": "43028730",
+          "pmcid": "PMC13763373",
+          "cited_by": 0,
+          "abstract": "<h4>Background/objectives</h4>Commuting occupational accidents represent an important but comparatively understudied component of occupational risk among healthcare workers. This study aimed to characterise commuting accidents resulting in sickness absence among workers in the Spanish health and social care sector and to examine associations of age, sex, traffic involvement, commuting direction, a"
+        },
+        {
+          "title": "An Under-Recognized Burden: Occupational Injuries in Adolescents and Young Adults Presenting to Emergency Care in Türkiye.",
+          "authors": "Akkaya B, Cebeci C, Sarcan E, Erdem FŞ, Özcan AS, Aydın O, Öztürk B, Güngör A, Tuygun N.",
+          "year": "2026",
+          "journal": "American journal of industrial medicine",
+          "doi": "10.1002/ajim.70100",
+          "pmid": "42231819",
+          "pmcid": "PMC13350433",
+          "cited_by": 0,
+          "abstract": "<h4>Objective</h4>Occupational injuries in adolescents and young adults are a significant public health burden. This study aims to evaluate the clinical characteristics, injury patterns, and outcomes of young workers presenting to a pediatric emergency department in Ankara, the capital of Türkiye.<h4>Methods</h4>This retrospective study analyzed 192 young workers (aged 14-21 years) who presented t"
+        },
+        {
+          "title": "e-Health in Occupational Accident Management: Insights From Nursing Practice Using the Digitalized Omaha System.",
+          "authors": "Kayacan NS, Aktas E.",
+          "year": "2026",
+          "journal": "Computers, informatics, nursing : CIN",
+          "doi": "10.1097/cin.0000000000001534",
+          "pmid": "42012387",
+          "pmcid": null,
+          "cited_by": 0,
+          "abstract": "Occupational accidents remain a critical public health concern globally and are especially prevalent in Türkiye. Integrating standardized nursing classification systems into electronic health records presents an opportunity to improve data quality, care coordination, and evidence-based decision-making. This study aimed to evaluate the clinical and informatics utility of the Omaha System, integrate"
+        },
+        {
+          "title": "Factors associated with prolonged work absence after occupational injuries in Chile.",
+          "authors": "Alvear-Vega S, Vargas-Garrido H, Núñez-Delafuente H.",
+          "year": "2026",
+          "journal": "BMC public health",
+          "doi": "10.1186/s12889-026-29402-w",
+          "pmid": "43104445",
+          "pmcid": "PMC13813400",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>Prolonged work absence following an occupational injury has important personal, social, and economic consequences, including social isolation, depression, reduced income, and diminished quality of life. Despite its relevance, the demographic, clinical, and injury-related factors associated with prolonged work absence remain insufficiently understood. This study aimed to identify"
+        },
+        {
+          "title": "Occupational accident fatalities in Brazil: A time series study from 2011 to 2021.",
+          "authors": "Paiva REDA, de Morais TNB, Costa KTDS, Moioli RC, Oliveira AGRDC, de Andrade FB.",
+          "year": "2025",
+          "journal": "PloS one",
+          "doi": "10.1371/journal.pone.0321550",
+          "pmid": "40238845",
+          "pmcid": "PMC12002465",
+          "cited_by": 3,
+          "abstract": "In Brazil, accidents at work generate temporary or permanent disability or death, with 2,556 deaths in 2021. The objective of this work is to evaluate the lethality rate due to formal work accidents in relation to the Brazilian regions, in the historical series of 2011 and 2021. An ecological time series analysis using secondary data from reports of accidents at work available from the National In"
+        },
+        {
+          "title": "Exploring the Relationship Between Smartphone Addiction, Attention Difficulties, and Occupational Accident Risk Among Health Science Interns: A Cross-Sectional Study.",
+          "authors": "Kiliç M, Uslukiliç G, Melez Y, Türksoy VA.",
+          "year": "2025",
+          "journal": "Indian journal of occupational and environmental medicine",
+          "doi": "10.4103/ijoem.ijoem_104_25",
+          "pmid": "41710688",
+          "pmcid": "PMC12912521",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>The widespread use of smartphones among healthcare students raises concerns about cognitive and occupational safety impacts. This study aimed to examine the relationships between smartphone addiction, attention difficulties, and susceptibility to occupational accidents among university students in health science internships.<h4>Methods</h4>A cross-sectional study was conducted i"
+        },
+        {
+          "title": "Risks of accidents involving biological material in Primary Care: analysis of the state of São Paulo (2020-2024).",
+          "authors": "Panebianco D, Demarchi G, da Costa GR, Viana LP, Curvello MAS, Enohi RT.",
+          "year": "2025",
+          "journal": "Revista brasileira de medicina do trabalho : publicacao oficial da Associacao Nacional de Medicina do Trabalho-ANAMT",
+          "doi": "10.47626/1679-4435-2025-1480",
+          "pmid": "41078479",
+          "pmcid": "PMC12510469",
+          "cited_by": 0,
+          "abstract": "<h4>Introduction</h4>Work accidents due to exposure to biomaterials represent a common risk in the routine of primary health care professionals, due to insufficient training and partial adherence to biosafety standards.<h4>Objectives</h4>To identify, between 2020 and 2024, the risk factors associated with work accidents involving exposure to biological material in Primary Health Care and Family He"
+        },
+        {
+          "title": "Causal factors and configuration paths for chemical occupational accidents: grounded theory and fsQCA analysis of 154 cases in China.",
+          "authors": "Wang Y, Zheng C, Wang L.",
+          "year": "2025",
+          "journal": "Frontiers in public health",
+          "doi": "10.3389/fpubh.2025.1713532",
+          "pmid": "41601995",
+          "pmcid": "PMC12833256",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>Chemical occupational accidents remain a critical threat to worker safety in China, but existing research has often failed to capture the complex, nonlinear, multi-factor coupling mechanisms underlying accident causation.<h4>Methods</h4>This mixed-methods study analyzed 154 Chinese chemical occupational accident cases by integrating grounded theory and fuzzy-set qualitative comp"
+        },
+        {
+          "title": "Occupational health and safety among farmers: a comprehensive study in Central Anatolia, Turkey.",
+          "authors": "Ekmekci M, Yaman S.",
+          "year": "2024",
+          "journal": "BMC public health",
+          "doi": "10.1186/s12889-024-20249-7",
+          "pmid": "39379899",
+          "pmcid": "PMC11460113",
+          "cited_by": 4,
+          "abstract": "<h4>Background</h4>The agricultural sector is vital for food production, economic stability, and environmental sustainability. However, it also poses significant occupational health and safety challenges due to factors such as heavy machinery usage, exposure to chemicals, and challenging environmental conditions.<h4>Method</h4>This cross-sectional study involved 366 farmers affiliated with the Yoz"
+        },
+        {
+          "title": "The Role of Preoperative Antibiotics in Osteosynthesis of the Hand and Wrist: A Retrospective Analysis.",
+          "authors": "Hunziker A, Kaech I, Gahl B, Mende K, Schaefer DJ, Kaempfen A.",
+          "year": "2025",
+          "journal": "Journal of clinical medicine",
+          "doi": "10.3390/jcm14248877",
+          "pmid": "41464781",
+          "pmcid": "PMC12734319",
+          "cited_by": 0,
+          "abstract": "<b>Background</b>: Preventing postoperative infections in hand surgery is an important factor for achieving sustainable results of surgical procedures. To prevent infections, especially when implants are used, preoperative prophylactic antibiotics are applied in adherence to predominantly national guidelines, which are not specifically tailored to hand surgery. However, several studies related to "
+        },
+        {
+          "title": "Clinical, social, and situational determinants of prolonged recovery after commuting.",
+          "authors": "Vargas-Garrido H, Alvear-Vega S, Núñez-Delafuente H.",
+          "year": "2026",
+          "journal": "Archives of public health = Archives belges de sante publique",
+          "doi": "10.1186/s13690-026-01940-0",
+          "pmid": "42249423",
+          "pmcid": "PMC13463786",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>Prolonged recovery from work following commuting accidents entails substantial personal, social, and economic costs; however, the social and health determinants of delayed recovery remain comparatively underexplored. Identifying factors associated with extended recovery is essential for informing prevention strategies and strengthening return-to-work policies.<h4>Methods</h4>Adm"
+        },
+        {
+          "title": "Occupational health outcomes among migrant and non-migrant construction workers: A systematic review and narrative synthesis.",
+          "authors": "Prabhala J, Minhas S, Levine E, Park C, Caplan S, Mitchell R, Zimmerman C, Wang X, Rydberg J, Mak J, Banning S, Bhambhani V, Jayram D, Buller AM, Stoklosa H.",
+          "year": "2026",
+          "journal": "PLOS global public health",
+          "doi": "10.1371/journal.pgph.0007624",
+          "pmid": "43024639",
+          "pmcid": "PMC13766298",
+          "cited_by": 0,
+          "abstract": "Construction remains one of the world's most hazardous industries, with migrants comprising a substantial part of its workforce. Little evidence exists on occupational health disparities between migrant and non-migrant construction workers. This review compares occupational health outcomes between these two groups to inform equitable worker protection strategies. Following PRISMA guidelines, we sy"
+        },
+        {
+          "title": "Epidemiology of work-related musculoskeletal disorders in Brazil, 2007-2021.",
+          "authors": "Rosa GORDS, Hillesheim D, Ruiz RC, Menegon FA, Menegon LDS.",
+          "year": "2026",
+          "journal": "Revista brasileira de medicina do trabalho : publicacao oficial da Associacao Nacional de Medicina do Trabalho-ANAMT",
+          "doi": "10.47626/1679-4435-2026-1447",
+          "pmid": "42499562",
+          "pmcid": "PMC13398000",
+          "cited_by": 0,
+          "abstract": "<h4>Introduction</h4>The intensification of labor exploitation contributes to the occurrence of work-related health conditions. In this context, the increasing prevalence of repetitive strain injuries (RSIs) and work-related musculoskeletal disorders (WMSDs) represents a major concern for the health of Brazilian workers.<h4>Objectives</h4>To describe the epidemiological profile and prevalence rate"
+        },
+        {
+          "title": "Accidents in the Chemical Industry: A Scoping Review Focused on Causal Factors.",
+          "authors": "Babić Ž, Veledar E, Franić Z, Šakić F, Dobaja Borak M, Šarc L, Macan J, Brvar M.",
+          "year": "2026",
+          "journal": "American journal of industrial medicine",
+          "doi": "10.1002/ajim.70130",
+          "pmid": "42638229",
+          "pmcid": "PMC13740933",
+          "cited_by": 1,
+          "abstract": "<h4>Background</h4>Although occupational safety in the chemical industry is an area of ongoing research worldwide, chemical incidents continue to occur, indicating the need to review the causes, assist in safety management, and identify problems in the quality of reporting.<h4>Methods</h4>A systematic search of studies published in English between January 1, 2000 and August 31, 2025 was conducted "
+        }
+      ]
+    },
+    {
+      "label": "EPMC7_dutch_arbeidsongevallen",
+      "query": "(arbeidsongevallen OR \"arbeidsongevallen\")",
+      "hitCount": 8,
+      "hits": [
+        {
+          "title": "COVID-19 en verwikkelingen vaccinatie: beroepsziekte, arbeidsongeval?",
+          "authors": "Vandeweerdt M.",
+          "year": "2021",
+          "journal": "Tijdschrift voor bedrijfs- en verzekeringsgeneeskunde",
+          "doi": "10.1007/s12498-021-1393-3",
+          "pmid": "34127884",
+          "pmcid": "PMC8190758",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "1 Inleiding",
+          "authors": "Mackenbach J, Stronks K.",
+          "year": "2016",
+          "journal": "Volksgezondheid en gezondheidszorg",
+          "doi": null,
+          "pmid": null,
+          "pmcid": "PMC7121304",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "World at work: bricklayers and bricklayers' assistants.",
+          "authors": "van der Molen HF, Veenstra SJ, Sluiter JK, Frings-Dresen MH.",
+          "year": "2004",
+          "journal": "Occupational and environmental medicine",
+          "doi": "10.1136/oem.2002.001750",
+          "pmid": "14691281",
+          "pmcid": "PMC1757818",
+          "cited_by": 10,
+          "abstract": ""
+        },
+        {
+          "title": "Respiratoire aandoeningen",
+          "authors": "Bobbaers H, Frans E, Stockman W, Verleden G, Verwaest C.",
+          "year": "2014",
+          "journal": "Intensieve geneeskunde",
+          "doi": null,
+          "pmid": null,
+          "pmcid": "PMC7120773",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "[Introduction to the study of work accidents].",
+          "authors": "VAN HECKE W, VAN HOOREBEKE F.",
+          "year": "1953",
+          "journal": "Belgisch tijdschrift voor geneeskunde",
+          "doi": null,
+          "pmid": "13066426",
+          "pmcid": null,
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Mortality due to unintentional injuries in The Netherlands, 1950-1995.",
+          "authors": "van Beeck EF, Looman CW, Mackenbach JP.",
+          "year": "1998",
+          "journal": "Public health reports (Washington, D.C. : 1974)",
+          "doi": null,
+          "pmid": "9769768",
+          "pmcid": "PMC1308414",
+          "cited_by": 14,
+          "abstract": "<h4>Objective</h4>To detect and explain changing trends in incidence, case fatality rates, and mortality for unintentional injuries in the Netherlands for the years 1950 through 1995.<h4>Methods</h4>Using national registry data, the authors analyzed trends in traffic injuries, occupational injuries, and home and leisure injuries.<h4>Results</h4>Between 1950 and 1970, mortality from unintentional i"
+        },
+        {
+          "title": "6 Preventie en publieke gezondheidszorg",
+          "authors": null,
+          "year": "2013",
+          "journal": "De Nederlandse gezondheidszorg",
+          "doi": null,
+          "pmid": null,
+          "pmcid": "PMC7120139",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Gezondheid van de Nederlandse bevolking",
+          "authors": "Mackenbach J.",
+          "year": "2013",
+          "journal": "Volksgezondheid en gezondheidszorg",
+          "doi": null,
+          "pmid": null,
+          "pmcid": "PMC7120741",
+          "cited_by": 0,
+          "abstract": ""
+        }
+      ]
+    },
+    {
+      "label": "EPMC8_survey_injury_general",
+      "query": "(TITLE:survey OR TITLE:self-reported) AND (TITLE:\"work-related injury\" OR TITLE:\"occupational injury\" OR TITLE:\"work injury\" OR TITLE:\"occupational accident\")",
+      "hitCount": 33,
+      "hits": [
+        {
+          "title": "Burden, Body Region Distribution, and Ergonomic Stressor Correlates of Self-Reported Work-Related Injury Among Municipal Solid Waste Collectors in the Gambia: A Cross-Sectional Study of Two Urban Councils.",
+          "authors": "Barrow A, Y Bojang E, Kinteh B, Badjan M, Jallow A, Badjie M.",
+          "year": "2026",
+          "journal": "Environmental health insights",
+          "doi": "10.1177/11786302261504894",
+          "pmid": "43061299",
+          "pmcid": "PMC13782655",
+          "cited_by": 0,
+          "abstract": "<h4>Objective</h4>We examined self-reported work-related injury and its association with ergonomic stressors among municipal solid waste collectors in The Gambia.<h4>Methods</h4>In a 2020 cross-sectional survey at Brikama Area Council (n=98) and Kanifing Municipal Council (n=107), we modelled the number of anatomical regions with a reported injury over 12 months (0 to 9) against a six-item ergonom"
+        },
+        {
+          "title": "Exposure to Psychosocial Work Factors and Occupational Injury and Its Severity: Prospective Associations Among Employees in the French National Working Conditions Survey.",
+          "authors": "Bertrais S, Niedhammer I.",
+          "year": "2025",
+          "journal": "American journal of industrial medicine",
+          "doi": "10.1002/ajim.23723",
+          "pmid": "40211806",
+          "pmcid": "PMC12070141",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>The few prospective studies on the associations between psychosocial work factors and occupational injury in the general working population provide little information on multiple exposures, injury severity, and gender differences. This study aimed to address these points.<h4>Methods</h4>The study was based on prospective data from the nationwide Working Conditions survey on a re"
+        },
+        {
+          "title": "Work-related injury burden, workers' compensation claim filing, and barriers: Results from a statewide survey of janitors.",
+          "authors": "Anderson NJ, Smith CK, Foley MP.",
+          "year": "2022",
+          "journal": "American journal of industrial medicine",
+          "doi": "10.1002/ajim.23319",
+          "pmid": "34897753",
+          "pmcid": "PMC9300089",
+          "cited_by": 8,
+          "abstract": "<h4>Background</h4>Janitors are a low-wage, ethnically and linguistically diverse, hard-to-reach population of workers with a high burden of occupational injury and illness.<h4>Methods</h4>Data from an extensive multimodal (mail, phone, web) survey of janitors in Washington State were analyzed to characterize their working conditions and occupational health experiences. The survey included questio"
+        },
+        {
+          "title": "Self-Reported Work-Related Injury or Illness - Washington, 2011-2014.",
+          "authors": "Marcum JL, Chin B, Anderson NJ, Bonauto DK.",
+          "year": "2017",
+          "journal": "MMWR. Morbidity and mortality weekly report",
+          "doi": "10.15585/mmwr.mm6611a6",
+          "pmid": "28333911",
+          "pmcid": "PMC5657884",
+          "cited_by": 4,
+          "abstract": ""
+        },
+        {
+          "title": "Relationship between occupational injury and gig work experience in Japanese workers during the COVID-19 pandemic: a cross-sectional internet survey.",
+          "authors": "Morita Y, Kandabashi K, Kajiki S, Saito H, Muto G, Tabuchi T.",
+          "year": "2022",
+          "journal": "Industrial health",
+          "doi": "10.2486/indhealth.2022-0012",
+          "pmid": "35545553",
+          "pmcid": "PMC9453566",
+          "cited_by": 7,
+          "abstract": "This study evaluated the relationship between occupational injury risk and gig work, which included the exchange of labor for money between individuals or companies via digital platforms. As Japan has experienced a severe economic decline during the coronavirus disease 2019 (COVID-19) pandemic, an increasing number of individuals have engaged in gig work. While few studies have evaluated occupatio"
+        },
+        {
+          "title": "The effect of subcontractor status on occupational injury and disease incidence: a cross-sectional study using the 9th Occupational Safety and Health Company Survey.",
+          "authors": "Moon J.",
+          "year": "2022",
+          "journal": "International archives of occupational and environmental health",
+          "doi": "10.1007/s00420-022-01858-4",
+          "pmid": "35359183",
+          "pmcid": null,
+          "cited_by": 1,
+          "abstract": "<h4>Background</h4>Despite the efforts of contractors to identify and reduce any occupational risk that exists in subcontracted works, if the associated risks cannot be eliminated and reduced and subcontractors have to take risks, this situation can be called 'risk transfer.' The hypothesis of this study is that the contractor-subcontractor status of a company affects the risk of occupational inju"
+        },
+        {
+          "title": "Occupational injury and psychological distress among U.S. workers: The National Health Interview Survey, 2004-2016.",
+          "authors": "Gu JK, Charles LE, Fekedulegn D, Ma CC, Violanti JM, Andrew ME.",
+          "year": "2020",
+          "journal": "Journal of safety research",
+          "doi": "10.1016/j.jsr.2020.06.002",
+          "pmid": "32951785",
+          "pmcid": "PMC7753949",
+          "cited_by": 21,
+          "abstract": "<h4>Introduction</h4>Injuries at work may negatively influence mental health due to lost or reduced working hours and financial burden of treatment. Our objective was to investigate, in U.S. workers (a) the prevalence of serious psychological distress (SPD) by injury status (occupational, non-occupational, and no injury) and injury characteristics, and (b) the association between injury status and"
+        },
+        {
+          "title": "Shift Work and Occupational Accident Absence in Belgium: Findings from the Sixth European Working Condition Survey.",
+          "authors": "Alali H, Braeckman L, Van Hecke T, Abdel Wahab M.",
+          "year": "2018",
+          "journal": "International journal of environmental research and public health",
+          "doi": "10.3390/ijerph15091811",
+          "pmid": "30135375",
+          "pmcid": "PMC6163596",
+          "cited_by": 8,
+          "abstract": "(1) Background: Irregular and non-standard work arrangements have become a serious determinant to the health and safety of workers. The aim of this study is to investigate the relationship between shift work and occupational accident absence. A representative Belgian sample considering several sociodemographic and work characteristics is used. (2) Methods: This study is based on the data of the si"
+        },
+        {
+          "title": "Occupational injury trends in the Canadian workforce: An examination of the Canadian community health survey.",
+          "authors": "Nowrouzi-Kia B, Baig A, Li A, Casole J, Chai E.",
+          "year": "2019",
+          "journal": "International journal of critical illness and injury science",
+          "doi": "10.4103/ijciis.ijciis_43_18",
+          "pmid": "30989066",
+          "pmcid": "PMC6423929",
+          "cited_by": 4,
+          "abstract": "<h4>Background</h4>Previous studies suggest that various factors including the type of occupation, employment status, and level of education have significant associations with the rates of occupational injuries. The aim of this study was to assess the impact of demographics, such as age and gender, and various occupational factors on the rate of occupational injuries for a 14-year period from 2001"
+        },
+        {
+          "title": "Are Workplace Psychosocial Factors Associated With Work-Related Injury in the US Workforce?: National Health Interview Survey, 2010.",
+          "authors": "Farnacio Y, Pratt ME, Marshall EG, Graber JM.",
+          "year": "2017",
+          "journal": "Journal of occupational and environmental medicine",
+          "doi": "10.1097/jom.0000000000001143",
+          "pmid": "28991808",
+          "pmcid": null,
+          "cited_by": 10,
+          "abstract": "<h4>Introduction</h4>Psychosocial hazards in the workplace may adversely impact occupational and general health, including injury risk.<h4>Methods</h4>Among 16,417 adult workers in the 2010 National Health Interview Survey Occupational Health Supplement, weighted prevalence estimates were calculated for work-related injuries (WRI) and any injuries. The association between injury and psychosocial o"
+        },
+        {
+          "title": "Socioeconomic inequalities and occupational injury disability in china: a population-based survey.",
+          "authors": "Wang H, Chen G, Wang Z, Zheng X.",
+          "year": "2015",
+          "journal": "International journal of environmental research and public health",
+          "doi": "10.3390/ijerph120606006",
+          "pmid": "26030469",
+          "pmcid": "PMC4483683",
+          "cited_by": 7,
+          "abstract": "<h4>Objective</h4>To estimate the prevalence of occupational injury disability (OID) and to examine the socioeconomic status of OID in China.<h4>Methods</h4>The data derived from the China National Sample Survey on Disability in 2006 involving people aged 16-59 years old. Descriptive statistics are used to measure OID's prevalence, and a binary logistic regression is used to identify the risk fact"
+        },
+        {
+          "title": "Role of working conditions in the explanation of occupational inequalities in work injury: findings from the national French SUMER survey.",
+          "authors": "Niedhammer I, Lesuffleur T, Labarthe G, Chastang JF.",
+          "year": "2018",
+          "journal": "BMC public health",
+          "doi": "10.1186/s12889-018-5254-7",
+          "pmid": "29530016",
+          "pmcid": "PMC5848457",
+          "cited_by": 20,
+          "abstract": "<h4>Background</h4>Social inequalities in work injury have been observed but explanations are still missing. The objectives of this study were to evaluate the contribution of working conditions in the explanation of social inequalities in work injury in a national representative sample of employees.<h4>Methods</h4>The study was based on the cross-sectional sample of the national French survey SUME"
+        },
+        {
+          "title": "Psychosocial factors at work and occupational injury: results from the French national SUMER survey.",
+          "authors": "Lesuffleur T, Chastang JF, Sandret N, Niedhammer I.",
+          "year": "2015",
+          "journal": "Journal of occupational and environmental medicine",
+          "doi": "10.1097/jom.0000000000000345",
+          "pmid": "25742532",
+          "pmcid": null,
+          "cited_by": 14,
+          "abstract": "<h4>Objective</h4>This study aims at exploring the associations between psychosocial work factors and occupational injury.<h4>Methods</h4>The study was based on 46,962 employees of the French national representative survey SUMER 2010. The associations between psychosocial work factors and occupational injury/absence duration for injury within the last year were studied using weighted logistic and "
+        },
+        {
+          "title": "Occupational injury proneness in young workers: a survey in stone quarries.",
+          "authors": "Saha A, Sadhu HG.",
+          "year": "2014",
+          "journal": "Journal of occupational health",
+          "doi": "10.1539/joh.12-0150-oa",
+          "pmid": "23812029",
+          "pmcid": null,
+          "cited_by": 8,
+          "abstract": "<h4>Objectives</h4>Workplace injuries are of concern in adolescent and child workers. The factors of such injuries are important for injury prevention. This study explored the predictors of injury in such workers.<h4>Methods</h4>This study was carried out in stone quarries and included 147 children and adolescent workers (81 males and 66 females). The mean age of the subjects was 11.3 years. An in"
+        },
+        {
+          "title": "The Relationship between Waist Circumference and Work-related Injury in Reference to the Fourth Korea National Health and Nutrition Examination Survey.",
+          "authors": "Kim SK, Son JM, So JY, Kim H, Lee K, Oh SS, Ko SB.",
+          "year": "2013",
+          "journal": "Annals of occupational and environmental medicine",
+          "doi": "10.1186/2052-4374-25-29",
+          "pmid": "24472303",
+          "pmcid": "PMC3923331",
+          "cited_by": 0,
+          "abstract": "<h4>Objective</h4>This study aims to investigate the relationship between waist circumference and work-related injury in reference to the fourth Korea National Health and Nutrition Examination Survey.<h4>Methods</h4>By analyzing data from the fourth Korea National Health and Nutrition Examination Survey conducted from 2007 to 2009, we estimated the rate of injury experience according to socioecono"
+        }
+      ]
+    },
+    {
+      "label": "EPMC9_ESS_survey",
+      "query": "(\"European Survey on Working Conditions\" OR \"Labour Force Survey\") AND (\"accident\" OR \"injury\") AND (occupational OR work-related)",
+      "hitCount": 298,
+      "hits": [
+        {
+          "title": "Workforce Safety Vulnerabilities in Pakistan's Construction Sector.",
+          "authors": "Umair M, Yousuf MU.",
+          "year": "2026",
+          "journal": "Annals of global health",
+          "doi": "10.5334/aogh.5077",
+          "pmid": "42005447",
+          "pmcid": "PMC13089374",
+          "cited_by": 0,
+          "abstract": "<i>Background:</i> The construction workforce drives infrastructure growth in Pakistan but faces severe occupational safety and health (OSH) risks, including high injury rates and poor protection. These vulnerabilities threaten worker well-being and jeopardize sustainable development. <i>Objective:</i> This study investigates OSH vulnerabilities among construction workers in Pakistan and identifie"
+        },
+        {
+          "title": "Occupational health outcomes among migrant and non-migrant construction workers: A systematic review and narrative synthesis.",
+          "authors": "Prabhala J, Minhas S, Levine E, Park C, Caplan S, Mitchell R, Zimmerman C, Wang X, Rydberg J, Mak J, Banning S, Bhambhani V, Jayram D, Buller AM, Stoklosa H.",
+          "year": "2026",
+          "journal": "PLOS global public health",
+          "doi": "10.1371/journal.pgph.0007624",
+          "pmid": "43024639",
+          "pmcid": "PMC13766298",
+          "cited_by": 0,
+          "abstract": "Construction remains one of the world's most hazardous industries, with migrants comprising a substantial part of its workforce. Little evidence exists on occupational health disparities between migrant and non-migrant construction workers. This review compares occupational health outcomes between these two groups to inform equitable worker protection strategies. Following PRISMA guidelines, we sy"
+        },
+        {
+          "title": "Large language model exposure and precarious occupations: Unpacking relationships in the Canadian labor force.",
+          "authors": "Jetha A, Liao Q, Smith P, Vu V, Biswas A, Smith B, Vahid Shahidi F.",
+          "year": "2026",
+          "journal": "Scandinavian journal of work, environment & health",
+          "doi": "10.5271/sjweh.4312",
+          "pmid": "42234653",
+          "pmcid": "PMC13555092",
+          "cited_by": 0,
+          "abstract": "<h4>Objective</h4>The adoption of digital technologies has historically impacted the most precarious occupations and contributed to widening labor market inequities. Large language models (LLM) may reshape this relationship. This study examines the association between occupational exposure to LLM and occupational precarity.<h4>Methods</h4>Using Canada's Labour Force Survey, occupational exposure t"
+        },
+        {
+          "title": "Trends in occupational fall incidence in Japan, 2014-2021: A nationwide study.",
+          "authors": "Watanabe K, Kawachi I, Zaitsu M.",
+          "year": "2026",
+          "journal": "Journal of safety research",
+          "doi": "10.1016/j.jsr.2026.07.005",
+          "pmid": "42744503",
+          "pmcid": null,
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>The incidence of occupational falls in Japan increased 9% over the past decade from 2014 to 2021. Occupational falls are increasing in aging workforces; however, surveillance systems rely largely on crude incidence rates that do not account for demographic changes over time. We estimated age standardized and age-sex standardized incidence rates of occupational falls in Japan, an"
+        },
+        {
+          "title": "Prevalence and associated factors of occupational injuries among garment and textile workers: Evidence from the Bangladesh Labour Force Survey 2016-17.",
+          "authors": "Tariqujjaman M, Tanha AF, Hossain MA, Hares A, Rahaman MM, Sultana N, Ferdous F, Hasan MM, Azad MR.",
+          "year": "2025",
+          "journal": "PloS one",
+          "doi": "10.1371/journal.pone.0332624",
+          "pmid": "40966211",
+          "pmcid": "PMC12445486",
+          "cited_by": 1,
+          "abstract": "Annually, numerous workers face job loss, injuries, and fatalities due to various occupational injuries (OIs). However, less is known regarding the burden of OIs and their associated factors in the textile and garment industries in Bangladesh. This study aimed to determine the prevalence of OI and the individual and job-related factors associated with OI among textile and garment workers in Bangla"
+        },
+        {
+          "title": "Impact of COVID-19 on mental disorder claims among healthcare workers.",
+          "authors": "Puyat JH, Banal MA, Vigo D, McLeod CB.",
+          "year": "2026",
+          "journal": "Occupational medicine (Oxford, England)",
+          "doi": "10.1093/occmed/kqag002",
+          "pmid": "41806394",
+          "pmcid": "PMC13095214",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>Healthcare workers (HCWs) face ongoing mental health challenges, which were aggravated during the COVID-19 pandemic due to increased workloads, exposure to trauma and heightened infection risks. Although self-reported data have indicated elevated mental health symptoms among HCWs, there is limited evidence based on official workers' compensation claims to assess the true extent "
+        },
+        {
+          "title": "What explains the provision of health insurance by Indonesian employers? A trend analysis of the National Labour Force Survey 2018-2022.",
+          "authors": "Khoe LC, Mansyur M, Wiseman V, Asante A.",
+          "year": "2024",
+          "journal": "Health policy and planning",
+          "doi": "10.1093/heapol/czae053",
+          "pmid": "38953287",
+          "pmcid": "PMC11308606",
+          "cited_by": 2,
+          "abstract": "Indonesian laws mandate that every employer should provide health insurance and work accident insurance to their employees. Nevertheless, there is a significant gap in the coverage of employer-sponsored insurance among Indonesian workers. This study examines the coverage of employer-sponsored insurance and work accident insurance and analyses the characteristics of the uninsured working population"
+        },
+        {
+          "title": "Living with extreme weather: Health vulnerabilities and everyday adaptations of informal outdoor workers in urban Vietnam.",
+          "authors": "Vu AN, Nguyen LD, Rigg J.",
+          "year": "2026",
+          "journal": "Global environmental change : human and policy dimensions",
+          "doi": "10.1016/j.gloenvcha.2026.103235",
+          "pmid": "43042432",
+          "pmcid": "PMC7619734",
+          "cited_by": 0,
+          "abstract": "Climate change has intensified health risks for informal outdoor workers in the Global South, whose exposure to extreme weather is compounded by systemic marginalisation, economic precarity, and limited access to healthcare. Yet dominant climate-health research and adaptation policies remain shaped by technocratic, model-driven approaches that obscure the situated experiences and adaptive repertoi"
+        },
+        {
+          "title": "What's Needed for a Migraine Cost-Of-Illness Study in Aotearoa New Zealand: Review of Data Sources and Gaps.",
+          "authors": "Imlach F, Tsaregorodtseva S, Irurzun-Lopez M, Leung W, Chan C, Bose R.",
+          "year": "2026",
+          "journal": "Journal of the Royal Society of New Zealand",
+          "doi": "10.1002/snz2.70055",
+          "pmid": "42158933",
+          "pmcid": "PMC13182912",
+          "cited_by": 1,
+          "abstract": "Cost of illness (COI) studies are used to quantify the economic burden of disease on health systems, employers and society, and identify where costs may be saved by improvements in disease management. Many migraine COI studies have been published internationally but none have included data from Aotearoa New Zealand (NZ), despite the known high prevalence and individual health burden of migraine. A"
+        },
+        {
+          "title": "Excluding nonuniversity-certified professionals from Spain's personal training sector: a narrative review of epidemiological, legal, and economic implications.",
+          "authors": "Quesada-Fernández G, Carrasco SJ, Muñoz-López M, Gutiérrez-García M, López-Gil JF.",
+          "year": "2026",
+          "journal": "Health policy OPEN",
+          "doi": "10.1016/j.hpopen.2026.100186",
+          "pmid": "42926895",
+          "pmcid": "PMC13694889",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>Spain is considering restricting personal training to university graduates, which would exclude vocationally trained professionals (NUCPs).<h4>Objectives</h4>To conduct an exploratory policy scenario analysis, integrating narrative evidence synthesis, descriptive epidemiology, legal proportionality assessment, and economic modeling, to examine potential public health, legal, and"
+        },
+        {
+          "title": "Occupational health services in Poland during the COVID-19 pandemic.",
+          "authors": "Marcinkiewicz A, Szkiela M.",
+          "year": "2024",
+          "journal": "International journal of occupational medicine and environmental health",
+          "doi": "10.13075/ijomeh.1896.02349",
+          "pmid": "39632736",
+          "pmcid": "PMC11661017",
+          "cited_by": 0,
+          "abstract": "<h4>Objectives</h4>This publication analyses the activities of physicians and occupational medicine units in Poland during this period.<h4>Material and methods</h4>The analysis of the number of physicians and units of occupational medicine and the preventive and judicial activities they carried out was based on the MZ-35 and MZ-35A statistical forms, which constitute mandatory medical reporting.<h"
+        },
+        {
+          "title": "Assessing postural loads and musculoskeletal disorders in saffron harvesters: a prospective repeated-measures observational study using an agricultural-specific tool.",
+          "authors": "Jalali M, Fazeli SP, Esmaeili SV, Niroumand M, Esmaeili R.",
+          "year": "2026",
+          "journal": "Scientific reports",
+          "doi": "10.1038/s41598-026-52379-w",
+          "pmid": "42106436",
+          "pmcid": "PMC13346488",
+          "cited_by": 0,
+          "abstract": "Musculoskeletal disorders (MSDs) represent one of the most prevalent occupational health challenges worldwide, particularly in agricultural sectors where workers are engaged in physically demanding tasks. Saffron harvesting, characterized by prolonged squatting, bending, and repetitive hand movements, imposes considerable biomechanical strain on workers, placing them at elevated risk for MSDs. Thi"
+        },
+        {
+          "title": "Inequitable morbidity and injuries burden among informal sector workers in an urban area in Dhaka: a retrospective analysis of Médecins Sans Frontières occupational health clinics, Bangladesh, 2014-2023.",
+          "authors": "Caleo G, Sadique S, Malden D, Dada M, Joseph J, Velivela K, Chowdhury SM, Mayienga C, Shenjuti T, Sadacharamani G, Masum RR, Sherlock M, Atim H, Keating P.",
+          "year": "2025",
+          "journal": "BMC public health",
+          "doi": "10.1186/s12889-025-26046-0",
+          "pmid": "41469981",
+          "pmcid": "PMC12865996",
+          "cited_by": 1,
+          "abstract": "INTRODUCTION: In Bangladesh, 85% of the workforce is employed in the informal sector, characterised by unsafe working conditions, low wages, and a lack of social and labour protections. Evidence on the health and occupational injuries faced by informal sector workers is limited. This study assessed the health status of informal sector workers in Dhaka’s Kamrangirchar area, where Médecins Sans Fron"
+        },
+        {
+          "title": "Towards Inclusive Fiscal Policy: A Disability-Responsive Taxation Framework for Equity and Economic Empowerment",
+          "authors": "Willie M, Jikwana S, Mnyaka O, Chitha W, Dyantyi K.",
+          "year": "2026",
+          "journal": "International journal of environmental research and public health",
+          "doi": null,
+          "pmid": null,
+          "pmcid": "PMC13299226",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Occupational Safety and Health Risks of Informal Waste Workers in Nepal: A Mapping Review.",
+          "authors": "Badal S, Holland K, Foster M, Le AB.",
+          "year": "2025",
+          "journal": "Safety and health at work",
+          "doi": "10.1016/j.shaw.2025.07.003",
+          "pmid": "41048863",
+          "pmcid": "PMC12490556",
+          "cited_by": 1,
+          "abstract": "<h4>Background</h4>Informal waste workers (IWWs) are a crucial yet under-protected worker population. IWWs in low- and middle-income countries encounter numerous occupational safety and health (OSH) hazards but are without regulatory protections. In Nepal, rapid urbanization and inadequate waste management systems have led to thousands of IWWs. The objective of this mapping review is to synthesize"
+        }
+      ]
+    },
+    {
+      "label": "EPMC10_recall",
+      "query": "(recall bias OR retrospective) AND (\"occupational accident\" OR \"work accident\" OR \"occupational injury\") AND survey",
+      "hitCount": 487,
+      "hits": [
+        {
+          "title": "Reported occupational accidents, injury profiles, and associated factors among palm oil workers in Indonesia: a cross-sectional exploratory analysis.",
+          "authors": "Waren A, Sunjaya DK, Raksanagara AS, Soemarko DS.",
+          "year": "2026",
+          "journal": "Journal of occupational medicine and toxicology (London, England)",
+          "doi": "10.1186/s12995-026-00537-1",
+          "pmid": "43040417",
+          "pmcid": "PMC13776212",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>Palm oil production combines manual plantation work with mechanised mill processing, creating heterogeneous occupational hazards. This secondary analysis of a previously reported sample adds recorded injury profiles by assigned work activity and a temporally cautious exploratory model of factors associated with self-reported occupational accidents.<h4>Methods</h4>In this cross-s"
+        },
+        {
+          "title": "Application of Large Language Models (LLM) for Automatic Classification of Work Accident Text Data: Verification of Accuracy and Practicality",
+          "authors": "Ando H, Matsugaki R, Yamakawa S, Ogami A.",
+          "year": "2025",
+          "journal": "medRxiv",
+          "doi": "10.1101/2025.10.02.25337141",
+          "pmid": null,
+          "pmcid": null,
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>  Falls are the most frequent type of occupational accident, making the development of effective countermeasures an urgent issue. Traditional accident analysis relies on manual classification of text data by experts, a process that is both time-consuming and labor-intensive. Large Language Models (LLMs) offer the potential to significantly streamline this analysis process withou"
+        },
+        {
+          "title": "Occupational Injuries and Safety Practices among Informal Waste Pickers and Handlers in Selected Markets and Dumpsites in Ilorin, Nigeria: A Cross-Sectional Study",
+          "authors": "Umeh C, Toye J, Usoro E, Tokura O.",
+          "year": null,
+          "journal": "Nigerian medical journal : journal of the Nigeria Medical Association",
+          "doi": null,
+          "pmid": null,
+          "pmcid": "PMC13825260",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Working Time Exposures and Occupational Injury Among Delivery Gig Workers in China: Indirect Pathways Through Sleep Quality.",
+          "authors": "Wen H.",
+          "year": "2026",
+          "journal": "Safety and health at work",
+          "doi": "10.1016/j.shaw.2026.07.001",
+          "pmid": "42856896",
+          "pmcid": "PMC13650310",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>Delivery gig workers face elevated risks of occupational injury, yet little is known about how working time exposures contribute to injury risk and the pathways underlying this association. This study examined the associations between multiple dimensions of working time exposures and occupational injury and whether sleep quality represented an indirect pathway co-occurring with "
+        },
+        {
+          "title": "Occupational injury history and homelessness among people who beg in Brussels: a cross-sectional study.",
+          "authors": "Reiss B, Munnecom C, Soare T, Adriaenssens S, Burstyn I.",
+          "year": "2026",
+          "journal": "Injury epidemiology",
+          "doi": "10.1186/s40621-026-00730-0",
+          "pmid": "43086977",
+          "pmcid": "PMC13811154",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>An estimated 400 to 500 people beg on a given day in Brussels, many of whom experience homelessness or housing insecurity. The objective of this study was to estimate the association between a history of occupational injury and homelessness among people who beg in Brussels and have a history of employment.<h4>Methods</h4>A cross-sectional survey of people who begged in Brussels "
+        },
+        {
+          "title": "Associations of occupational stress and occupational injury with job esteem among nurses in Beijing: a cross-sectional study.",
+          "authors": "Wang X, Dong L, Zhu W, Ma X, Duan L, Zhang W.",
+          "year": "2026",
+          "journal": "Frontiers in psychology",
+          "doi": "10.3389/fpsyg.2026.1836619",
+          "pmid": "43032030",
+          "pmcid": "PMC13760454",
+          "cited_by": 0,
+          "abstract": "<h4>Introduction</h4>Job esteem is an important aspect of occupational mental health in nurses and has been associated with multiple factors. This study aimed to explore the associations of occupational stress and occupational injury with the dimensions of job esteem among nurses in Beijing.<h4>Methods</h4>An anonymous online survey was completed by 3,654 registered nurses in Beijing. Data were co"
+        },
+        {
+          "title": "Magnitude, characteristics, and factors associated with severe occupational injuries among patients presenting to emergency departments in Addis Ababa, Ethiopia.",
+          "authors": "Mulugeta H, Moen BE, Abegaz T, Oli A, Mekonnen M, Ketema H, Deressa W.",
+          "year": "2026",
+          "journal": "BMC emergency medicine",
+          "doi": "10.1186/s12873-026-01643-3",
+          "pmid": "42277689",
+          "pmcid": "PMC13488590",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>Occupational injuries account for more than 395 million cases and almost 3 million deaths globally each year, with the highest burden occurring in low- and middle-income countries. In Ethiopia, occupational injuries contribute substantially to emergency department visits, yet evidence on the magnitude, characteristics, and determinants remain limited. This study aimed to describ"
+        },
+        {
+          "title": "Exploring the Relationship Between Smartphone Addiction, Attention Difficulties, and Occupational Accident Risk Among Health Science Interns: A Cross-Sectional Study.",
+          "authors": "Kiliç M, Uslukiliç G, Melez Y, Türksoy VA.",
+          "year": "2025",
+          "journal": "Indian journal of occupational and environmental medicine",
+          "doi": "10.4103/ijoem.ijoem_104_25",
+          "pmid": "41710688",
+          "pmcid": "PMC12912521",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>The widespread use of smartphones among healthcare students raises concerns about cognitive and occupational safety impacts. This study aimed to examine the relationships between smartphone addiction, attention difficulties, and susceptibility to occupational accidents among university students in health science internships.<h4>Methods</h4>A cross-sectional study was conducted i"
+        },
+        {
+          "title": "Assessment of occupational injury and associated factors among Awash Wine Beverage Factory workers in Addis Ababa, Ethiopia.",
+          "authors": "Dagnaw M, Indracanti M, Kinfe Y, Priya SH, Arage SM.",
+          "year": "2026",
+          "journal": "Medicine",
+          "doi": "10.1097/md.0000000000049423",
+          "pmid": "42363500",
+          "pmcid": "PMC13313735",
+          "cited_by": 0,
+          "abstract": "Occupational injury is a major public health and workplace safety problem in manufacturing industries. In Ethiopia, the magnitude of occupational injury among beverage factory workers ranges from 20.9% to 44.66%. Uncontrolled occupational injuries can lead to permanent disability, reduced work capacity, psychological stress, loss of income, decreased productivity, and death. These injuries also im"
+        },
+        {
+          "title": "Association between handedness and occupational accidents: a prospective cohort study.",
+          "authors": "Tomizawa A, Nagata T, Odagami K, Mori T, Mori K, W2S-Ohpm Study II\n.",
+          "year": "2026",
+          "journal": "Journal of occupational health",
+          "doi": "10.1093/joccuh/uiag019",
+          "pmid": "41966987",
+          "pmcid": "PMC13225254",
+          "cited_by": 0,
+          "abstract": "<h4>Objectives</h4>This study aimed to investigate the association between handedness and the incidence of occupational accidents among Japanese workers.<h4>Methods</h4>A prospective cohort study was conducted from March to December 2023. Among 9451 workers at the baseline, 6156 responded to the follow-up. Participants who reported working fewer than 20 days per month and those with weekly working"
+        },
+        {
+          "title": "Machine learning-based prediction of dissatisfaction after occupational injury: a retrospective cohort study using the nationwide Korean workers' compensation insurance database.",
+          "authors": "Lee Y, Kim T, Koo D, Park D.",
+          "year": "2025",
+          "journal": "BMJ open",
+          "doi": "10.1136/bmjopen-2025-103321",
+          "pmid": "41314844",
+          "pmcid": "PMC12666114",
+          "cited_by": 0,
+          "abstract": "<h4>Objectives</h4>To develop a machine learning (ML)-based predictive model to determine the key predictors of dissatisfaction after occupational injury (OI).<h4>Design</h4>A retrospective cohort study.<h4>Setting</h4>Nationwide 5-year panel data (2018-2022) from the Panel Study of Workers' Compensation Insurance in South Korea.<h4>Participants</h4>A total of 2298 workers who completed compensati"
+        },
+        {
+          "title": "Evaluation of safety, comfort, and design ergonomics in ambulance retrieval vehicles: a survey in Southern India.",
+          "authors": "Aradhya L, Lath V, Sirur FM, Balakrishnan JM, Hebbar A, Shetty AK.",
+          "year": "2026",
+          "journal": "International journal of emergency medicine",
+          "doi": "10.1186/s12245-026-01316-9",
+          "pmid": "42552521",
+          "pmcid": "PMC13435544",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>Ambulance interior design influences the safety, comfort, and operational efficiency of Emergency Medical Services (EMS) personnel. However, evidence regarding ergonomic challenges faced by EMS providers in the Indian prehospital setting remains limited.<h4>Objective</h4>To evaluate EMS personnel perspectives on ambulance ergonomics, safety, comfort, and factors affecting patien"
+        },
+        {
+          "title": "Occupational injury and job esteem in relation to burnout dimensions among nurses in Beijing: a cross-sectional study.",
+          "authors": "Jin C, Li H, Shi W, Ma X, Zhang W.",
+          "year": "2026",
+          "journal": "Frontiers in psychology",
+          "doi": "10.3389/fpsyg.2026.1940339",
+          "pmid": "42827790",
+          "pmcid": "PMC13630727",
+          "cited_by": 0,
+          "abstract": "<h4>Background</h4>Burnout threatens nurses' well-being and the sustainability of healthcare delivery. Occupational injury may contribute to burnout, whereas job esteem may provide an important professional resource; however, their associations with specific burnout dimensions remain unclear. This study examined the associations of occupational injury and job esteem with emotional exhaustion, depe"
+        },
+        {
+          "title": "Occupational health literacy, injury risk, and temporary work disability: a multicenter cross-sectional study in Turkey.",
+          "authors": "Celik Y, Sarı G, Celik NM, Özban V, Uzunget SC, Şimşek C.",
+          "year": "2026",
+          "journal": "BMC public health",
+          "doi": "10.1186/s12889-026-27277-5",
+          "pmid": "41947102",
+          "pmcid": "PMC13191891",
+          "cited_by": 1,
+          "abstract": "BACKGROUND: Occupational injuries continue to impose a substantial burden on workers’ health and productivity, particularly in the metal industry. However, the extent to which occupational health literacy (OHL) influences injury occurrence and work disability duration remains unclear. METHODS: We conducted a multicenter cross-sectional study involving 649 workers from foundry and machinery factori"
+        },
+        {
+          "title": "Burden, Body Region Distribution, and Ergonomic Stressor Correlates of Self-Reported Work-Related Injury Among Municipal Solid Waste Collectors in the Gambia: A Cross-Sectional Study of Two Urban Councils.",
+          "authors": "Barrow A, Y Bojang E, Kinteh B, Badjan M, Jallow A, Badjie M.",
+          "year": "2026",
+          "journal": "Environmental health insights",
+          "doi": "10.1177/11786302261504894",
+          "pmid": "43061299",
+          "pmcid": "PMC13782655",
+          "cited_by": 0,
+          "abstract": "<h4>Objective</h4>We examined self-reported work-related injury and its association with ergonomic stressors among municipal solid waste collectors in The Gambia.<h4>Methods</h4>In a 2020 cross-sectional survey at Brikama Area Council (n=98) and Kanifing Municipal Council (n=107), we modelled the number of anatomical regions with a reported injury over 12 months (0 to 9) against a six-item ergonom"
+        }
+      ]
+    }
+  ],
+  "crossref": [
+    {
+      "label": "CR1_NL_accidents_survey",
+      "query": "occupational accidents Netherlands self-reported survey NEA",
+      "filter": null,
+      "hits": [
+        {
+          "title": "The New Zealand Workforce Survey I: Self-Reported Occupational Exposures",
+          "authors": "",
+          "year": 2010,
+          "journal": "The Annals of Occupational Hygiene",
+          "doi": "10.1093/annhyg/mep097",
+          "cited_by": 13,
+          "abstract": ""
+        },
+        {
+          "title": "A note on reported accident rates",
+          "authors": "Shannon Harry S., Manning Derek P.",
+          "year": 1979,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(79)90012-9",
+          "cited_by": 3,
+          "abstract": ""
+        },
+        {
+          "title": "Accidents involving falls from roofs — Survey and technical preventive measures",
+          "authors": "Axelsson Per-Olof",
+          "year": 1984,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(84)90064-6",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "A survey of tractor overturning accidents in the United Kingdom",
+          "authors": "Owen G.M., Hunter A.G.M.",
+          "year": 1983,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(83)90004-4",
+          "cited_by": 6,
+          "abstract": ""
+        },
+        {
+          "title": "Self-reported occupational accidents and affecting factors among the adult population",
+          "authors": "Özdemir Mikail, Save Dilsad",
+          "year": 2020,
+          "journal": "Cadernos Brasileiros de Terapia Ocupacional",
+          "doi": "10.4322/2526-8910.ctoao2065",
+          "cited_by": 3,
+          "abstract": ""
+        },
+        {
+          "title": "The role of occupational hygienic survey in safety analysis. Experiences in metal factory",
+          "authors": "Ukkola Kalervo",
+          "year": 1982,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(82)90045-1",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "ASTHMA FOLLOWING INHALATION ACCIDENTS REPORTED TO THE SWORD PROJECT",
+          "authors": "",
+          "year": 1996,
+          "journal": "The Annals of Occupational Hygiene",
+          "doi": "10.1093/annhyg/40.6.645",
+          "cited_by": 10,
+          "abstract": ""
+        },
+        {
+          "title": "A One year survey of accidents on Irish farms and their medical outcome",
+          "authors": "Doyle Yvonne, Conroy Ronan",
+          "year": 1988,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(88)90013-2",
+          "cited_by": 2,
+          "abstract": ""
+        },
+        {
+          "title": "Diseases and injuries among coal miners as reported in a rural hospital",
+          "authors": "Hayduk Jeannine L., Ritzel Dale O.",
+          "year": 1988,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(88)90023-5",
+          "cited_by": 1,
+          "abstract": ""
+        },
+        {
+          "title": "Self-heating: Evaluating and controlling the hazards",
+          "authors": "Roberts A.F.",
+          "year": 1985,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(85)90015-x",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "INHALATION ACCIDENTS REPORTED TO THE SWORD SURVEILLANCE PROJECT 1990–1993",
+          "authors": "",
+          "year": 1996,
+          "journal": "The Annals of Occupational Hygiene",
+          "doi": "10.1093/annhyg/40.2.211",
+          "cited_by": 16,
+          "abstract": ""
+        },
+        {
+          "title": "Safety at work: The limits of self-regulation",
+          "authors": "Eisner H.S.",
+          "year": 1989,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(89)90008-4",
+          "cited_by": 0,
+          "abstract": ""
+        }
+      ]
+    },
+    {
+      "label": "CR2_underreporting",
+      "query": "underreporting occupational injury self-report survey",
+      "filter": null,
+      "hits": [
+        {
+          "title": "Underreporting",
+          "authors": "",
+          "year": 2008,
+          "journal": "Encyclopedia of Survey Research Methods",
+          "doi": "10.4135/9781412963947.n604",
+          "cited_by": 1,
+          "abstract": ""
+        },
+        {
+          "title": "Underreporting of fatal occupational injuries in Catalonia (Spain)",
+          "authors": "Benavides F. G.",
+          "year": 2004,
+          "journal": "Occupational Medicine",
+          "doi": "10.1093/occmed/kqg132",
+          "cited_by": 9,
+          "abstract": ""
+        },
+        {
+          "title": "Occupational Survey Report AFSC 5JOX1 Paralegal",
+          "authors": "Alvarado Linda",
+          "year": 2002,
+          "journal": "",
+          "doi": "10.21236/ada406560",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Occupational Survey Report. AFSC 4M0X1 Aerospace Physiology",
+          "authors": "Beer Larry",
+          "year": 2002,
+          "journal": "",
+          "doi": "10.21236/ada406845",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Underreporting of fatal occupational injuries in Norway, improved completeness by combining several sources",
+          "authors": "Ebba Wergeland, Finn Gjertsen, Johan Lund",
+          "year": 2012,
+          "journal": "Injury Prevention",
+          "doi": "10.1136/injuryprev-2012-040590m.20",
+          "cited_by": 0,
+          "abstract": " \n                   Background \n                   The Norwegian Labour Inspection Authority (NLIA) records fatal occupational injuries. Complete and correct recording is a prerequisite for efficient prevention. \n                \n                \n                   Aims \n                   To assess the completeness of this register. \n                \n                \n                   Methods \n"
+        },
+        {
+          "title": "Traumatic occupational injury research needs and priorities. A report by the NORA Traumatic Injury Team.",
+          "authors": "",
+          "year": 1998,
+          "journal": "",
+          "doi": "10.26616/nioshpub98134",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Occupational Survey Report: Acquisition, Contracting/Manufacturing, AFSC 65XX",
+          "authors": "Wilcox Ted",
+          "year": 1992,
+          "journal": "",
+          "doi": "10.21236/ada251954",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Occupational Survey Report AFSC 1A5X1 Airborne Missions Systems",
+          "authors": "Williams Kimberly",
+          "year": 2002,
+          "journal": "",
+          "doi": "10.21236/ada410402",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "The New Zealand Workforce Survey I: Self-Reported Occupational Exposures",
+          "authors": "",
+          "year": 2010,
+          "journal": "The Annals of Occupational Hygiene",
+          "doi": "10.1093/annhyg/mep097",
+          "cited_by": 13,
+          "abstract": ""
+        },
+        {
+          "title": "Occupational pesticide illness and injury surveillance report",
+          "authors": "",
+          "year": 2006,
+          "journal": "PsycEXTRA Dataset",
+          "doi": "10.1037/e413862008-017",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Underreporting of Work-Related Injury or Illness to Workers??? Compensation: Individual and Industry Factors",
+          "authors": "Fan Z Joyce, Bonauto David K., Foley Michael P., Silverstein Barbara A.",
+          "year": 2006,
+          "journal": "Journal of Occupational and Environmental Medicine",
+          "doi": "10.1097/01.jom.0000226253.54138.1e",
+          "cited_by": 147,
+          "abstract": ""
+        },
+        {
+          "title": "Sweden: Technical Assistance Report-Estimating Income Underreporting Among  Self-Employed Taxpayers: A Time Series of Basic Pissarides–Weber Estimates, 2003–2021",
+          "authors": " ",
+          "year": null,
+          "journal": "",
+          "doi": "10.5089/9798229058568.019.a001",
+          "cited_by": 1,
+          "abstract": ""
+        }
+      ]
+    },
+    {
+      "label": "CR3_surveillance_quality",
+      "query": "occupational injury surveillance data quality comparability",
+      "filter": null,
+      "hits": [
+        {
+          "title": "Quality of biopharmaceuticals: Comparability exercise and post-approval surveillance",
+          "authors": "Alsamil Ali Mohammed",
+          "year": null,
+          "journal": "",
+          "doi": "10.33540/1484",
+          "cited_by": 1,
+          "abstract": ""
+        },
+        {
+          "title": "Behavioral Risk Factor Surveillance System: Comparability of Data: BRFSS 2023 (Ausgust 2024)",
+          "authors": "",
+          "year": 2026,
+          "journal": "",
+          "doi": "10.15620/cdc/251890",
+          "cited_by": 0,
+          "abstract": " Description to come "
+        },
+        {
+          "title": "NIOSH occupational disease, injury and hazard surveillance activities FY91.",
+          "authors": "",
+          "year": 1993,
+          "journal": "",
+          "doi": "10.26616/nioshpub93112",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Occupational Injury Surveillance Methods Using Free Text Data and Machine Learning: Creating a Gold Standard Data Set",
+          "authors": "Hirabayashi Liane, Scott Erika, Jenkins Paul, Krupa Nicole",
+          "year": 2020,
+          "journal": "",
+          "doi": "10.4135/9781529720488",
+          "cited_by": 7,
+          "abstract": ""
+        },
+        {
+          "title": "Occupational pesticide illness and injury surveillance report",
+          "authors": "",
+          "year": 2006,
+          "journal": "PsycEXTRA Dataset",
+          "doi": "10.1037/e413862008-017",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Empirical Findings on Quality and Comparability of Survey Data",
+          "authors": "",
+          "year": 2012,
+          "journal": "Assessing the Quality of Survey Data",
+          "doi": "10.4135/9781446251874.n2",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Establishing methodology for occupational injury surveillance in agriculture and logging",
+          "authors": " , Scott Erika",
+          "year": null,
+          "journal": "",
+          "doi": "10.54014/dhn4-7585",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "A modular geospatial data quality framework: FAIRness, comparability, and reusability_supp3-3691011.png",
+          "authors": "Riedler B.",
+          "year": null,
+          "journal": "",
+          "doi": "10.1109/access.2026.3691011/mm3",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "A modular geospatial data quality framework: FAIRness, comparability, and reusability_supp1-3691011.xlsx",
+          "authors": "Riedler B.",
+          "year": null,
+          "journal": "",
+          "doi": "10.1109/access.2026.3691011/mm2",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "A modular geospatial data quality framework: FAIRness, comparability, and reusability_supp2-3691011.pdf",
+          "authors": "Riedler B.",
+          "year": null,
+          "journal": "",
+          "doi": "10.1109/access.2026.3691011/mm1",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Ensuring data quality and maximizing efficiency in coding agricultural and forestry injuries: Lessons to improve occupational injury surveillance",
+          "authors": "Scott Erika, Hirabayashi Liane, Luschen Kevin, Krupa Nicole, Jenkins Paul",
+          "year": 2022,
+          "journal": "Journal of Safety Research",
+          "doi": "10.1016/j.jsr.2022.09.006",
+          "cited_by": 9,
+          "abstract": ""
+        },
+        {
+          "title": "Injury Surveillance Database Systems",
+          "authors": "",
+          "year": 2006,
+          "journal": "Interventions, Controls, and Applications in Occupational Ergonomics",
+          "doi": "10.1201/9781420003642-10",
+          "cited_by": 0,
+          "abstract": ""
+        }
+      ]
+    },
+    {
+      "label": "CR4_selfemployed",
+      "query": "self-employed occupational accidents survey injury",
+      "filter": null,
+      "hits": [
+        {
+          "title": "Occupational head injury accidents in Great Britain",
+          "authors": "Coleman V.P.",
+          "year": 1986,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(86)90002-7",
+          "cited_by": 6,
+          "abstract": ""
+        },
+        {
+          "title": "Injury information systems for management",
+          "authors": "Viner D.B.L.",
+          "year": 1984,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(84)90057-9",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Accidents involving falls from roofs — Survey and technical preventive measures",
+          "authors": "Axelsson Per-Olof",
+          "year": 1984,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(84)90064-6",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "A survey of tractor overturning accidents in the United Kingdom",
+          "authors": "Owen G.M., Hunter A.G.M.",
+          "year": 1983,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(83)90004-4",
+          "cited_by": 6,
+          "abstract": ""
+        },
+        {
+          "title": "Descriptive epidemiology in job injury surveillance",
+          "authors": "Coleman Patrick J.",
+          "year": 1984,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(84)90049-x",
+          "cited_by": 2,
+          "abstract": ""
+        },
+        {
+          "title": "A modular system for occupational injury coding based on the Haddon matrix",
+          "authors": "Clemmer D.I.",
+          "year": 1990,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(90)90103-3",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "The role of occupational hygienic survey in safety analysis. Experiences in metal factory",
+          "authors": "Ukkola Kalervo",
+          "year": 1982,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(82)90045-1",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Safety features illustrated in the use of industrial robots employed in production in precision mechanical/electronic industries and manufacture of appliances",
+          "authors": "Hartmann G.",
+          "year": 1986,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(86)90032-5",
+          "cited_by": 3,
+          "abstract": ""
+        },
+        {
+          "title": "A One year survey of accidents on Irish farms and their medical outcome",
+          "authors": "Doyle Yvonne, Conroy Ronan",
+          "year": 1988,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(88)90013-2",
+          "cited_by": 2,
+          "abstract": ""
+        },
+        {
+          "title": "Workplace organizational factors and occupational accidents",
+          "authors": "Shannon Harry",
+          "year": 1998,
+          "journal": "Occupational Injury",
+          "doi": "10.1201/9780203212493.pt5",
+          "cited_by": 2,
+          "abstract": ""
+        },
+        {
+          "title": "Self-heating: Evaluating and controlling the hazards",
+          "authors": "Roberts A.F.",
+          "year": 1985,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(85)90015-x",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "1352 Occupational diseases in self-employed workers",
+          "authors": "Luwel M, Keirsbilck S, Nemery B",
+          "year": 2018,
+          "journal": "Occupational Medicine",
+          "doi": "10.1136/oemed-2018-icohabstracts.1086",
+          "cited_by": 0,
+          "abstract": ""
+        }
+      ]
+    },
+    {
+      "label": "CR5_NEA",
+      "query": "Netherlands Working Conditions Survey occupational accidents",
+      "filter": null,
+      "hits": [
+        {
+          "title": "Manipulating industrial robots in France — Effects on health, safety and working conditions: Results of the INRS—CRAM survey",
+          "authors": "Vautrin J.P., Svaldi D.Dei",
+          "year": 1986,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(86)90026-x",
+          "cited_by": 8,
+          "abstract": ""
+        },
+        {
+          "title": "Worker safety among wage-earners — The connection between individual factors, working conditions and industrial accidents",
+          "authors": "Rhkonen Eila",
+          "year": 1984,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(84)90047-6",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Training non-specialists in diagnosing and changing working conditions in sawmills",
+          "authors": "Montreuil Sylvie",
+          "year": 1990,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(90)90082-7",
+          "cited_by": 3,
+          "abstract": ""
+        },
+        {
+          "title": "A study of health, working conditions, and working life of female shift workers in a large textile industry in Thailand",
+          "authors": "Chavalitsakulchai Pranee, Shanavaz Houshang",
+          "year": 1990,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(90)90115-c",
+          "cited_by": 1,
+          "abstract": ""
+        },
+        {
+          "title": "Accidents involving falls from roofs — Survey and technical preventive measures",
+          "authors": "Axelsson Per-Olof",
+          "year": 1984,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(84)90064-6",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "A survey of tractor overturning accidents in the United Kingdom",
+          "authors": "Owen G.M., Hunter A.G.M.",
+          "year": 1983,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(83)90004-4",
+          "cited_by": 6,
+          "abstract": ""
+        },
+        {
+          "title": "Association between marginal part-time work and depressive symptoms: results from the sixth Korean Working Conditions Survey and the European Working Conditions Telephone Survey",
+          "authors": "Yang Munyoung, Choi Min, Kang Mo-Yeol",
+          "year": 2024,
+          "journal": "Journal of Occupational Health",
+          "doi": "10.1093/joccuh/uiae046",
+          "cited_by": 1,
+          "abstract": " Abstract \n                \n                   Objectives \n                   Marginal part-time workers, working less than 15 hours per week, are a vulnerable working population. We investigated the association between marginal part-time work and depressive symptoms in Korea and European countries to suggest policy implications. \n                \n                \n                   Methods \n     "
+        },
+        {
+          "title": "The role of occupational hygienic survey in safety analysis. Experiences in metal factory",
+          "authors": "Ukkola Kalervo",
+          "year": 1982,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(82)90045-1",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Injuries related to the aspects of shift working",
+          "authors": "Lauridsen Øyvind, Tønnesen Tor",
+          "year": 1990,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(90)90095-d",
+          "cited_by": 19,
+          "abstract": ""
+        },
+        {
+          "title": "A One year survey of accidents on Irish farms and their medical outcome",
+          "authors": "Doyle Yvonne, Conroy Ronan",
+          "year": 1988,
+          "journal": "Journal of Occupational Accidents",
+          "doi": "10.1016/0376-6349(88)90013-2",
+          "cited_by": 2,
+          "abstract": ""
+        },
+        {
+          "title": "Unpredictable Work Schedule Changes and Occupational Accidents: A Comparative Analysis of Korean and European Working Conditions Surveys",
+          "authors": "Park Min Young, Ahn Joonho",
+          "year": 2025,
+          "journal": "Journal of Occupational &amp; Environmental Medicine",
+          "doi": "10.1097/jom.0000000000003627",
+          "cited_by": 2,
+          "abstract": " \n                     Objective: \n                     The aim of this study was to examine whether unpredictable work schedule changes are associated with occupational accidents, comparing South Korea and the European Union. \n                   \n                   \n                     Methods: \n                     This cross-sectional study used data from the 2017 Korean Working Conditions Sur"
+        },
+        {
+          "title": "Survey into Working Conditions",
+          "authors": "Huggins Rosemary",
+          "year": 1968,
+          "journal": "Occupational Therapy: the Official Journal of the Association of Occupational Therapists",
+          "doi": "10.1177/030802266803100504",
+          "cited_by": 0,
+          "abstract": ""
+        }
+      ]
+    },
+    {
+      "label": "CR6_series_break",
+      "query": "work accident statistics trend break survey redesign comparability",
+      "filter": null,
+      "hits": [
+        {
+          "title": "Structural Break in the Norwegian Labor Force Survey Due to a Redesign During a Pandemic",
+          "authors": "Hungnes Håvard, Skjerpen Terje, Hamre Jørn Ivar, Jansen Xiaoming Chen, Pham Dinh Quang, Sandvik Ole",
+          "year": 2024,
+          "journal": "Journal of Official Statistics",
+          "doi": "10.1177/0282423x241235267",
+          "cited_by": 4,
+          "abstract": " The labor force surveys (LFS) of all EU countries underwent a substantial redesign in January 2021. To ensure coherent labor market time series for the main indicators in the Norwegian LFS, we model the impact of the redesign. We use a state-space model that takes explicit account of the rotating pattern of the LFS. We also include auxiliary variables related to employment and unemployment that a"
+        },
+        {
+          "title": "National Crime Victimization Survey Redesign",
+          "authors": " ",
+          "year": 1995,
+          "journal": "PsycEXTRA Dataset",
+          "doi": "10.1037/e387702004-001",
+          "cited_by": 2,
+          "abstract": ""
+        },
+        {
+          "title": "Comparability and Convergence of Work Participation Statistics and Documentation",
+          "authors": "Bickenbach Jerome",
+          "year": 2018,
+          "journal": "The Right to Work for Persons with Disabilities",
+          "doi": "10.5771/9783845291673-84",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Comparability of Statistics",
+          "authors": "",
+          "year": null,
+          "journal": "SpringerReference",
+          "doi": "10.1007/springerreference_205104",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Behaviour of Dickey–Fuller F-tests under the trend-break stationary alternative",
+          "authors": "Sen Amit",
+          "year": 2001,
+          "journal": "Statistics &amp; Probability Letters",
+          "doi": "10.1016/s0167-7152(01)00146-8",
+          "cited_by": 5,
+          "abstract": ""
+        },
+        {
+          "title": "How to Redesign an Ongoing Survey, Or Not",
+          "authors": "",
+          "year": null,
+          "journal": "War Stories from the Drug Survey",
+          "doi": "10.1017/9781316388563.018",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "A Perfect Redesign Storm",
+          "authors": "",
+          "year": null,
+          "journal": "War Stories from the Drug Survey",
+          "doi": "10.1017/9781316388563.014",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "National Crime Victimization Survey: Questions and Answers about the Redesign",
+          "authors": " ",
+          "year": 1994,
+          "journal": "PsycEXTRA Dataset",
+          "doi": "10.1037/e387742004-001",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "On Unit-Root Tests When the Alternative Is a Trend-Break Stationary Process",
+          "authors": "Sen Amit",
+          "year": 2003,
+          "journal": "Journal of Business &amp; Economic Statistics",
+          "doi": "10.1198/073500102288618874",
+          "cited_by": 150,
+          "abstract": ""
+        },
+        {
+          "title": "A note on asymptotic properties of time series models with a trend break",
+          "authors": "Yamazaki Daisuke",
+          "year": 2025,
+          "journal": "Communications in Statistics - Theory and Methods",
+          "doi": "10.1080/03610926.2025.2568058",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Model-Selection-Based Detection of Unit Root Allowing for Various Trend-Break Types",
+          "authors": "Fukuda Kosei",
+          "year": 2007,
+          "journal": "Communications in Statistics - Simulation and Computation",
+          "doi": "10.1080/03610910701724003",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Modernizing a Major Federal Government Survey: A Review of the Redesign of the Current Population Survey Health Insurance Questions",
+          "authors": "Pascale Joanne",
+          "year": 2016,
+          "journal": "Journal of Official Statistics",
+          "doi": "10.1515/jos-2016-0024",
+          "cited_by": 18,
+          "abstract": " Abstract \n                   Measurement error can be very difficult to assess and reduce. While great strides have been made in the field of survey methods research in recent years, many ongoing federal surveys were initiated decades ago, before testing methods were fully developed. However, the longer a survey is in use, the more established the time series becomes, and any change to a question"
+        }
+      ]
+    },
+    {
+      "label": "CR7_measurement_audit",
+      "query": "measurement audit surveillance statistics official data",
+      "filter": null,
+      "hits": [
+        {
+          "title": "Counting Silences: An Audit of Data Absence on Muslims in Indian Official Statistics",
+          "authors": "Sajid Areeb, Zaid Mohd",
+          "year": 2026,
+          "journal": "",
+          "doi": "10.2139/ssrn.7692603",
+          "cited_by": 0,
+          "abstract": " The official Indian statistical systems produce significant numbers of statistics relating to religious minorities, but some indicators of socioeconomic and security outcomes of Muslims are collected inconsistently, selectively excluded, or abandoned after being published. This creates a type of non-random missingness which is not explicitly recorded or taken into account in analyses done downstr"
+        },
+        {
+          "title": "Using Big Data by Ukrainian official statistics when martial law applies: problems\n            and solutions",
+          "authors": " , Osaulenko Oleksandr H., Horobets Olena,  ",
+          "year": 2023,
+          "journal": "Statistics in Transition new series",
+          "doi": "10.59170/stattrans-2023-003",
+          "cited_by": 1,
+          "abstract": " The article is focused on issues of the secure operation of official statistics in\n            Ukraine during the application of martial law. It was found that the gaps in\n            conventional sources of statistical data caused by the war needed to be filled with data\n            from alternative sources, including Big Data. The level of digitalisation in Ukraine as\n            the basis for "
+        },
+        {
+          "title": "Capitalization Accounting of Data Factor: Theoretical Mechanism, Methodological Path, and Statistical Measurement",
+          "authors": "Wang Kaike, He Qiang, Zeng Wuyi, Wang Chunyun",
+          "year": 2024,
+          "journal": "Journal of Official Statistics",
+          "doi": "10.1177/0282423x241249116",
+          "cited_by": 2,
+          "abstract": " From the perspective of factor input in the production process, this paper puts forward the issue of accounting and capitalization of generalized data output, brings the output of data reprocessing into the scope of statistical accounting, and proposes a systematic evolution chain of data factor forms and the division method of data factor value composition and sources. Then, based on the GDP acc"
+        },
+        {
+          "title": "Audit sampling as a quality standard for multisource official statistics",
+          "authors": "Zhang Li-Chun",
+          "year": 2023,
+          "journal": "Spanish Journal of Statistics",
+          "doi": "10.37830/sjs.2023.1.05",
+          "cited_by": 6,
+          "abstract": ""
+        },
+        {
+          "title": "Audit Trail",
+          "authors": "",
+          "year": 2007,
+          "journal": "Encyclopedia of Measurement and Statistics",
+          "doi": "10.4135/9781412952644.n35",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Extending Cochran’s Sample Size Rule to Stratified Simple Random Sampling with Applications to Audit Sampling",
+          "authors": "Qing Siyu, Valliant Richard",
+          "year": 2024,
+          "journal": "Journal of Official Statistics",
+          "doi": "10.1177/0282423x241277054",
+          "cited_by": 15,
+          "abstract": " Audit samples are selected by businesses, institutions, government agencies, and other organizations to check the accuracy of financial reports and assess the quality of services provided among other reasons. A standard design used in auditing is stratified simple random sampling. Point estimates and confidence intervals for population values are usual products of an audit. Cochran’s sample size "
+        },
+        {
+          "title": "Modernizing Data Collection",
+          "authors": "Kreuter Frauke",
+          "year": 2025,
+          "journal": "Journal of Official Statistics",
+          "doi": "10.1177/0282423x251318452",
+          "cited_by": 9,
+          "abstract": ""
+        },
+        {
+          "title": "ISI section on official statistics",
+          "authors": "",
+          "year": 1986,
+          "journal": "Computational Statistics &amp; Data Analysis",
+          "doi": "10.1016/0167-9473(86)90028-9",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "AI4OfficialStats: Audit Statistical Fidelity of AI-Mediated Official Statistics",
+          "authors": "Hassani Hossein, MacFeely Steve, Marvian Mashhad Leila",
+          "year": 2026,
+          "journal": "CRAN: Contributed Packages",
+          "doi": "10.32614/cran.package.ai4officialstats",
+          "cited_by": 1,
+          "abstract": ""
+        },
+        {
+          "title": "Can Official Statistics Measure Tourism Clusters at the District Level? International Standards, National Practice and an Audit of Uzbekistan's Statistical Data",
+          "authors": "Nematov Dilshodjon",
+          "year": 2026,
+          "journal": "Interdisciplinary Research, Emerging Technologies, and Sustainable Development",
+          "doi": "10.68717/icfpesemai2026.v2.005",
+          "cited_by": 0,
+          "abstract": " Statistical identification of tourism clusters requires indicators that are comparable across small territorial units and consistent over time, yet the suitability of official statistics for this purpose is rarely examined before models are estimated. This paper asks to what extent Uzbekistan's official statistics allow tourism clusters to be measured at the district level. It combines a document"
+        },
+        {
+          "title": "statfidelity: Audit Statistical Fidelity of AI-Mediated Official Statistics",
+          "authors": "Hassani Hossein, MacFeely Steve, Marvian Mashhad Leila",
+          "year": 2026,
+          "journal": "CRAN: Contributed Packages",
+          "doi": "10.32614/cran.package.statfidelity",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "CONCLUSION",
+          "authors": "",
+          "year": 2019,
+          "journal": "The Size of Government",
+          "doi": "10.3366/9781788210119-010",
+          "cited_by": 0,
+          "abstract": ""
+        }
+      ]
+    },
+    {
+      "label": "CR8_ESAW",
+      "query": "European Statistics on Accidents at Work ESAW comparability",
+      "filter": null,
+      "hits": [
+        {
+          "title": "Risk Profiling from the European Statistics on Accidents at Work (ESAW) Accidents′ Databases: A Case Study in Construction Sites",
+          "authors": "Lombardi Mara, Fargnoli Mario, Parise Giuseppe",
+          "year": 2019,
+          "journal": "International Journal of Environmental Research and Public Health",
+          "doi": "10.3390/ijerph16234748",
+          "cited_by": 38,
+          "abstract": " The number of accidents and victims in the construction sector has not decreased significantly despite the increasingly stricter laws and regulations. The analysis of accidents, as well as their root causes and determinants can certainly contribute to the development of more effective preventive interventions. The present study proposes a methodology for the analysis and synthesis of data provide"
+        },
+        {
+          "title": "How reliable and valid is the coding of the variables of the European Statistics on Accidents at Work (ESAW)? A need to improve preventive public policies",
+          "authors": "Molinero-Ruiz Emilia, Pitarque Silvia, Fondevila-McDonald Yvonne, Martin-Bustamante Mayte",
+          "year": 2015,
+          "journal": "Safety Science",
+          "doi": "10.1016/j.ssci.2015.05.005",
+          "cited_by": 22,
+          "abstract": ""
+        },
+        {
+          "title": "Psychological consequences of work accidents: Work accidents statistics and typification",
+          "authors": "Goncalves S., Marques-Pinto A., Lima L.",
+          "year": 2005,
+          "journal": "PsycEXTRA Dataset",
+          "doi": "10.1037/e538922013-151",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Comparability and Convergence of Work Participation Statistics and Documentation",
+          "authors": "Bickenbach Jerome",
+          "year": 2018,
+          "journal": "The Right to Work for Persons with Disabilities",
+          "doi": "10.5771/9783845291673-84",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Comparability of Statistics",
+          "authors": "",
+          "year": null,
+          "journal": "SpringerReference",
+          "doi": "10.1007/springerreference_205104",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "Comparability of special distributions",
+          "authors": "Lisek Bernd",
+          "year": 1978,
+          "journal": "Series Statistics",
+          "doi": "10.1080/02331887808801456",
+          "cited_by": 1,
+          "abstract": ""
+        },
+        {
+          "title": "Challenges to the veracity and the international comparability of Russian homicide statistics",
+          "authors": "Lysova Alexandra",
+          "year": 2018,
+          "journal": "European Journal of Criminology",
+          "doi": "10.1177/1477370818794124",
+          "cited_by": 4,
+          "abstract": " Homicide statistics are often seen as the most reliable and comparable indicator of violent deaths around the world. However, the analysis of Russian homicide statistics challenges this understanding and suggests that international comparisons of homicide levels can be hazardous. Drawing on an institutionalist perspective on crime statistics, official crime-based homicide statistics in Russia are"
+        },
+        {
+          "title": "European Statistics on Participation in the Arts and Their International Comparability",
+          "authors": "O’Hagan John",
+          "year": 2017,
+          "journal": "Enhancing Participation in the Arts in the EU",
+          "doi": "10.1007/978-3-319-09096-2_1",
+          "cited_by": 5,
+          "abstract": ""
+        },
+        {
+          "title": "CO4 Work Accidents",
+          "authors": "",
+          "year": null,
+          "journal": "",
+          "doi": "10.1787/552432835786",
+          "cited_by": 0,
+          "abstract": ""
+        },
+        {
+          "title": "ESAW Media for Marine Phytoplankton v1",
+          "authors": "Humphrey Ashley",
+          "year": 2016,
+          "journal": "",
+          "doi": "10.17504/protocols.io.f36bqre",
+          "cited_by": 0,
+          "abstract": " "
+        },
+        {
+          "title": "Analysing factors related to slipping, stumbling, and falling accidents at work: Application of data mining methods to Finnish occupational accidents and diseases statistics database",
+          "authors": "Nenonen Noora",
+          "year": 2013,
+          "journal": "Applied Ergonomics",
+          "doi": "10.1016/j.apergo.2012.07.001",
+          "cited_by": 63,
+          "abstract": ""
+        },
+        {
+          "title": "Road accidents",
+          "authors": "",
+          "year": 2017,
+          "journal": "ITF Transport Statistics",
+          "doi": "10.1787/g2g55585-en",
+          "cited_by": 1,
+          "abstract": ""
+        }
+      ]
+    }
+  ],
+  "aweh_selfcite_candidates": [
+    {
+      "label": "AWEH1_accidents_survey",
+      "query": "occupational accident survey self-reported",
+      "hits": [
+        {
+          "title": "Main Causal Agents of Occupational Asthma in France, Reported to the National Network for Occupational Disease Vigilance and Prevention (RNV3P) 2001–2018",
+          "authors": "Lucas D, Robin C, Vongmany N, Dewitte J D, Loddé B, Pougnet R",
+          "year": 2022,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxac079",
+          "cited_by": 9
+        },
+        {
+          "title": "29 Survey of occupational hygiene professional practice in spanish-speaking countries",
+          "authors": "Fuller Thomas",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.014",
+          "cited_by": 0
+        },
+        {
+          "title": "Reliability of self-reported career histories reported by former professional association football players included in the health and ageing data iN the game of football (HEADING) study",
+          "authors": "Basinas Ioannis, Copsey Helena, Carson Fiona S, Brooker Finlay, Robertson Steven, van Hoecke Yvonne",
+          "year": 2026,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxag032",
+          "cited_by": 0
+        },
+        {
+          "title": "Industry Derived Occupational Exposure Limits: A Survey of Professionals on the Dutch System of Exposure Guidelines",
+          "authors": "Schenk Linda, Visser Maaike J, Palmen Nicole G M",
+          "year": 2019,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxz069",
+          "cited_by": 3
+        },
+        {
+          "title": "Worker perspectives on improving occupational health and safety using wearable sensors: a cross-sectional survey",
+          "authors": "Mueller William, Smith Alice, Kuijpers Eelco, Pronk Anjoeka, Loh Miranda",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae057",
+          "cited_by": 9
+        },
+        {
+          "title": "Hand and wrist complaints in dialysis nurses in Germany: a survey of prevalence, severity, and occupational associations",
+          "authors": "Ibenthal Elisabeth, Hinricher Niels, Nienhaus Albert, Backhaus Claus",
+          "year": 2023,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxad075",
+          "cited_by": 8
+        },
+        {
+          "title": "Comparison Between a Job-Exposure Matrix (JEM) Score and Self-Reported Exposures for Carrying Heavy Loads Over the Working Lifetime in the CONSTANCES Cohort",
+          "authors": "Ngabirano Laure, Fadel Marc, Leclerc Annette, Evanoff Bradley A, Dale Ann Marie, Roquelaure Yves",
+          "year": 2020,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxaa015",
+          "cited_by": 8
+        },
+        {
+          "title": "110 Investigating a cancer cluster in Ontario, Canada using historical occupational hygiene data to evaluate risk of occupational cancers",
+          "authors": "Thompson Krista",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.051",
+          "cited_by": 0
+        },
+        {
+          "title": "European Platform for Occupational Hygiene Workshop: Towards a Common Competence Framework in Occupational Hygiene",
+          "authors": "Sassi Alessandro, Bufton Karen, van der Haar Rudolf",
+          "year": 2025,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxaf025",
+          "cited_by": 0
+        },
+        {
+          "title": "219 Gaps in current aggregated occupational and non-occupational exposure assessment approaches",
+          "authors": "Ottenbros Ilse, Santonen Tiina, Tarazona José, Vernez David, Ge Calvin, Blassiau Clément",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.083",
+          "cited_by": 1
+        },
+        {
+          "title": "Occupational Co-exposures to Multiple Chemical Agents from Workplace Measurements by the US Occupational Safety and Health Administration",
+          "authors": "Bosson-Rieutort Delphine, Sarazin Philippe, Bicout Dominique J, Ho Vikki, Lavoué Jérôme",
+          "year": 2020,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxaa008",
+          "cited_by": 20
+        },
+        {
+          "title": "Behaviour in the workplace and monitoring data on occupational oral exposure to hazardous substances as prerequisites for the development of a model on occupational oral exposure: a systematic review and meta-analysis",
+          "authors": "Dietz Marlene, Kahl Anke, Schlüter Urs",
+          "year": 2025,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxaf015",
+          "cited_by": 2
+        },
+        {
+          "title": "Occupational exposure science",
+          "authors": "Cherrie John W",
+          "year": 2023,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxad052",
+          "cited_by": 8
+        },
+        {
+          "title": "Models in Occupational Hygiene",
+          "authors": "Jones Rachael M",
+          "year": 2022,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxac016",
+          "cited_by": 3
+        },
+        {
+          "title": "Comparing Data from the Poisons Information Centre with Employers’ Accident Reports Reveal Under-Recognized Hazards at the Workplace",
+          "authors": "Schenk Linda, Öberg Mattias",
+          "year": 2018,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxy009",
+          "cited_by": 8
+        }
+      ]
+    },
+    {
+      "label": "AWEH2_work_injury",
+      "query": "work-related injury occupational accident",
+      "hits": [
+        {
+          "title": "Examining the psychometric properties of the Occupational Stress Injury Resiliency Tool with comparison of concurrent, and predictive validity with other leading indicators of work-related psychological conditions",
+          "authors": "Smith Peter, Pienkowski Marta, Sam Jackie, D'Elia Teresa",
+          "year": 2026,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxag068",
+          "cited_by": 0
+        },
+        {
+          "title": "88b - Compensation of substance related occupational diseases in the Netherlands",
+          "authors": "Verbist Koen",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.138",
+          "cited_by": 0
+        },
+        {
+          "title": "88a - Joining forces in prevention of substance-related occupational diseases: the Dutch national expertise centre “Lexces”",
+          "authors": "Visser Maaike",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.137",
+          "cited_by": 0
+        },
+        {
+          "title": "Evaluating Occupational Noise Exposure as a Contributor to Injury Risk among Miners",
+          "authors": "Shkembi Abas, Smith Lauren M, Bregg Sandar, Neitzel Richard L",
+          "year": 2022,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxac059",
+          "cited_by": 5
+        },
+        {
+          "title": "An Investigation into Occupational Related Stress of At-Risk Workers During COVID-19",
+          "authors": "Gerding Thomas, Davis Kermit G, Wang Jun",
+          "year": 2022,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxac076",
+          "cited_by": 20
+        },
+        {
+          "title": "Environmental and occupational exposure to erionite and related health risks: progress and prospects",
+          "authors": "Chen Grace, Mannetje Andrea ‘t, Salmond Jennifer A, Douwes Jeroen",
+          "year": 2025,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxaf034",
+          "cited_by": 1
+        },
+        {
+          "title": "381e - Advancing work equity through occupational hygiene research",
+          "authors": "Jones, Rachael",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.185",
+          "cited_by": 0
+        },
+        {
+          "title": "Occupational health of drilling waste workers as related to microbial exposure and waste treatment methods",
+          "authors": "Eriksen Elke, Daae Hanne Line, Afanou Anani Komlavi, Madsen Anne Mette, Graff Pål",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae102",
+          "cited_by": 0
+        },
+        {
+          "title": "110 Investigating a cancer cluster in Ontario, Canada using historical occupational hygiene data to evaluate risk of occupational cancers",
+          "authors": "Thompson Krista",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.051",
+          "cited_by": 0
+        },
+        {
+          "title": "Occupational exposure science",
+          "authors": "Cherrie John W",
+          "year": 2023,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxad052",
+          "cited_by": 8
+        },
+        {
+          "title": "European Platform for Occupational Hygiene Workshop: Towards a Common Competence Framework in Occupational Hygiene",
+          "authors": "Sassi Alessandro, Bufton Karen, van der Haar Rudolf",
+          "year": 2025,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxaf025",
+          "cited_by": 0
+        },
+        {
+          "title": "Models in Occupational Hygiene",
+          "authors": "Jones Rachael M",
+          "year": 2022,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxac016",
+          "cited_by": 3
+        },
+        {
+          "title": "Are Work-Related Musculoskeletal Disorders Claims Related to Risk Factors in Workplaces of the Manufacturing Industry?",
+          "authors": "Bao Stephen, Howard Ninica, Lin Jia-Hua",
+          "year": 2019,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxz084",
+          "cited_by": 45
+        },
+        {
+          "title": "A New Era for Occupational Hygiene",
+          "authors": "Seixas Noah",
+          "year": 2020,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxaa096",
+          "cited_by": 3
+        },
+        {
+          "title": "346 Planning for growth: occupational hygiene capability",
+          "authors": "Alesbury Roger",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.002",
+          "cited_by": 0
+        }
+      ]
+    },
+    {
+      "label": "AWEH3_surveillance",
+      "query": "surveillance reporting occupational injury statistics",
+      "hits": [
+        {
+          "title": "Exploring Methods for Surveillance of Occupational Exposure from Additive Manufacturing in Four Different Industrial Facilities",
+          "authors": "Runström Eden Gunilla, Tinnerberg Håkan, Rosell Lars, Möller Rickie, Almstrand Ann-Charlotte, Bredberg Anna",
+          "year": 2021,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxab070",
+          "cited_by": 33
+        },
+        {
+          "title": "Evaluating Occupational Noise Exposure as a Contributor to Injury Risk among Miners",
+          "authors": "Shkembi Abas, Smith Lauren M, Bregg Sandar, Neitzel Richard L",
+          "year": 2022,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxac059",
+          "cited_by": 5
+        },
+        {
+          "title": "Development of Korean CARcinogen EXposure: An Initiative of the Occupational Carcinogen Surveillance System in Korea",
+          "authors": "Koh Dong-Hee, Park Ju-Hyun, Lee Sang-Gil, Kim Hwan-Cheol, Choi Sangjun, Jung Hyejung",
+          "year": 2021,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxaa135",
+          "cited_by": 15
+        },
+        {
+          "title": "Lowering reporting limit values for respirable crystalline silica analysis by X-ray diffraction in preparation of the 0.025 mg/m3 occupational exposure limit",
+          "authors": "Ichikawa Akemi, Corke Elisabeth, Moubarak Anne-Marie, Mazereeuw Martin, Volpato John, Weller Michael",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae066",
+          "cited_by": 4
+        },
+        {
+          "title": "Examining the psychometric properties of the Occupational Stress Injury Resiliency Tool with comparison of concurrent, and predictive validity with other leading indicators of work-related psychological conditions",
+          "authors": "Smith Peter, Pienkowski Marta, Sam Jackie, D'Elia Teresa",
+          "year": 2026,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxag068",
+          "cited_by": 0
+        },
+        {
+          "title": "110 Investigating a cancer cluster in Ontario, Canada using historical occupational hygiene data to evaluate risk of occupational cancers",
+          "authors": "Thompson Krista",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.051",
+          "cited_by": 0
+        },
+        {
+          "title": "European Platform for Occupational Hygiene Workshop: Towards a Common Competence Framework in Occupational Hygiene",
+          "authors": "Sassi Alessandro, Bufton Karen, van der Haar Rudolf",
+          "year": 2025,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxaf025",
+          "cited_by": 0
+        },
+        {
+          "title": "219 Gaps in current aggregated occupational and non-occupational exposure assessment approaches",
+          "authors": "Ottenbros Ilse, Santonen Tiina, Tarazona José, Vernez David, Ge Calvin, Blassiau Clément",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.083",
+          "cited_by": 1
+        },
+        {
+          "title": "Occupational Co-exposures to Multiple Chemical Agents from Workplace Measurements by the US Occupational Safety and Health Administration",
+          "authors": "Bosson-Rieutort Delphine, Sarazin Philippe, Bicout Dominique J, Ho Vikki, Lavoué Jérôme",
+          "year": 2020,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxaa008",
+          "cited_by": 20
+        },
+        {
+          "title": "Behaviour in the workplace and monitoring data on occupational oral exposure to hazardous substances as prerequisites for the development of a model on occupational oral exposure: a systematic review and meta-analysis",
+          "authors": "Dietz Marlene, Kahl Anke, Schlüter Urs",
+          "year": 2025,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxaf015",
+          "cited_by": 2
+        },
+        {
+          "title": "Main Causal Agents of Occupational Asthma in France, Reported to the National Network for Occupational Disease Vigilance and Prevention (RNV3P) 2001–2018",
+          "authors": "Lucas D, Robin C, Vongmany N, Dewitte J D, Loddé B, Pougnet R",
+          "year": 2022,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxac079",
+          "cited_by": 9
+        },
+        {
+          "title": "Occupational exposure science",
+          "authors": "Cherrie John W",
+          "year": 2023,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxad052",
+          "cited_by": 8
+        },
+        {
+          "title": "Models in Occupational Hygiene",
+          "authors": "Jones Rachael M",
+          "year": 2022,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxac016",
+          "cited_by": 3
+        },
+        {
+          "title": "A New Era for Occupational Hygiene",
+          "authors": "Seixas Noah",
+          "year": 2020,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxaa096",
+          "cited_by": 3
+        },
+        {
+          "title": "Development of a crosswalk to convert French PCS2003 into international ISCO88 occupational classifications. Application to the Occupational Asthma-specific Job-Exposure Matrix (OAsJEM)",
+          "authors": "Pilorget Corinne, Dananché Brigitte, Garras Loïc, Orsi Florence, Sit Guillaume, Ribet Céline",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae049",
+          "cited_by": 5
+        }
+      ]
+    },
+    {
+      "label": "AWEH4_measurement",
+      "query": "measurement exposure assessment methodology survey",
+      "hits": [
+        {
+          "title": "Handheld laser welding and surface cleaning: spectral measurement of stray radiation and occupational exposure assessment",
+          "authors": "Brissinger Damien",
+          "year": 2026,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxag092",
+          "cited_by": 0
+        },
+        {
+          "title": "185 The influence of measurement uncertainty and environmental factors in the assessment of workplace exposure",
+          "authors": "Emonds Robert, Scheffers Theo",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.073",
+          "cited_by": 0
+        },
+        {
+          "title": "150 PDC on workplace air exposure assessment using freeware apps Part I: Basic characterisation and measurement processing",
+          "authors": "van Balen Peter, Scheffers Theo, Emonds Robert",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.278",
+          "cited_by": 0
+        },
+        {
+          "title": "Systematic bias in real-time dust monitoring: a meta-analysis of measurement discrepancy and its implications for occupational exposure assessment",
+          "authors": "Sim Gyu-Jin, Kwon Oh-Hyun, Choi Sun-Haeng",
+          "year": 2026,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxag089",
+          "cited_by": 0
+        },
+        {
+          "title": "283 The development of the Asbestos Removal Exposure Assessment Tool (AREAT), and its use for exposure assessment in a regulatory framework",
+          "authors": "Franken Remy, Schinkel Jody, Spaan Suzanne",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.108",
+          "cited_by": 0
+        },
+        {
+          "title": "Concordance of Occupational Exposure Assessment between the Canadian Job-Exposure Matrix (CANJEM) and Expert Assessment of Jobs Held by Women",
+          "authors": "Xu Mengting, Ho Vikki, Lavoue Jerome, Richardson Lesley, Siemiatycki Jack",
+          "year": 2022,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxac008",
+          "cited_by": 5
+        },
+        {
+          "title": "307 Using exposure assessment and health assessment tools for interactive education",
+          "authors": "Taylor Helen",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.270",
+          "cited_by": 0
+        },
+        {
+          "title": "Industry Derived Occupational Exposure Limits: A Survey of Professionals on the Dutch System of Exposure Guidelines",
+          "authors": "Schenk Linda, Visser Maaike J, Palmen Nicole G M",
+          "year": 2019,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxz069",
+          "cited_by": 3
+        },
+        {
+          "title": "Incorporating Exposure Measurement Data from Similar Exposure Scenarios to Inform Exposure Modeling Estimates: A Demonstration Using Cluster Analysis and Bayesian Modeling",
+          "authors": "Huang Shao-Zu, Chuang Yu-Chuan, Hung Po-Chen, Chen Chih-Yong, Chiang Su-Yin, Wu Kuen-Yuh",
+          "year": 2020,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxaa088",
+          "cited_by": 4
+        },
+        {
+          "title": "Hydrogen Sulphide (H2S) Exposure Hazard Assessment: An Algorithm for Generating Exposure Index Based on Direct Instrument Readings",
+          "authors": "Austigard Åse Dalseth, Smedbold Hans Thore",
+          "year": 2021,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxab047",
+          "cited_by": 7
+        },
+        {
+          "title": "Corrigendum to: A Source-Based Measurement Database for Occupational Exposure Assessment of Electromagnetic Fields in the INTEROCC Study: A Literature Review Approach",
+          "authors": "Vila Javier, Bowman Joseph D, Richardson Lesley, Kincl Laurel, Conover Dave L, McLean Dave",
+          "year": 2019,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxz023",
+          "cited_by": 0
+        },
+        {
+          "title": "Occupational exposure to tris (chloropropyl) phosphate in flexible polyurethane foam workers: exposure levels and risk assessment",
+          "authors": "den Ouden Fatima, de Kort Patrick, Ait Bamai Yu, Poma Giulia, Covaci Adrian",
+          "year": 2026,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxaf090",
+          "cited_by": 2
+        },
+        {
+          "title": "Progress in Bayesian Statistical Applications in Exposure Assessment",
+          "authors": "Ramachandran Gurumurthy",
+          "year": 2019,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxz007",
+          "cited_by": 5
+        },
+        {
+          "title": "Monitoring Worker Exposure to Respirable Crystalline Silica: Application for Data-driven Predictive Modeling for End-of-Shift Exposure Assessment",
+          "authors": "Wolfe Cody, Chubb Lauren, Walker Rachel, Yekich Milan, Cauda Emanuele",
+          "year": 2022,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxac040",
+          "cited_by": 9
+        },
+        {
+          "title": "82 AIHA Exposure assessment strategy for assessing industrial hygiene exposures",
+          "authors": "Gruetzmacher George",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.266",
+          "cited_by": 0
+        }
+      ]
+    },
+    {
+      "label": "AWEH5_Netherlands",
+      "query": "Netherlands working population survey",
+      "hits": [
+        {
+          "title": "225 Mapping simultaneous exposure to heat stress, air pollution and airborne allergenic pollen, for the general and working population",
+          "authors": "Scholten Bernice, Pronk Anjoeka",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.085",
+          "cited_by": 0
+        },
+        {
+          "title": "The Association of Occupational Psychosocial Factors with the Prevalence of Irritable Bowel Syndrome in the Chilean Working Population",
+          "authors": "Huerta Patricia A, Cifuentes Manuel, Levenstein Charles, Kriebel David",
+          "year": 2019,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxz017",
+          "cited_by": 10
+        },
+        {
+          "title": "88b - Compensation of substance related occupational diseases in the Netherlands",
+          "authors": "Verbist Koen",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.138",
+          "cited_by": 0
+        },
+        {
+          "title": "302 Ensuring effective control of exposure during asbestos removal - The Netherlands",
+          "authors": "Spaan Suzanne, Terwoert Jeroen",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.116",
+          "cited_by": 0
+        },
+        {
+          "title": "Hybrid office work in women and men: do directly measured physical behaviors differ between days working from home and days working at the office?",
+          "authors": "Wahlström Viktoria, Januario Leticia Bergamin, Mathiassen Svend Erik, Heiden Marina, Hallman David M",
+          "year": 2023,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxad057",
+          "cited_by": 20
+        },
+        {
+          "title": "235 Exposure to resistant fungi across working environments",
+          "authors": "Kofoed Victor",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.091",
+          "cited_by": 0
+        },
+        {
+          "title": "132d Smart sensors for a healthy and safe working environment",
+          "authors": "Kuijpers Eelco",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.142",
+          "cited_by": 0
+        },
+        {
+          "title": "196 Exposure to inhalable, respirable and ultrafine dust from airplanes and diesel engines exhaust for airport workers in the Netherlands",
+          "authors": "Houba Remko, van der Meer Nettie, Kromhout Hans",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.077",
+          "cited_by": 0
+        },
+        {
+          "title": "Working with cattle slurry on farms: emission and dispersion of hydrogen sulfide gas during stirring",
+          "authors": "Gyte Amy, Kelsey Adrian",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae020",
+          "cited_by": 6
+        },
+        {
+          "title": "Effects of the combined exposure to chemicals and unusual working hours",
+          "authors": "Lie Jenny-Anne S, Zienolddiny-Narui Shan, Bråtveit Magne",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae033",
+          "cited_by": 6
+        },
+        {
+          "title": "Exposure to airborne mycotoxins: the riskiest working environments and tasks",
+          "authors": "Marcelloni Anna Maria, Pigini Daniela, Chiominto Alessandra, Gioffrè Angela, Paba Emilia",
+          "year": 2023,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxad070",
+          "cited_by": 38
+        },
+        {
+          "title": "Working Conditions and Work-Related Health Issues of Female Domestic Workers in Four Districts of Karachi",
+          "authors": "Tariq Hira, Shaikh Shiraz, Musharaf Mehjabeen",
+          "year": 2020,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxaa019",
+          "cited_by": 3
+        },
+        {
+          "title": "29 Survey of occupational hygiene professional practice in spanish-speaking countries",
+          "authors": "Fuller Thomas",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.014",
+          "cited_by": 0
+        },
+        {
+          "title": "130 Safe-by-design approach to reduce worker exposure risks while working with nanostructured powders",
+          "authors": "Shandilya Neeraj, Broßell Dirk, Fonseca Ana Sofia, Ribalta Carla, Jensen Keld Alstrup",
+          "year": 2024,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxae035.062",
+          "cited_by": 0
+        },
+        {
+          "title": "Exposure to Respirable Crystalline Silica in the GB Brick Manufacturing and Stone Working Industries",
+          "authors": "Baldwin Peter E J, Yates Timothy, Beattie Helen, Keen Chris, Warren Nicholas",
+          "year": 2019,
+          "journal": "Annals of Work Exposures and Health",
+          "doi": "10.1093/annweh/wxy103",
+          "cited_by": 15
+        }
+      ]
+    }
+  ],
+  "tool_searches": {
+    "paper_search_calls": [
+      {
+        "query": "Netherlands work accidents CBS NEA self-reported occupational accidents trend 2014 2025",
+        "sources": [
+          "openalex",
+          "crossref",
+          "semanticscholar",
+          "pubmed",
+          "europepmc"
+        ],
+        "status": "Crossref + Europe PMC answered; Semantic Scholar and OpenAlex rate-limited (OpenAlex retry after 24331 s)",
+        "n_returned": 10
+      },
+      {
+        "query": "occupational accident self-report survey measurement comparability surveillance Netherlands",
+        "sources": [
+          "openalex",
+          "crossref",
+          "semanticscholar",
+          "pubmed",
+          "europepmc"
+        ],
+        "status": "PubMed + Europe PMC answered; OpenAlex/Semantic Scholar/Crossref rate-limited",
+        "n_returned": 9
+      },
+      {
+        "query": "work-related injury surveillance data quality underreporting self-reported survey audit",
+        "sources": [
+          "openalex",
+          "crossref",
+          "semanticscholar",
+          "pubmed",
+          "europepmc"
+        ],
+        "status": "Crossref + Europe PMC answered; OpenAlex/Semantic Scholar rate-limited",
+        "n_returned": 10
+      },
+      {
+        "query": "self-employed occupational accidents survey Netherlands ZEA",
+        "sources": [
+          "openalex",
+          "crossref",
+          "semanticscholar",
+          "pubmed",
+          "europepmc"
+        ],
+        "status": "Crossref + Europe PMC answered; OpenAlex/Semantic Scholar rate-limited",
+        "n_returned": 10
+      },
+      {
+        "query": "\"Counting injuries and illnesses in the workplace\" international review",
+        "sources": [
+          "openalex",
+          "crossref",
+          "semanticscholar",
+          "pubmed",
+          "europepmc"
+        ],
+        "status": "Crossref + PubMed answered; Semantic Scholar/OpenAlex limited; found Tedone 2017 DOI 10.21916/mlr.2017.23",
+        "n_returned": 8
+      },
+      {
+        "query": "Nationale Enquete Arbeidsomstandigheden NEA occupational accidents self-reported",
+        "sources": [
+          "crossref",
+          "pubmed",
+          "europepmc"
+        ],
+        "status": "Crossref answered; found Houtman 2025 DOI 10.5117/go2025.2.002.hout, Ozdemir 2020, Shannon 1979",
+        "n_returned": 8
+      },
+      {
+        "query": "occupational injury underreporting self-report versus register Netherlands",
+        "sources": [
+          "crossref",
+          "pubmed",
+          "europepmc"
+        ],
+        "status": "Crossref + Europe PMC answered; found Benavides 2004, Wergeland 2012",
+        "n_returned": 10
+      },
+      {
+        "query": "work accident statistics survey redesign comparability trend break",
+        "sources": [
+          "crossref",
+          "pubmed",
+          "europepmc"
+        ],
+        "status": "Europe PMC answered with mostly irrelevant hits; Crossref rate-limited; later Crossref direct search found Hungnes 2024 JOS",
+        "n_returned": 8
+      },
+      {
+        "query": "self-employed workers occupational accidents injury risk survey",
+        "sources": [
+          "crossref",
+          "pubmed",
+          "europepmc"
+        ],
+        "status": "tool error (undefined toLowerCase) - no results; re-run via Europe PMC direct query EPMC5",
+        "n_returned": 0
+      }
+    ],
+    "google_scholar_calls": [
+      {
+        "query": "Netherlands occupational accidents self-reported survey NEA trend measurement",
+        "n_returned": 10,
+        "notable": [
+          "Tedone 2017 Counting injuries and illnesses in the workplace: An international review",
+          "Van Hooff & van den Bossche 2008 The Netherlands working conditions survey",
+          "Janson et al. 2026 Self-reported physical work demands 2014-2023 DOI 10.1080/24725838.2025.2602712"
+        ]
+      },
+      {
+        "query": "\"arbeidsongevallen\" NEA zelfstandig ondernemers ZEA CBS",
+        "n_returned": 9,
+        "notable": [
+          "ZEA 2021 report PDF cbs.nl",
+          "Jonkhout 2023 Precair werk en arbeidsongevallen (Stichting Arbeidsongevallen)",
+          "Arbobalans 2022 (van den Heuvel, de Vroome, Gerritsma)",
+          "Jonkhout 2022 Slachtoffers van arbeidsongevallen in beeld",
+          "NEA 2022 methodologie PDF"
+        ]
+      },
+      {
+        "query": "CBS arbeidsongevallen 2025 werknemers 2,5 procent nieuws",
+        "n_returned": 10,
+        "notable": [
+          "Jonkhout 2023 Precair werk en arbeidsongevallen",
+          "Houtman et al. 2025 Trends in burn-outklachten NEA DOI 10.5117/go2025.2.002.hout"
+        ]
+      },
+      {
+        "query": "\"occupational accidents\" Netherlands trend NEA survey 2024 2025",
+        "n_returned": 9,
+        "notable": [
+          "Popma & Brinkhuis 2026 Heat stress and social dialogue in the Netherlands (NEA context, Industrial Health)"
+        ]
+      }
+    ],
+    "cnki_calls": [
+      {
+        "query": "工作事故 自报调查 监测 测量",
+        "search_type": "主题",
+        "total": 0,
+        "note": "0 records"
+      },
+      {
+        "query": "荷兰 职业伤害 监测 调查",
+        "search_type": "主题",
+        "total": 1,
+        "note": "1 record: 徐昕晨 2025 新就业形态从业者职业伤害保障法律制度研究 (江西财经大学) - law/insurance, not relevant"
+      }
+    ],
+    "grey_literature_and_official_sources": [
+      {
+        "source": "CBS StatLine 8 tables",
+        "url": "https://opendata.cbs.nl/ODataApi/odata/",
+        "status": "fetched and frozen 42 files"
+      },
+      {
+        "source": "CBS NEA 2021 methodology report (TNO/CBS)",
+        "url": "https://monitorarbeid.tno.nl/wp-content/uploads/sites/16/2023/10/NEA-2021-Methodologie-Digitoegankelijk.pdf",
+        "status": "fetched 66 pages"
+      },
+      {
+        "source": "CBS NEA 2022 research description",
+        "url": "https://www.cbs.nl/nl-nl/longread/rapportages/2023/nationale-enquete-arbeidsomstandigheden--nea---2022-onderzoeksbeschrijving?onepage=true",
+        "status": "fetched"
+      },
+      {
+        "source": "CBS NEA 2024 research description",
+        "url": "https://www.cbs.nl/nl-nl/longread/rapportages/2025/nationale-enquete-arbeidsomstandigheden--nea---2024-onderzoeksbeschrijving?onepage=true",
+        "status": "fetched"
+      },
+      {
+        "source": "CBS NEA 2025 research description",
+        "url": "https://www.cbs.nl/nl-nl/longread/rapportages/2026/nationale-enquete-arbeidsomstandigheden--nea---2025-onderzoeksbeschrijving?onepage=true",
+        "status": "fetched"
+      },
+      {
+        "source": "CBS ZEA 2025 methodology report",
+        "url": "https://www.cbs.nl/-/media/_pdf/2025/27/methodologischrapport_zea2025.pdf",
+        "status": "fetched 52 pages"
+      },
+      {
+        "source": "CBS ZEA 2021 report",
+        "url": "https://www.cbs.nl/-/media/_pdf/2021/27/zea2021.pdf",
+        "status": "fetched 116 pages"
+      },
+      {
+        "source": "CBS ESAW research description page",
+        "url": "https://www.cbs.nl/nl-nl/onze-diensten/methoden/onderzoeksomschrijvingen/korte-onderzoeksomschrijvingen/european-statistics-on-accidents-at-work--esaw--",
+        "status": "fetched"
+      },
+      {
+        "source": "Eurostat ESAW metadata annex (NL notes)",
+        "url": "https://ec.europa.eu/eurostat/cache/metadata/Annexes/hsw_acc7_work_esms_an_1.pdf",
+        "status": "fetched 3 pages"
+      },
+      {
+        "source": "CBS news 14-1-2026 Minder werknemers met een arbeidsongeval",
+        "url": "https://www.cbs.nl/nl-nl/nieuws/2026/03/minder-werknemers-met-een-arbeidsongeval",
+        "status": "fetched"
+      },
+      {
+        "source": "CBS news 14-5-2024 Vaakst arbeidsongeval met verzuim bij politie en brandweer",
+        "url": "https://www.cbs.nl/nl-nl/nieuws/2024/20/vaakst-arbeidsongeval-met-verzuim-bij-politie-en-brandweer",
+        "status": "fetched"
+      },
+      {
+        "source": "Jonkhout 2022 Slachtoffers van arbeidsongevallen in beeld (Stichting Arbeidsongevallen)",
+        "url": "https://www.stichtingarbeidsongevallen.nl/wp-content/uploads/2023/01/Definitief-rapport-Slachtoffers-van-arbeidsongevallen-in-beeld.pdf",
+        "status": "identified via Google Scholar; not fetched"
+      },
+      {
+        "source": "Jonkhout 2023 Precair werk en arbeidsongevallen (Stichting Arbeidsongevallen)",
+        "url": "https://www.stichtingarbeidsongevallen.nl/wp-content/uploads/2023/08/Onderzoeksrapport-AO-Precair-en-kwetsbare-werkenden.pdf",
+        "status": "identified via Google Scholar; not fetched"
+      },
+      {
+        "source": "Arbobalans 2022 (van den Heuvel, de Vroome, Gerritsma)",
+        "url": "https://monitorarbeid.tno.nl/wp-content/uploads/sites/16/2023/10/Arbobalans-2022.pdf",
+        "status": "identified via Google Scholar; not fetched"
+      }
+    ],
+    "search_gaps": [
+      "OpenAlex API rate-limited throughout session (retry after ~24,000 s) - not searched",
+      "Semantic Scholar API rate-limited on paper_search calls - only Crossref/PubMed/Europe PMC returned",
+      "Crossref intermittently rate-limited (two queries returned rate limit)",
+      "Scopus, Web of Science, Embase, CINAHL not searched (no access)",
+      "CNKI searched 2 queries: 0 and 1 irrelevant law record",
+      "Google Scholar searched 4 queries, top 10 each; only grey literature and one NEA trend paper found",
+      "No full text read for peer-reviewed papers; abstracts/snippets only; official CBS/Eurostat/NEA/ ZEA documents read in full for relevant sections"
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+[
+ {
+  "Key": "T001040",
+  "Title": "Totaal",
+  "Description": "",
+  "CategoryGroupID": 1
+ },
+ {
+  "Key": "A051735",
+  "Title": "Herkomst: geboren in Nederland",
+  "Description": "",
+  "CategoryGroupID": 2
+ },
+ {
+  "Key": "A051736",
+  "Title": "Herkomst: geboren buiten Nederland",
+  "Description": "",
+  "CategoryGroupID": 2
+ },
+ {
+  "Key": "A051760",
+  "Title": "Herkomst: geb. in NL, ouders in NL",
+  "Description": "Persoon en beide ouders zijn geboren in Nederland.",
+  "CategoryGroupID": 3
+ },
+ {
+  "Key": "A051761",
+  "Title": "Herkomst: geb. in NL, ouder(s) in Europa",
+  "Description": "In Nederland geboren persoon met één of twee in Europa (exclusief Nederland) geboren ouder(s).",
+  "CategoryGroupID": 3
+ },
+ {
+  "Key": "A051762",
+  "Title": "Herkomst: geb. NL, ouder(s) buit. Europa",
+  "Description": "In Nederland geboren persoon met één of twee buiten Europa geboren ouder(s).",
+  "CategoryGroupID": 3
+ },
+ {
+  "Key": "A051763",
+  "Title": "Herkomst: geboren in Europa (excl. NL)",
+  "Description": "Persoon geboren in Europa (exclusief Nederland).",
+  "CategoryGroupID": 3
+ },
+ {
+  "Key": "A051764",
+  "Title": "Herkomst: geboren buiten Europa",
+  "Description": "",
+  "CategoryGroupID": 3
+ },
+ {
+  "Key": "1012600",
+  "Title": "Herkomstland: Nederland",
+  "Description": "",
+  "CategoryGroupID": 4
+ },
+ {
+  "Key": "H007933",
+  "Title": "Herkomstland: Europa (excl. Nederland)",
+  "Description": "De landen Armenië, Azerbeidzjan, Georgië, Kazachstan, Kirgizië, Oezbekistan, Tadzjikistan, Turkmenistan en Turkije vallen binnen deze indeling onder Azië.",
+  "CategoryGroupID": 4
+ },
+ {
+  "Key": "H008859",
+  "Title": "Herkomstland: buiten Europa",
+  "Description": "",
+  "CategoryGroupID": 4
+ },
+ {
+  "Key": "2021209",
+  "Title": "Arbeidsduur: deeltijd",
+  "Description": "Het aantal uren dat een persoon in een normale of gemiddelde werkweek werkt, is minder dan 35 uur.",
+  "CategoryGroupID": 5
+ },
+ {
+  "Key": "2021211",
+  "Title": "Arbeidsduur: minder dan 20 uur per week",
+  "Description": "Het aantal uren dat een persoon in een normale of gemiddelde werkweek werkt, is minder dan 20 uur.",
+  "CategoryGroupID": 5
+ },
+ {
+  "Key": "2021230",
+  "Title": "Arbeidsduur: 20 tot 35 uur per week",
+  "Description": "Het aantal uren dat een persoon in een normale of gemiddelde werkweek werkt, is 20 tot 35 uur.",
+  "CategoryGroupID": 5
+ },
+ {
+  "Key": "2021240",
+  "Title": "Arbeidsduur: voltijd",
+  "Description": "Het aantal uren dat een persoon in een normale of gemiddelde werkweek werkt, is 35 uur of meer.",
+  "CategoryGroupID": 5
+ }
+]

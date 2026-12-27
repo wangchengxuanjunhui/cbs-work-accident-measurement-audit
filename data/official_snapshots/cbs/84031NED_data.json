@@ -1,0 +1,2381 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/84031NED/$metadata#Cbs.OData.WebAPI.UntypedDataSet","value":[
+    {
+      "ID":0,"Bedrijfskenmerken":"T001380","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      88"
+    },{
+      "ID":1,"Bedrijfskenmerken":"T001380","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      73"
+    },{
+      "ID":2,"Bedrijfskenmerken":"T001380","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      81"
+    },{
+      "ID":3,"Bedrijfskenmerken":"T001380","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      93"
+    },{
+      "ID":4,"Bedrijfskenmerken":"T001380","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      91"
+    },{
+      "ID":5,"Bedrijfskenmerken":"T001380","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      93"
+    },{
+      "ID":6,"Bedrijfskenmerken":"T001380","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      77"
+    },{
+      "ID":7,"Bedrijfskenmerken":"T001380","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      82"
+    },{
+      "ID":8,"Bedrijfskenmerken":"T001380","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      85"
+    },{
+      "ID":9,"Bedrijfskenmerken":"T001380","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      85"
+    },{
+      "ID":10,"Bedrijfskenmerken":"T001380","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      85"
+    },{
+      "ID":11,"Bedrijfskenmerken":"T001380","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      80"
+    },{
+      "ID":12,"Bedrijfskenmerken":"T001380","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      66"
+    },{
+      "ID":13,"Bedrijfskenmerken":"T001380","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      74"
+    },{
+      "ID":14,"Bedrijfskenmerken":"T001380","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      86"
+    },{
+      "ID":15,"Bedrijfskenmerken":"T001380","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      85"
+    },{
+      "ID":16,"Bedrijfskenmerken":"T001380","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      86"
+    },{
+      "ID":17,"Bedrijfskenmerken":"T001380","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      71"
+    },{
+      "ID":18,"Bedrijfskenmerken":"T001380","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      76"
+    },{
+      "ID":19,"Bedrijfskenmerken":"T001380","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      78"
+    },{
+      "ID":20,"Bedrijfskenmerken":"T001380","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      78"
+    },{
+      "ID":21,"Bedrijfskenmerken":"T001380","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      79"
+    },{
+      "ID":22,"Bedrijfskenmerken":"T001380","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      96"
+    },{
+      "ID":23,"Bedrijfskenmerken":"T001380","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      80"
+    },{
+      "ID":24,"Bedrijfskenmerken":"T001380","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      89"
+    },{
+      "ID":25,"Bedrijfskenmerken":"T001380","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"     102"
+    },{
+      "ID":26,"Bedrijfskenmerken":"T001380","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      98"
+    },{
+      "ID":27,"Bedrijfskenmerken":"T001380","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"     100"
+    },{
+      "ID":28,"Bedrijfskenmerken":"T001380","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      83"
+    },{
+      "ID":29,"Bedrijfskenmerken":"T001380","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      90"
+    },{
+      "ID":30,"Bedrijfskenmerken":"T001380","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      92"
+    },{
+      "ID":31,"Bedrijfskenmerken":"T001380","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      92"
+    },{
+      "ID":32,"Bedrijfskenmerken":"T001380","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      92"
+    },{
+      "ID":33,"Bedrijfskenmerken":"301000 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":34,"Bedrijfskenmerken":"301000 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":35,"Bedrijfskenmerken":"301000 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":36,"Bedrijfskenmerken":"301000 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":37,"Bedrijfskenmerken":"301000 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":38,"Bedrijfskenmerken":"301000 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":39,"Bedrijfskenmerken":"301000 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":40,"Bedrijfskenmerken":"301000 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":41,"Bedrijfskenmerken":"301000 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":42,"Bedrijfskenmerken":"301000 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":43,"Bedrijfskenmerken":"301000 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":44,"Bedrijfskenmerken":"301000 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":45,"Bedrijfskenmerken":"301000 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":46,"Bedrijfskenmerken":"301000 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":47,"Bedrijfskenmerken":"301000 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":48,"Bedrijfskenmerken":"301000 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":49,"Bedrijfskenmerken":"301000 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":50,"Bedrijfskenmerken":"301000 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":51,"Bedrijfskenmerken":"301000 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":52,"Bedrijfskenmerken":"301000 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":53,"Bedrijfskenmerken":"301000 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":54,"Bedrijfskenmerken":"301000 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":55,"Bedrijfskenmerken":"301000 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":56,"Bedrijfskenmerken":"301000 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":57,"Bedrijfskenmerken":"301000 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":58,"Bedrijfskenmerken":"301000 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":59,"Bedrijfskenmerken":"301000 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":60,"Bedrijfskenmerken":"301000 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":61,"Bedrijfskenmerken":"301000 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":62,"Bedrijfskenmerken":"301000 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":63,"Bedrijfskenmerken":"301000 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":64,"Bedrijfskenmerken":"301000 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":65,"Bedrijfskenmerken":"301000 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":66,"Bedrijfskenmerken":"305700 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":67,"Bedrijfskenmerken":"305700 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":68,"Bedrijfskenmerken":"305700 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":69,"Bedrijfskenmerken":"305700 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":70,"Bedrijfskenmerken":"305700 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":71,"Bedrijfskenmerken":"305700 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":72,"Bedrijfskenmerken":"305700 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":73,"Bedrijfskenmerken":"305700 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":74,"Bedrijfskenmerken":"305700 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":75,"Bedrijfskenmerken":"305700 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":76,"Bedrijfskenmerken":"305700 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":77,"Bedrijfskenmerken":"305700 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":78,"Bedrijfskenmerken":"305700 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":79,"Bedrijfskenmerken":"305700 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":80,"Bedrijfskenmerken":"305700 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":81,"Bedrijfskenmerken":"305700 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":82,"Bedrijfskenmerken":"305700 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":83,"Bedrijfskenmerken":"305700 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":84,"Bedrijfskenmerken":"305700 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":85,"Bedrijfskenmerken":"305700 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":86,"Bedrijfskenmerken":"305700 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":87,"Bedrijfskenmerken":"305700 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":88,"Bedrijfskenmerken":"305700 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":89,"Bedrijfskenmerken":"305700 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":90,"Bedrijfskenmerken":"305700 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":91,"Bedrijfskenmerken":"305700 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":92,"Bedrijfskenmerken":"305700 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":93,"Bedrijfskenmerken":"305700 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":94,"Bedrijfskenmerken":"305700 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":95,"Bedrijfskenmerken":"305700 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":96,"Bedrijfskenmerken":"305700 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":97,"Bedrijfskenmerken":"305700 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":98,"Bedrijfskenmerken":"305700 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":99,"Bedrijfskenmerken":"300002 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":100,"Bedrijfskenmerken":"300002 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      15"
+    },{
+      "ID":101,"Bedrijfskenmerken":"300002 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":102,"Bedrijfskenmerken":"300002 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      19"
+    },{
+      "ID":103,"Bedrijfskenmerken":"300002 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      18"
+    },{
+      "ID":104,"Bedrijfskenmerken":"300002 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":105,"Bedrijfskenmerken":"300002 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":106,"Bedrijfskenmerken":"300002 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":107,"Bedrijfskenmerken":"300002 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":108,"Bedrijfskenmerken":"300002 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":109,"Bedrijfskenmerken":"300002 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":110,"Bedrijfskenmerken":"300002 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":111,"Bedrijfskenmerken":"300002 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":112,"Bedrijfskenmerken":"300002 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":113,"Bedrijfskenmerken":"300002 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      15"
+    },{
+      "ID":114,"Bedrijfskenmerken":"300002 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      15"
+    },{
+      "ID":115,"Bedrijfskenmerken":"300002 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":116,"Bedrijfskenmerken":"300002 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":117,"Bedrijfskenmerken":"300002 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":118,"Bedrijfskenmerken":"300002 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":119,"Bedrijfskenmerken":"300002 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":120,"Bedrijfskenmerken":"300002 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":121,"Bedrijfskenmerken":"300002 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":122,"Bedrijfskenmerken":"300002 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      18"
+    },{
+      "ID":123,"Bedrijfskenmerken":"300002 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":124,"Bedrijfskenmerken":"300002 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      23"
+    },{
+      "ID":125,"Bedrijfskenmerken":"300002 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":126,"Bedrijfskenmerken":"300002 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":127,"Bedrijfskenmerken":"300002 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":128,"Bedrijfskenmerken":"300002 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":129,"Bedrijfskenmerken":"300002 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":130,"Bedrijfskenmerken":"300002 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      15"
+    },{
+      "ID":131,"Bedrijfskenmerken":"300002 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":132,"Bedrijfskenmerken":"300003 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":133,"Bedrijfskenmerken":"300003 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":134,"Bedrijfskenmerken":"300003 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      23"
+    },{
+      "ID":135,"Bedrijfskenmerken":"300003 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      23"
+    },{
+      "ID":136,"Bedrijfskenmerken":"300003 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":137,"Bedrijfskenmerken":"300003 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":138,"Bedrijfskenmerken":"300003 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      15"
+    },{
+      "ID":139,"Bedrijfskenmerken":"300003 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":140,"Bedrijfskenmerken":"300003 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":141,"Bedrijfskenmerken":"300003 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      18"
+    },{
+      "ID":142,"Bedrijfskenmerken":"300003 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      15"
+    },{
+      "ID":143,"Bedrijfskenmerken":"300003 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":144,"Bedrijfskenmerken":"300003 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      18"
+    },{
+      "ID":145,"Bedrijfskenmerken":"300003 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":146,"Bedrijfskenmerken":"300003 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":147,"Bedrijfskenmerken":"300003 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":148,"Bedrijfskenmerken":"300003 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":149,"Bedrijfskenmerken":"300003 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":150,"Bedrijfskenmerken":"300003 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":151,"Bedrijfskenmerken":"300003 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      15"
+    },{
+      "ID":152,"Bedrijfskenmerken":"300003 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      15"
+    },{
+      "ID":153,"Bedrijfskenmerken":"300003 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":154,"Bedrijfskenmerken":"300003 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      25"
+    },{
+      "ID":155,"Bedrijfskenmerken":"300003 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      26"
+    },{
+      "ID":156,"Bedrijfskenmerken":"300003 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":157,"Bedrijfskenmerken":"300003 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      28"
+    },{
+      "ID":158,"Bedrijfskenmerken":"300003 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":159,"Bedrijfskenmerken":"300003 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":160,"Bedrijfskenmerken":"300003 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      19"
+    },{
+      "ID":161,"Bedrijfskenmerken":"300003 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":162,"Bedrijfskenmerken":"300003 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":163,"Bedrijfskenmerken":"300003 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":164,"Bedrijfskenmerken":"300003 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      18"
+    },{
+      "ID":165,"Bedrijfskenmerken":"307500 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":166,"Bedrijfskenmerken":"307500 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":167,"Bedrijfskenmerken":"307500 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":168,"Bedrijfskenmerken":"307500 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":169,"Bedrijfskenmerken":"307500 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":170,"Bedrijfskenmerken":"307500 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":171,"Bedrijfskenmerken":"307500 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":172,"Bedrijfskenmerken":"307500 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":173,"Bedrijfskenmerken":"307500 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":174,"Bedrijfskenmerken":"307500 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":175,"Bedrijfskenmerken":"307500 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":176,"Bedrijfskenmerken":"307500 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":177,"Bedrijfskenmerken":"307500 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":178,"Bedrijfskenmerken":"307500 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":179,"Bedrijfskenmerken":"307500 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":180,"Bedrijfskenmerken":"307500 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":181,"Bedrijfskenmerken":"307500 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":182,"Bedrijfskenmerken":"307500 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":183,"Bedrijfskenmerken":"307500 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":184,"Bedrijfskenmerken":"307500 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":185,"Bedrijfskenmerken":"307500 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":186,"Bedrijfskenmerken":"307500 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":187,"Bedrijfskenmerken":"307500 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":188,"Bedrijfskenmerken":"307500 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      18"
+    },{
+      "ID":189,"Bedrijfskenmerken":"307500 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":190,"Bedrijfskenmerken":"307500 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":191,"Bedrijfskenmerken":"307500 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":192,"Bedrijfskenmerken":"307500 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      15"
+    },{
+      "ID":193,"Bedrijfskenmerken":"307500 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":194,"Bedrijfskenmerken":"307500 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      15"
+    },{
+      "ID":195,"Bedrijfskenmerken":"307500 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":196,"Bedrijfskenmerken":"307500 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":197,"Bedrijfskenmerken":"307500 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":198,"Bedrijfskenmerken":"346600 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":199,"Bedrijfskenmerken":"346600 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":200,"Bedrijfskenmerken":"346600 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":201,"Bedrijfskenmerken":"346600 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":202,"Bedrijfskenmerken":"346600 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":203,"Bedrijfskenmerken":"346600 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":204,"Bedrijfskenmerken":"346600 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":205,"Bedrijfskenmerken":"346600 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":206,"Bedrijfskenmerken":"346600 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":207,"Bedrijfskenmerken":"346600 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":208,"Bedrijfskenmerken":"346600 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":209,"Bedrijfskenmerken":"346600 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":210,"Bedrijfskenmerken":"346600 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":211,"Bedrijfskenmerken":"346600 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":212,"Bedrijfskenmerken":"346600 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":213,"Bedrijfskenmerken":"346600 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":214,"Bedrijfskenmerken":"346600 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":215,"Bedrijfskenmerken":"346600 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":216,"Bedrijfskenmerken":"346600 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":217,"Bedrijfskenmerken":"346600 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":218,"Bedrijfskenmerken":"346600 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":219,"Bedrijfskenmerken":"346600 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":220,"Bedrijfskenmerken":"346600 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":221,"Bedrijfskenmerken":"346600 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":222,"Bedrijfskenmerken":"346600 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":223,"Bedrijfskenmerken":"346600 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":224,"Bedrijfskenmerken":"346600 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":225,"Bedrijfskenmerken":"346600 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":226,"Bedrijfskenmerken":"346600 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":227,"Bedrijfskenmerken":"346600 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":228,"Bedrijfskenmerken":"346600 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":229,"Bedrijfskenmerken":"346600 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":230,"Bedrijfskenmerken":"346600 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":231,"Bedrijfskenmerken":"348000 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":232,"Bedrijfskenmerken":"348000 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":233,"Bedrijfskenmerken":"348000 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":234,"Bedrijfskenmerken":"348000 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":235,"Bedrijfskenmerken":"348000 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":236,"Bedrijfskenmerken":"348000 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":237,"Bedrijfskenmerken":"348000 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":238,"Bedrijfskenmerken":"348000 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":239,"Bedrijfskenmerken":"348000 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":240,"Bedrijfskenmerken":"348000 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":241,"Bedrijfskenmerken":"348000 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":242,"Bedrijfskenmerken":"348000 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":243,"Bedrijfskenmerken":"348000 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":244,"Bedrijfskenmerken":"348000 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":245,"Bedrijfskenmerken":"348000 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":246,"Bedrijfskenmerken":"348000 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":247,"Bedrijfskenmerken":"348000 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":248,"Bedrijfskenmerken":"348000 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":249,"Bedrijfskenmerken":"348000 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":250,"Bedrijfskenmerken":"348000 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":251,"Bedrijfskenmerken":"348000 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":252,"Bedrijfskenmerken":"348000 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":253,"Bedrijfskenmerken":"348000 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":254,"Bedrijfskenmerken":"348000 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":255,"Bedrijfskenmerken":"348000 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":256,"Bedrijfskenmerken":"348000 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":257,"Bedrijfskenmerken":"348000 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":258,"Bedrijfskenmerken":"348000 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":259,"Bedrijfskenmerken":"348000 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":260,"Bedrijfskenmerken":"348000 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":261,"Bedrijfskenmerken":"348000 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":262,"Bedrijfskenmerken":"348000 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":263,"Bedrijfskenmerken":"348000 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":264,"Bedrijfskenmerken":"350000 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":265,"Bedrijfskenmerken":"350000 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":266,"Bedrijfskenmerken":"350000 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":267,"Bedrijfskenmerken":"350000 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":268,"Bedrijfskenmerken":"350000 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":269,"Bedrijfskenmerken":"350000 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":270,"Bedrijfskenmerken":"350000 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":271,"Bedrijfskenmerken":"350000 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":272,"Bedrijfskenmerken":"350000 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":273,"Bedrijfskenmerken":"350000 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":274,"Bedrijfskenmerken":"350000 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":275,"Bedrijfskenmerken":"350000 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":276,"Bedrijfskenmerken":"350000 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":277,"Bedrijfskenmerken":"350000 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":278,"Bedrijfskenmerken":"350000 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":279,"Bedrijfskenmerken":"350000 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":280,"Bedrijfskenmerken":"350000 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":281,"Bedrijfskenmerken":"350000 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":282,"Bedrijfskenmerken":"350000 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":283,"Bedrijfskenmerken":"350000 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":284,"Bedrijfskenmerken":"350000 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":285,"Bedrijfskenmerken":"350000 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":286,"Bedrijfskenmerken":"350000 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":287,"Bedrijfskenmerken":"350000 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":288,"Bedrijfskenmerken":"350000 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":289,"Bedrijfskenmerken":"350000 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":290,"Bedrijfskenmerken":"350000 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":291,"Bedrijfskenmerken":"350000 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":292,"Bedrijfskenmerken":"350000 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":293,"Bedrijfskenmerken":"350000 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":294,"Bedrijfskenmerken":"350000 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":295,"Bedrijfskenmerken":"350000 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":296,"Bedrijfskenmerken":"350000 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":297,"Bedrijfskenmerken":"300006 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":298,"Bedrijfskenmerken":"300006 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      23"
+    },{
+      "ID":299,"Bedrijfskenmerken":"300006 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      23"
+    },{
+      "ID":300,"Bedrijfskenmerken":"300006 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      28"
+    },{
+      "ID":301,"Bedrijfskenmerken":"300006 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      28"
+    },{
+      "ID":302,"Bedrijfskenmerken":"300006 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      31"
+    },{
+      "ID":303,"Bedrijfskenmerken":"300006 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":304,"Bedrijfskenmerken":"300006 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      28"
+    },{
+      "ID":305,"Bedrijfskenmerken":"300006 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      31"
+    },{
+      "ID":306,"Bedrijfskenmerken":"300006 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      30"
+    },{
+      "ID":307,"Bedrijfskenmerken":"300006 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      28"
+    },{
+      "ID":308,"Bedrijfskenmerken":"300006 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":309,"Bedrijfskenmerken":"300006 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      19"
+    },{
+      "ID":310,"Bedrijfskenmerken":"300006 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      19"
+    },{
+      "ID":311,"Bedrijfskenmerken":"300006 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":312,"Bedrijfskenmerken":"300006 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      25"
+    },{
+      "ID":313,"Bedrijfskenmerken":"300006 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":314,"Bedrijfskenmerken":"300006 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      23"
+    },{
+      "ID":315,"Bedrijfskenmerken":"300006 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":316,"Bedrijfskenmerken":"300006 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":317,"Bedrijfskenmerken":"300006 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":318,"Bedrijfskenmerken":"300006 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      25"
+    },{
+      "ID":319,"Bedrijfskenmerken":"300006 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      29"
+    },{
+      "ID":320,"Bedrijfskenmerken":"300006 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":321,"Bedrijfskenmerken":"300006 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":322,"Bedrijfskenmerken":"300006 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      32"
+    },{
+      "ID":323,"Bedrijfskenmerken":"300006 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      32"
+    },{
+      "ID":324,"Bedrijfskenmerken":"300006 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      35"
+    },{
+      "ID":325,"Bedrijfskenmerken":"300006 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      31"
+    },{
+      "ID":326,"Bedrijfskenmerken":"300006 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      32"
+    },{
+      "ID":327,"Bedrijfskenmerken":"300006 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      36"
+    },{
+      "ID":328,"Bedrijfskenmerken":"300006 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      35"
+    },{
+      "ID":329,"Bedrijfskenmerken":"300006 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      32"
+    },{
+      "ID":330,"Bedrijfskenmerken":"300007 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      33"
+    },{
+      "ID":331,"Bedrijfskenmerken":"300007 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      32"
+    },{
+      "ID":332,"Bedrijfskenmerken":"300007 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      35"
+    },{
+      "ID":333,"Bedrijfskenmerken":"300007 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      40"
+    },{
+      "ID":334,"Bedrijfskenmerken":"300007 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      38"
+    },{
+      "ID":335,"Bedrijfskenmerken":"300007 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      43"
+    },{
+      "ID":336,"Bedrijfskenmerken":"300007 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      40"
+    },{
+      "ID":337,"Bedrijfskenmerken":"300007 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      39"
+    },{
+      "ID":338,"Bedrijfskenmerken":"300007 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      41"
+    },{
+      "ID":339,"Bedrijfskenmerken":"300007 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      41"
+    },{
+      "ID":340,"Bedrijfskenmerken":"300007 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      41"
+    },{
+      "ID":341,"Bedrijfskenmerken":"300007 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      29"
+    },{
+      "ID":342,"Bedrijfskenmerken":"300007 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      28"
+    },{
+      "ID":343,"Bedrijfskenmerken":"300007 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      30"
+    },{
+      "ID":344,"Bedrijfskenmerken":"300007 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      35"
+    },{
+      "ID":345,"Bedrijfskenmerken":"300007 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      34"
+    },{
+      "ID":346,"Bedrijfskenmerken":"300007 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      39"
+    },{
+      "ID":347,"Bedrijfskenmerken":"300007 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      36"
+    },{
+      "ID":348,"Bedrijfskenmerken":"300007 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      34"
+    },{
+      "ID":349,"Bedrijfskenmerken":"300007 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      37"
+    },{
+      "ID":350,"Bedrijfskenmerken":"300007 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      37"
+    },{
+      "ID":351,"Bedrijfskenmerken":"300007 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      36"
+    },{
+      "ID":352,"Bedrijfskenmerken":"300007 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      39"
+    },{
+      "ID":353,"Bedrijfskenmerken":"300007 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      37"
+    },{
+      "ID":354,"Bedrijfskenmerken":"300007 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      40"
+    },{
+      "ID":355,"Bedrijfskenmerken":"300007 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      46"
+    },{
+      "ID":356,"Bedrijfskenmerken":"300007 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      43"
+    },{
+      "ID":357,"Bedrijfskenmerken":"300007 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      48"
+    },{
+      "ID":358,"Bedrijfskenmerken":"300007 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      45"
+    },{
+      "ID":359,"Bedrijfskenmerken":"300007 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      44"
+    },{
+      "ID":360,"Bedrijfskenmerken":"300007 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      46"
+    },{
+      "ID":361,"Bedrijfskenmerken":"300007 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      46"
+    },{
+      "ID":362,"Bedrijfskenmerken":"300007 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      45"
+    },{
+      "ID":363,"Bedrijfskenmerken":"354200 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":364,"Bedrijfskenmerken":"354200 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":365,"Bedrijfskenmerken":"354200 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":366,"Bedrijfskenmerken":"354200 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":367,"Bedrijfskenmerken":"354200 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":368,"Bedrijfskenmerken":"354200 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      15"
+    },{
+      "ID":369,"Bedrijfskenmerken":"354200 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":370,"Bedrijfskenmerken":"354200 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":371,"Bedrijfskenmerken":"354200 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":372,"Bedrijfskenmerken":"354200 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":373,"Bedrijfskenmerken":"354200 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":374,"Bedrijfskenmerken":"354200 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":375,"Bedrijfskenmerken":"354200 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":376,"Bedrijfskenmerken":"354200 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":377,"Bedrijfskenmerken":"354200 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":378,"Bedrijfskenmerken":"354200 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":379,"Bedrijfskenmerken":"354200 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":380,"Bedrijfskenmerken":"354200 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":381,"Bedrijfskenmerken":"354200 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":382,"Bedrijfskenmerken":"354200 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":383,"Bedrijfskenmerken":"354200 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":384,"Bedrijfskenmerken":"354200 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":385,"Bedrijfskenmerken":"354200 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":386,"Bedrijfskenmerken":"354200 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":387,"Bedrijfskenmerken":"354200 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":388,"Bedrijfskenmerken":"354200 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      18"
+    },{
+      "ID":389,"Bedrijfskenmerken":"354200 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":390,"Bedrijfskenmerken":"354200 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      18"
+    },{
+      "ID":391,"Bedrijfskenmerken":"354200 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      18"
+    },{
+      "ID":392,"Bedrijfskenmerken":"354200 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":393,"Bedrijfskenmerken":"354200 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":394,"Bedrijfskenmerken":"354200 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":395,"Bedrijfskenmerken":"354200 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      19"
+    },{
+      "ID":396,"Bedrijfskenmerken":"383100 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":397,"Bedrijfskenmerken":"383100 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":398,"Bedrijfskenmerken":"383100 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":399,"Bedrijfskenmerken":"383100 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":400,"Bedrijfskenmerken":"383100 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":401,"Bedrijfskenmerken":"383100 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":402,"Bedrijfskenmerken":"383100 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":403,"Bedrijfskenmerken":"383100 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":404,"Bedrijfskenmerken":"383100 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":405,"Bedrijfskenmerken":"383100 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":406,"Bedrijfskenmerken":"383100 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":407,"Bedrijfskenmerken":"383100 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":408,"Bedrijfskenmerken":"383100 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":409,"Bedrijfskenmerken":"383100 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":410,"Bedrijfskenmerken":"383100 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":411,"Bedrijfskenmerken":"383100 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":412,"Bedrijfskenmerken":"383100 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":413,"Bedrijfskenmerken":"383100 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":414,"Bedrijfskenmerken":"383100 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":415,"Bedrijfskenmerken":"383100 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":416,"Bedrijfskenmerken":"383100 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":417,"Bedrijfskenmerken":"383100 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":418,"Bedrijfskenmerken":"383100 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":419,"Bedrijfskenmerken":"383100 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":420,"Bedrijfskenmerken":"383100 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":421,"Bedrijfskenmerken":"383100 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":422,"Bedrijfskenmerken":"383100 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":423,"Bedrijfskenmerken":"383100 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":424,"Bedrijfskenmerken":"383100 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":425,"Bedrijfskenmerken":"383100 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":426,"Bedrijfskenmerken":"383100 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":427,"Bedrijfskenmerken":"383100 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      15"
+    },{
+      "ID":428,"Bedrijfskenmerken":"383100 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":429,"Bedrijfskenmerken":"389100 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":430,"Bedrijfskenmerken":"389100 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":431,"Bedrijfskenmerken":"389100 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":432,"Bedrijfskenmerken":"389100 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":433,"Bedrijfskenmerken":"389100 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":434,"Bedrijfskenmerken":"389100 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":435,"Bedrijfskenmerken":"389100 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":436,"Bedrijfskenmerken":"389100 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":437,"Bedrijfskenmerken":"389100 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":438,"Bedrijfskenmerken":"389100 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":439,"Bedrijfskenmerken":"389100 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":440,"Bedrijfskenmerken":"389100 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":441,"Bedrijfskenmerken":"389100 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":442,"Bedrijfskenmerken":"389100 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":443,"Bedrijfskenmerken":"389100 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":444,"Bedrijfskenmerken":"389100 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":445,"Bedrijfskenmerken":"389100 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":446,"Bedrijfskenmerken":"389100 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":447,"Bedrijfskenmerken":"389100 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":448,"Bedrijfskenmerken":"389100 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":449,"Bedrijfskenmerken":"389100 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":450,"Bedrijfskenmerken":"389100 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":451,"Bedrijfskenmerken":"389100 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":452,"Bedrijfskenmerken":"389100 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":453,"Bedrijfskenmerken":"389100 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":454,"Bedrijfskenmerken":"389100 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":455,"Bedrijfskenmerken":"389100 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":456,"Bedrijfskenmerken":"389100 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":457,"Bedrijfskenmerken":"389100 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":458,"Bedrijfskenmerken":"389100 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":459,"Bedrijfskenmerken":"389100 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":460,"Bedrijfskenmerken":"389100 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":461,"Bedrijfskenmerken":"389100 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":462,"Bedrijfskenmerken":"391600 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":463,"Bedrijfskenmerken":"391600 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":464,"Bedrijfskenmerken":"391600 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":465,"Bedrijfskenmerken":"391600 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":466,"Bedrijfskenmerken":"391600 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":467,"Bedrijfskenmerken":"391600 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":468,"Bedrijfskenmerken":"391600 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":469,"Bedrijfskenmerken":"391600 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":470,"Bedrijfskenmerken":"391600 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":471,"Bedrijfskenmerken":"391600 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":472,"Bedrijfskenmerken":"391600 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":473,"Bedrijfskenmerken":"391600 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":474,"Bedrijfskenmerken":"391600 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":475,"Bedrijfskenmerken":"391600 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":476,"Bedrijfskenmerken":"391600 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":477,"Bedrijfskenmerken":"391600 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":478,"Bedrijfskenmerken":"391600 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":479,"Bedrijfskenmerken":"391600 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":480,"Bedrijfskenmerken":"391600 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":481,"Bedrijfskenmerken":"391600 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":482,"Bedrijfskenmerken":"391600 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":483,"Bedrijfskenmerken":"391600 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":484,"Bedrijfskenmerken":"391600 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":485,"Bedrijfskenmerken":"391600 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":486,"Bedrijfskenmerken":"391600 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":487,"Bedrijfskenmerken":"391600 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":488,"Bedrijfskenmerken":"391600 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":489,"Bedrijfskenmerken":"391600 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":490,"Bedrijfskenmerken":"391600 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":491,"Bedrijfskenmerken":"391600 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":492,"Bedrijfskenmerken":"391600 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":493,"Bedrijfskenmerken":"391600 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":494,"Bedrijfskenmerken":"391600 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":495,"Bedrijfskenmerken":"396300 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":496,"Bedrijfskenmerken":"396300 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":497,"Bedrijfskenmerken":"396300 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":498,"Bedrijfskenmerken":"396300 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":499,"Bedrijfskenmerken":"396300 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":500,"Bedrijfskenmerken":"396300 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":501,"Bedrijfskenmerken":"396300 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":502,"Bedrijfskenmerken":"396300 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":503,"Bedrijfskenmerken":"396300 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":504,"Bedrijfskenmerken":"396300 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":505,"Bedrijfskenmerken":"396300 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":506,"Bedrijfskenmerken":"396300 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":507,"Bedrijfskenmerken":"396300 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":508,"Bedrijfskenmerken":"396300 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":509,"Bedrijfskenmerken":"396300 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":510,"Bedrijfskenmerken":"396300 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":511,"Bedrijfskenmerken":"396300 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":512,"Bedrijfskenmerken":"396300 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":513,"Bedrijfskenmerken":"396300 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":514,"Bedrijfskenmerken":"396300 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":515,"Bedrijfskenmerken":"396300 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":516,"Bedrijfskenmerken":"396300 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":517,"Bedrijfskenmerken":"396300 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":518,"Bedrijfskenmerken":"396300 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":519,"Bedrijfskenmerken":"396300 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":520,"Bedrijfskenmerken":"396300 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":521,"Bedrijfskenmerken":"396300 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":522,"Bedrijfskenmerken":"396300 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":523,"Bedrijfskenmerken":"396300 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":524,"Bedrijfskenmerken":"396300 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":525,"Bedrijfskenmerken":"396300 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":526,"Bedrijfskenmerken":"396300 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":527,"Bedrijfskenmerken":"396300 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":528,"Bedrijfskenmerken":"402000 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":529,"Bedrijfskenmerken":"402000 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":530,"Bedrijfskenmerken":"402000 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":531,"Bedrijfskenmerken":"402000 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":532,"Bedrijfskenmerken":"402000 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":533,"Bedrijfskenmerken":"402000 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":534,"Bedrijfskenmerken":"402000 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":535,"Bedrijfskenmerken":"402000 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":536,"Bedrijfskenmerken":"402000 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":537,"Bedrijfskenmerken":"402000 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":538,"Bedrijfskenmerken":"402000 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":539,"Bedrijfskenmerken":"402000 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":540,"Bedrijfskenmerken":"402000 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":541,"Bedrijfskenmerken":"402000 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":542,"Bedrijfskenmerken":"402000 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":543,"Bedrijfskenmerken":"402000 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":544,"Bedrijfskenmerken":"402000 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":545,"Bedrijfskenmerken":"402000 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":546,"Bedrijfskenmerken":"402000 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":547,"Bedrijfskenmerken":"402000 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":548,"Bedrijfskenmerken":"402000 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":549,"Bedrijfskenmerken":"402000 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":550,"Bedrijfskenmerken":"402000 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":551,"Bedrijfskenmerken":"402000 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":552,"Bedrijfskenmerken":"402000 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":553,"Bedrijfskenmerken":"402000 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":554,"Bedrijfskenmerken":"402000 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":555,"Bedrijfskenmerken":"402000 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":556,"Bedrijfskenmerken":"402000 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":557,"Bedrijfskenmerken":"402000 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":558,"Bedrijfskenmerken":"402000 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":559,"Bedrijfskenmerken":"402000 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":560,"Bedrijfskenmerken":"402000 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":561,"Bedrijfskenmerken":"300010 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":562,"Bedrijfskenmerken":"300010 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":563,"Bedrijfskenmerken":"300010 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":564,"Bedrijfskenmerken":"300010 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":565,"Bedrijfskenmerken":"300010 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":566,"Bedrijfskenmerken":"300010 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":567,"Bedrijfskenmerken":"300010 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":568,"Bedrijfskenmerken":"300010 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":569,"Bedrijfskenmerken":"300010 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":570,"Bedrijfskenmerken":"300010 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":571,"Bedrijfskenmerken":"300010 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":572,"Bedrijfskenmerken":"300010 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":573,"Bedrijfskenmerken":"300010 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":574,"Bedrijfskenmerken":"300010 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":575,"Bedrijfskenmerken":"300010 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":576,"Bedrijfskenmerken":"300010 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":577,"Bedrijfskenmerken":"300010 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":578,"Bedrijfskenmerken":"300010 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":579,"Bedrijfskenmerken":"300010 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":580,"Bedrijfskenmerken":"300010 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":581,"Bedrijfskenmerken":"300010 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":582,"Bedrijfskenmerken":"300010 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":583,"Bedrijfskenmerken":"300010 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":584,"Bedrijfskenmerken":"300010 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":585,"Bedrijfskenmerken":"300010 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":586,"Bedrijfskenmerken":"300010 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":587,"Bedrijfskenmerken":"300010 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":588,"Bedrijfskenmerken":"300010 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":589,"Bedrijfskenmerken":"300010 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":590,"Bedrijfskenmerken":"300010 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":591,"Bedrijfskenmerken":"300010 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":592,"Bedrijfskenmerken":"300010 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":593,"Bedrijfskenmerken":"300010 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":594,"Bedrijfskenmerken":"403300 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":595,"Bedrijfskenmerken":"403300 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":596,"Bedrijfskenmerken":"403300 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":597,"Bedrijfskenmerken":"403300 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":598,"Bedrijfskenmerken":"403300 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":599,"Bedrijfskenmerken":"403300 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":600,"Bedrijfskenmerken":"403300 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":601,"Bedrijfskenmerken":"403300 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":602,"Bedrijfskenmerken":"403300 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":603,"Bedrijfskenmerken":"403300 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":604,"Bedrijfskenmerken":"403300 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":605,"Bedrijfskenmerken":"403300 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":606,"Bedrijfskenmerken":"403300 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":607,"Bedrijfskenmerken":"403300 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":608,"Bedrijfskenmerken":"403300 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":609,"Bedrijfskenmerken":"403300 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":610,"Bedrijfskenmerken":"403300 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":611,"Bedrijfskenmerken":"403300 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":612,"Bedrijfskenmerken":"403300 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":613,"Bedrijfskenmerken":"403300 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":614,"Bedrijfskenmerken":"403300 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":615,"Bedrijfskenmerken":"403300 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":616,"Bedrijfskenmerken":"403300 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":617,"Bedrijfskenmerken":"403300 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":618,"Bedrijfskenmerken":"403300 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":619,"Bedrijfskenmerken":"403300 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":620,"Bedrijfskenmerken":"403300 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":621,"Bedrijfskenmerken":"403300 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":622,"Bedrijfskenmerken":"403300 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":623,"Bedrijfskenmerken":"403300 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":624,"Bedrijfskenmerken":"403300 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":625,"Bedrijfskenmerken":"403300 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":626,"Bedrijfskenmerken":"403300 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":627,"Bedrijfskenmerken":"410200 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":628,"Bedrijfskenmerken":"410200 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":629,"Bedrijfskenmerken":"410200 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":630,"Bedrijfskenmerken":"410200 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":631,"Bedrijfskenmerken":"410200 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":632,"Bedrijfskenmerken":"410200 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":633,"Bedrijfskenmerken":"410200 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":634,"Bedrijfskenmerken":"410200 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":635,"Bedrijfskenmerken":"410200 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":636,"Bedrijfskenmerken":"410200 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":637,"Bedrijfskenmerken":"410200 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":638,"Bedrijfskenmerken":"410200 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":639,"Bedrijfskenmerken":"410200 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":640,"Bedrijfskenmerken":"410200 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":641,"Bedrijfskenmerken":"410200 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":642,"Bedrijfskenmerken":"410200 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":643,"Bedrijfskenmerken":"410200 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":644,"Bedrijfskenmerken":"410200 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":645,"Bedrijfskenmerken":"410200 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":646,"Bedrijfskenmerken":"410200 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":647,"Bedrijfskenmerken":"410200 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":648,"Bedrijfskenmerken":"410200 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":649,"Bedrijfskenmerken":"410200 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":650,"Bedrijfskenmerken":"410200 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":651,"Bedrijfskenmerken":"410200 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":652,"Bedrijfskenmerken":"410200 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":653,"Bedrijfskenmerken":"410200 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":654,"Bedrijfskenmerken":"410200 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":655,"Bedrijfskenmerken":"410200 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":656,"Bedrijfskenmerken":"410200 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":657,"Bedrijfskenmerken":"410200 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":658,"Bedrijfskenmerken":"410200 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":659,"Bedrijfskenmerken":"410200 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":660,"Bedrijfskenmerken":"300012 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      28"
+    },{
+      "ID":661,"Bedrijfskenmerken":"300012 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":662,"Bedrijfskenmerken":"300012 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":663,"Bedrijfskenmerken":"300012 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      26"
+    },{
+      "ID":664,"Bedrijfskenmerken":"300012 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      25"
+    },{
+      "ID":665,"Bedrijfskenmerken":"300012 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      25"
+    },{
+      "ID":666,"Bedrijfskenmerken":"300012 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      19"
+    },{
+      "ID":667,"Bedrijfskenmerken":"300012 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":668,"Bedrijfskenmerken":"300012 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":669,"Bedrijfskenmerken":"300012 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":670,"Bedrijfskenmerken":"300012 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      25"
+    },{
+      "ID":671,"Bedrijfskenmerken":"300012 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":672,"Bedrijfskenmerken":"300012 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":673,"Bedrijfskenmerken":"300012 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      18"
+    },{
+      "ID":674,"Bedrijfskenmerken":"300012 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      22"
+    },{
+      "ID":675,"Bedrijfskenmerken":"300012 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      22"
+    },{
+      "ID":676,"Bedrijfskenmerken":"300012 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      22"
+    },{
+      "ID":677,"Bedrijfskenmerken":"300012 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":678,"Bedrijfskenmerken":"300012 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":679,"Bedrijfskenmerken":"300012 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":680,"Bedrijfskenmerken":"300012 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      18"
+    },{
+      "ID":681,"Bedrijfskenmerken":"300012 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":682,"Bedrijfskenmerken":"300012 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      33"
+    },{
+      "ID":683,"Bedrijfskenmerken":"300012 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":684,"Bedrijfskenmerken":"300012 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      25"
+    },{
+      "ID":685,"Bedrijfskenmerken":"300012 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      31"
+    },{
+      "ID":686,"Bedrijfskenmerken":"300012 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      29"
+    },{
+      "ID":687,"Bedrijfskenmerken":"300012 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      29"
+    },{
+      "ID":688,"Bedrijfskenmerken":"300012 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      22"
+    },{
+      "ID":689,"Bedrijfskenmerken":"300012 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      29"
+    },{
+      "ID":690,"Bedrijfskenmerken":"300012 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      28"
+    },{
+      "ID":691,"Bedrijfskenmerken":"300012 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      25"
+    },{
+      "ID":692,"Bedrijfskenmerken":"300012 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      28"
+    },{
+      "ID":693,"Bedrijfskenmerken":"300013 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      32"
+    },{
+      "ID":694,"Bedrijfskenmerken":"300013 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      19"
+    },{
+      "ID":695,"Bedrijfskenmerken":"300013 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      23"
+    },{
+      "ID":696,"Bedrijfskenmerken":"300013 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      28"
+    },{
+      "ID":697,"Bedrijfskenmerken":"300013 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":698,"Bedrijfskenmerken":"300013 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      29"
+    },{
+      "ID":699,"Bedrijfskenmerken":"300013 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":700,"Bedrijfskenmerken":"300013 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      26"
+    },{
+      "ID":701,"Bedrijfskenmerken":"300013 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      25"
+    },{
+      "ID":702,"Bedrijfskenmerken":"300013 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":703,"Bedrijfskenmerken":"300013 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      28"
+    },{
+      "ID":704,"Bedrijfskenmerken":"300013 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":705,"Bedrijfskenmerken":"300013 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":706,"Bedrijfskenmerken":"300013 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      19"
+    },{
+      "ID":707,"Bedrijfskenmerken":"300013 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":708,"Bedrijfskenmerken":"300013 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":709,"Bedrijfskenmerken":"300013 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      25"
+    },{
+      "ID":710,"Bedrijfskenmerken":"300013 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":711,"Bedrijfskenmerken":"300013 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      22"
+    },{
+      "ID":712,"Bedrijfskenmerken":"300013 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      22"
+    },{
+      "ID":713,"Bedrijfskenmerken":"300013 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":714,"Bedrijfskenmerken":"300013 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":715,"Bedrijfskenmerken":"300013 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      37"
+    },{
+      "ID":716,"Bedrijfskenmerken":"300013 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      23"
+    },{
+      "ID":717,"Bedrijfskenmerken":"300013 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":718,"Bedrijfskenmerken":"300013 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      33"
+    },{
+      "ID":719,"Bedrijfskenmerken":"300013 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      31"
+    },{
+      "ID":720,"Bedrijfskenmerken":"300013 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      33"
+    },{
+      "ID":721,"Bedrijfskenmerken":"300013 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":722,"Bedrijfskenmerken":"300013 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      30"
+    },{
+      "ID":723,"Bedrijfskenmerken":"300013 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      29"
+    },{
+      "ID":724,"Bedrijfskenmerken":"300013 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      28"
+    },{
+      "ID":725,"Bedrijfskenmerken":"300013 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      32"
+    },{
+      "ID":726,"Bedrijfskenmerken":"417400 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":727,"Bedrijfskenmerken":"417400 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":728,"Bedrijfskenmerken":"417400 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":729,"Bedrijfskenmerken":"417400 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":730,"Bedrijfskenmerken":"417400 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":731,"Bedrijfskenmerken":"417400 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":732,"Bedrijfskenmerken":"417400 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":733,"Bedrijfskenmerken":"417400 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":734,"Bedrijfskenmerken":"417400 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":735,"Bedrijfskenmerken":"417400 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":736,"Bedrijfskenmerken":"417400 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":737,"Bedrijfskenmerken":"417400 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":738,"Bedrijfskenmerken":"417400 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":739,"Bedrijfskenmerken":"417400 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":740,"Bedrijfskenmerken":"417400 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":741,"Bedrijfskenmerken":"417400 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":742,"Bedrijfskenmerken":"417400 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":743,"Bedrijfskenmerken":"417400 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":744,"Bedrijfskenmerken":"417400 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":745,"Bedrijfskenmerken":"417400 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":746,"Bedrijfskenmerken":"417400 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":747,"Bedrijfskenmerken":"417400 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":748,"Bedrijfskenmerken":"417400 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":749,"Bedrijfskenmerken":"417400 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":750,"Bedrijfskenmerken":"417400 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":751,"Bedrijfskenmerken":"417400 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":752,"Bedrijfskenmerken":"417400 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":753,"Bedrijfskenmerken":"417400 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":754,"Bedrijfskenmerken":"417400 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":755,"Bedrijfskenmerken":"417400 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":756,"Bedrijfskenmerken":"417400 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":757,"Bedrijfskenmerken":"417400 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":758,"Bedrijfskenmerken":"417400 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":759,"Bedrijfskenmerken":"419000 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":760,"Bedrijfskenmerken":"419000 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":761,"Bedrijfskenmerken":"419000 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":762,"Bedrijfskenmerken":"419000 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":763,"Bedrijfskenmerken":"419000 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":764,"Bedrijfskenmerken":"419000 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":765,"Bedrijfskenmerken":"419000 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":766,"Bedrijfskenmerken":"419000 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":767,"Bedrijfskenmerken":"419000 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":768,"Bedrijfskenmerken":"419000 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":769,"Bedrijfskenmerken":"419000 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":770,"Bedrijfskenmerken":"419000 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":771,"Bedrijfskenmerken":"419000 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":772,"Bedrijfskenmerken":"419000 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":773,"Bedrijfskenmerken":"419000 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":774,"Bedrijfskenmerken":"419000 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":775,"Bedrijfskenmerken":"419000 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":776,"Bedrijfskenmerken":"419000 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":777,"Bedrijfskenmerken":"419000 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":778,"Bedrijfskenmerken":"419000 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":779,"Bedrijfskenmerken":"419000 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":780,"Bedrijfskenmerken":"419000 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":781,"Bedrijfskenmerken":"419000 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":782,"Bedrijfskenmerken":"419000 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":783,"Bedrijfskenmerken":"419000 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":784,"Bedrijfskenmerken":"419000 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":785,"Bedrijfskenmerken":"419000 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":786,"Bedrijfskenmerken":"419000 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":787,"Bedrijfskenmerken":"419000 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":788,"Bedrijfskenmerken":"419000 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":789,"Bedrijfskenmerken":"419000 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":790,"Bedrijfskenmerken":"419000 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":791,"Bedrijfskenmerken":"419000 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":792,"Bedrijfskenmerken":"422400 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      19"
+    },{
+      "ID":793,"Bedrijfskenmerken":"422400 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":794,"Bedrijfskenmerken":"422400 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":795,"Bedrijfskenmerken":"422400 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":796,"Bedrijfskenmerken":"422400 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":797,"Bedrijfskenmerken":"422400 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":798,"Bedrijfskenmerken":"422400 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":799,"Bedrijfskenmerken":"422400 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":800,"Bedrijfskenmerken":"422400 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":801,"Bedrijfskenmerken":"422400 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":802,"Bedrijfskenmerken":"422400 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":803,"Bedrijfskenmerken":"422400 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":804,"Bedrijfskenmerken":"422400 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":805,"Bedrijfskenmerken":"422400 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":806,"Bedrijfskenmerken":"422400 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":807,"Bedrijfskenmerken":"422400 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":808,"Bedrijfskenmerken":"422400 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":809,"Bedrijfskenmerken":"422400 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":810,"Bedrijfskenmerken":"422400 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":811,"Bedrijfskenmerken":"422400 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":812,"Bedrijfskenmerken":"422400 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":813,"Bedrijfskenmerken":"422400 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":814,"Bedrijfskenmerken":"422400 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      23"
+    },{
+      "ID":815,"Bedrijfskenmerken":"422400 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      15"
+    },{
+      "ID":816,"Bedrijfskenmerken":"422400 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":817,"Bedrijfskenmerken":"422400 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":818,"Bedrijfskenmerken":"422400 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":819,"Bedrijfskenmerken":"422400 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      19"
+    },{
+      "ID":820,"Bedrijfskenmerken":"422400 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":821,"Bedrijfskenmerken":"422400 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":822,"Bedrijfskenmerken":"422400 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":823,"Bedrijfskenmerken":"422400 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":824,"Bedrijfskenmerken":"422400 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":825,"Bedrijfskenmerken":"300014 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":826,"Bedrijfskenmerken":"300014 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":827,"Bedrijfskenmerken":"300014 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":828,"Bedrijfskenmerken":"300014 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":829,"Bedrijfskenmerken":"300014 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":830,"Bedrijfskenmerken":"300014 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":831,"Bedrijfskenmerken":"300014 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":832,"Bedrijfskenmerken":"300014 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":833,"Bedrijfskenmerken":"300014 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":834,"Bedrijfskenmerken":"300014 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":835,"Bedrijfskenmerken":"300014 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":836,"Bedrijfskenmerken":"300014 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":837,"Bedrijfskenmerken":"300014 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":838,"Bedrijfskenmerken":"300014 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":839,"Bedrijfskenmerken":"300014 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":840,"Bedrijfskenmerken":"300014 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":841,"Bedrijfskenmerken":"300014 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":842,"Bedrijfskenmerken":"300014 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":843,"Bedrijfskenmerken":"300014 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":844,"Bedrijfskenmerken":"300014 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":845,"Bedrijfskenmerken":"300014 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":846,"Bedrijfskenmerken":"300014 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":847,"Bedrijfskenmerken":"300014 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":848,"Bedrijfskenmerken":"300014 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":849,"Bedrijfskenmerken":"300014 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":850,"Bedrijfskenmerken":"300014 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":851,"Bedrijfskenmerken":"300014 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":852,"Bedrijfskenmerken":"300014 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":853,"Bedrijfskenmerken":"300014 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":854,"Bedrijfskenmerken":"300014 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":855,"Bedrijfskenmerken":"300014 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":856,"Bedrijfskenmerken":"300014 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":857,"Bedrijfskenmerken":"300014 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":858,"Bedrijfskenmerken":"428100 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":859,"Bedrijfskenmerken":"428100 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":860,"Bedrijfskenmerken":"428100 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":861,"Bedrijfskenmerken":"428100 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":862,"Bedrijfskenmerken":"428100 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":863,"Bedrijfskenmerken":"428100 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":864,"Bedrijfskenmerken":"428100 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":865,"Bedrijfskenmerken":"428100 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":866,"Bedrijfskenmerken":"428100 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":867,"Bedrijfskenmerken":"428100 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":868,"Bedrijfskenmerken":"428100 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":869,"Bedrijfskenmerken":"428100 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":870,"Bedrijfskenmerken":"428100 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":871,"Bedrijfskenmerken":"428100 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":872,"Bedrijfskenmerken":"428100 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":873,"Bedrijfskenmerken":"428100 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":874,"Bedrijfskenmerken":"428100 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":875,"Bedrijfskenmerken":"428100 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":876,"Bedrijfskenmerken":"428100 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":877,"Bedrijfskenmerken":"428100 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":878,"Bedrijfskenmerken":"428100 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":879,"Bedrijfskenmerken":"428100 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":880,"Bedrijfskenmerken":"428100 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":881,"Bedrijfskenmerken":"428100 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":882,"Bedrijfskenmerken":"428100 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":883,"Bedrijfskenmerken":"428100 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":884,"Bedrijfskenmerken":"428100 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":885,"Bedrijfskenmerken":"428100 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":886,"Bedrijfskenmerken":"428100 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":887,"Bedrijfskenmerken":"428100 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":888,"Bedrijfskenmerken":"428100 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":889,"Bedrijfskenmerken":"428100 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":890,"Bedrijfskenmerken":"428100 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":891,"Bedrijfskenmerken":"435500 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":892,"Bedrijfskenmerken":"435500 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":893,"Bedrijfskenmerken":"435500 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":894,"Bedrijfskenmerken":"435500 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":895,"Bedrijfskenmerken":"435500 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":896,"Bedrijfskenmerken":"435500 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":897,"Bedrijfskenmerken":"435500 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":898,"Bedrijfskenmerken":"435500 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":899,"Bedrijfskenmerken":"435500 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":900,"Bedrijfskenmerken":"435500 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":901,"Bedrijfskenmerken":"435500 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":902,"Bedrijfskenmerken":"435500 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":903,"Bedrijfskenmerken":"435500 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":904,"Bedrijfskenmerken":"435500 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":905,"Bedrijfskenmerken":"435500 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":906,"Bedrijfskenmerken":"435500 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":907,"Bedrijfskenmerken":"435500 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":908,"Bedrijfskenmerken":"435500 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":909,"Bedrijfskenmerken":"435500 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":910,"Bedrijfskenmerken":"435500 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":911,"Bedrijfskenmerken":"435500 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":912,"Bedrijfskenmerken":"435500 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":913,"Bedrijfskenmerken":"435500 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":914,"Bedrijfskenmerken":"435500 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":915,"Bedrijfskenmerken":"435500 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":916,"Bedrijfskenmerken":"435500 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":917,"Bedrijfskenmerken":"435500 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":918,"Bedrijfskenmerken":"435500 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":919,"Bedrijfskenmerken":"435500 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":920,"Bedrijfskenmerken":"435500 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":921,"Bedrijfskenmerken":"435500 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":922,"Bedrijfskenmerken":"435500 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       3"
+    },{
+      "ID":923,"Bedrijfskenmerken":"435500 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":924,"Bedrijfskenmerken":"440000 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":925,"Bedrijfskenmerken":"440000 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":926,"Bedrijfskenmerken":"440000 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":927,"Bedrijfskenmerken":"440000 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":928,"Bedrijfskenmerken":"440000 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":929,"Bedrijfskenmerken":"440000 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":930,"Bedrijfskenmerken":"440000 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":931,"Bedrijfskenmerken":"440000 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":932,"Bedrijfskenmerken":"440000 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":933,"Bedrijfskenmerken":"440000 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":934,"Bedrijfskenmerken":"440000 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":935,"Bedrijfskenmerken":"440000 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":936,"Bedrijfskenmerken":"440000 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":937,"Bedrijfskenmerken":"440000 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":938,"Bedrijfskenmerken":"440000 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":939,"Bedrijfskenmerken":"440000 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":940,"Bedrijfskenmerken":"440000 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":941,"Bedrijfskenmerken":"440000 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":942,"Bedrijfskenmerken":"440000 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":943,"Bedrijfskenmerken":"440000 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":944,"Bedrijfskenmerken":"440000 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":945,"Bedrijfskenmerken":"440000 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":946,"Bedrijfskenmerken":"440000 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":947,"Bedrijfskenmerken":"440000 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":948,"Bedrijfskenmerken":"440000 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":949,"Bedrijfskenmerken":"440000 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":950,"Bedrijfskenmerken":"440000 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":951,"Bedrijfskenmerken":"440000 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":952,"Bedrijfskenmerken":"440000 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":953,"Bedrijfskenmerken":"440000 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":954,"Bedrijfskenmerken":"440000 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":955,"Bedrijfskenmerken":"440000 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":956,"Bedrijfskenmerken":"440000 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":957,"Bedrijfskenmerken":"440900 ","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":958,"Bedrijfskenmerken":"440900 ","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":959,"Bedrijfskenmerken":"440900 ","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":960,"Bedrijfskenmerken":"440900 ","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":961,"Bedrijfskenmerken":"440900 ","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":962,"Bedrijfskenmerken":"440900 ","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":963,"Bedrijfskenmerken":"440900 ","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":964,"Bedrijfskenmerken":"440900 ","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":965,"Bedrijfskenmerken":"440900 ","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":966,"Bedrijfskenmerken":"440900 ","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":967,"Bedrijfskenmerken":"440900 ","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":968,"Bedrijfskenmerken":"440900 ","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":969,"Bedrijfskenmerken":"440900 ","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":970,"Bedrijfskenmerken":"440900 ","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":971,"Bedrijfskenmerken":"440900 ","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":972,"Bedrijfskenmerken":"440900 ","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":973,"Bedrijfskenmerken":"440900 ","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":974,"Bedrijfskenmerken":"440900 ","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":975,"Bedrijfskenmerken":"440900 ","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":976,"Bedrijfskenmerken":"440900 ","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":977,"Bedrijfskenmerken":"440900 ","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":978,"Bedrijfskenmerken":"440900 ","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":979,"Bedrijfskenmerken":"440900 ","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":980,"Bedrijfskenmerken":"440900 ","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":981,"Bedrijfskenmerken":"440900 ","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":982,"Bedrijfskenmerken":"440900 ","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":983,"Bedrijfskenmerken":"440900 ","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":984,"Bedrijfskenmerken":"440900 ","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":985,"Bedrijfskenmerken":"440900 ","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":986,"Bedrijfskenmerken":"440900 ","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":987,"Bedrijfskenmerken":"440900 ","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":988,"Bedrijfskenmerken":"440900 ","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":989,"Bedrijfskenmerken":"440900 ","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       ."
+    },{
+      "ID":990,"Bedrijfskenmerken":"WN19044","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":991,"Bedrijfskenmerken":"WN19044","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":992,"Bedrijfskenmerken":"WN19044","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":993,"Bedrijfskenmerken":"WN19044","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":994,"Bedrijfskenmerken":"WN19044","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":995,"Bedrijfskenmerken":"WN19044","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":996,"Bedrijfskenmerken":"WN19044","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":997,"Bedrijfskenmerken":"WN19044","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":998,"Bedrijfskenmerken":"WN19044","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":999,"Bedrijfskenmerken":"WN19044","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":1000,"Bedrijfskenmerken":"WN19044","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":1001,"Bedrijfskenmerken":"WN19044","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":1002,"Bedrijfskenmerken":"WN19044","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":1003,"Bedrijfskenmerken":"WN19044","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":1004,"Bedrijfskenmerken":"WN19044","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":1005,"Bedrijfskenmerken":"WN19044","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":1006,"Bedrijfskenmerken":"WN19044","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":1007,"Bedrijfskenmerken":"WN19044","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":1008,"Bedrijfskenmerken":"WN19044","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":1009,"Bedrijfskenmerken":"WN19044","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":1010,"Bedrijfskenmerken":"WN19044","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":1011,"Bedrijfskenmerken":"WN19044","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":1012,"Bedrijfskenmerken":"WN19044","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":1013,"Bedrijfskenmerken":"WN19044","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":1014,"Bedrijfskenmerken":"WN19044","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":1015,"Bedrijfskenmerken":"WN19044","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":1016,"Bedrijfskenmerken":"WN19044","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":1017,"Bedrijfskenmerken":"WN19044","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":1018,"Bedrijfskenmerken":"WN19044","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":1019,"Bedrijfskenmerken":"WN19044","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":1020,"Bedrijfskenmerken":"WN19044","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":1021,"Bedrijfskenmerken":"WN19044","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":1022,"Bedrijfskenmerken":"WN19044","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":1023,"Bedrijfskenmerken":"WN19052","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      29"
+    },{
+      "ID":1024,"Bedrijfskenmerken":"WN19052","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      22"
+    },{
+      "ID":1025,"Bedrijfskenmerken":"WN19052","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      23"
+    },{
+      "ID":1026,"Bedrijfskenmerken":"WN19052","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      28"
+    },{
+      "ID":1027,"Bedrijfskenmerken":"WN19052","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      25"
+    },{
+      "ID":1028,"Bedrijfskenmerken":"WN19052","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      25"
+    },{
+      "ID":1029,"Bedrijfskenmerken":"WN19052","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      25"
+    },{
+      "ID":1030,"Bedrijfskenmerken":"WN19052","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":1031,"Bedrijfskenmerken":"WN19052","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":1032,"Bedrijfskenmerken":"WN19052","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":1033,"Bedrijfskenmerken":"WN19052","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":1034,"Bedrijfskenmerken":"WN19052","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":1035,"Bedrijfskenmerken":"WN19052","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      19"
+    },{
+      "ID":1036,"Bedrijfskenmerken":"WN19052","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      19"
+    },{
+      "ID":1037,"Bedrijfskenmerken":"WN19052","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":1038,"Bedrijfskenmerken":"WN19052","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      22"
+    },{
+      "ID":1039,"Bedrijfskenmerken":"WN19052","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      22"
+    },{
+      "ID":1040,"Bedrijfskenmerken":"WN19052","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      22"
+    },{
+      "ID":1041,"Bedrijfskenmerken":"WN19052","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      18"
+    },{
+      "ID":1042,"Bedrijfskenmerken":"WN19052","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      23"
+    },{
+      "ID":1043,"Bedrijfskenmerken":"WN19052","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      23"
+    },{
+      "ID":1044,"Bedrijfskenmerken":"WN19052","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":1045,"Bedrijfskenmerken":"WN19052","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      34"
+    },{
+      "ID":1046,"Bedrijfskenmerken":"WN19052","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":1047,"Bedrijfskenmerken":"WN19052","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":1048,"Bedrijfskenmerken":"WN19052","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      33"
+    },{
+      "ID":1049,"Bedrijfskenmerken":"WN19052","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      29"
+    },{
+      "ID":1050,"Bedrijfskenmerken":"WN19052","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      29"
+    },{
+      "ID":1051,"Bedrijfskenmerken":"WN19052","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      29"
+    },{
+      "ID":1052,"Bedrijfskenmerken":"WN19052","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      25"
+    },{
+      "ID":1053,"Bedrijfskenmerken":"WN19052","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      31"
+    },{
+      "ID":1054,"Bedrijfskenmerken":"WN19052","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      31"
+    },{
+      "ID":1055,"Bedrijfskenmerken":"WN19052","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      31"
+    },{
+      "ID":1056,"Bedrijfskenmerken":"WN19057","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      26"
+    },{
+      "ID":1057,"Bedrijfskenmerken":"WN19057","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      23"
+    },{
+      "ID":1058,"Bedrijfskenmerken":"WN19057","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      26"
+    },{
+      "ID":1059,"Bedrijfskenmerken":"WN19057","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      30"
+    },{
+      "ID":1060,"Bedrijfskenmerken":"WN19057","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      22"
+    },{
+      "ID":1061,"Bedrijfskenmerken":"WN19057","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      29"
+    },{
+      "ID":1062,"Bedrijfskenmerken":"WN19057","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":1063,"Bedrijfskenmerken":"WN19057","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":1064,"Bedrijfskenmerken":"WN19057","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      25"
+    },{
+      "ID":1065,"Bedrijfskenmerken":"WN19057","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":1066,"Bedrijfskenmerken":"WN19057","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":1067,"Bedrijfskenmerken":"WN19057","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      22"
+    },{
+      "ID":1068,"Bedrijfskenmerken":"WN19057","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":1069,"Bedrijfskenmerken":"WN19057","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      22"
+    },{
+      "ID":1070,"Bedrijfskenmerken":"WN19057","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      26"
+    },{
+      "ID":1071,"Bedrijfskenmerken":"WN19057","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      19"
+    },{
+      "ID":1072,"Bedrijfskenmerken":"WN19057","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      26"
+    },{
+      "ID":1073,"Bedrijfskenmerken":"WN19057","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":1074,"Bedrijfskenmerken":"WN19057","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":1075,"Bedrijfskenmerken":"WN19057","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      22"
+    },{
+      "ID":1076,"Bedrijfskenmerken":"WN19057","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":1077,"Bedrijfskenmerken":"WN19057","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      18"
+    },{
+      "ID":1078,"Bedrijfskenmerken":"WN19057","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      31"
+    },{
+      "ID":1079,"Bedrijfskenmerken":"WN19057","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      28"
+    },{
+      "ID":1080,"Bedrijfskenmerken":"WN19057","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      30"
+    },{
+      "ID":1081,"Bedrijfskenmerken":"WN19057","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      35"
+    },{
+      "ID":1082,"Bedrijfskenmerken":"WN19057","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      26"
+    },{
+      "ID":1083,"Bedrijfskenmerken":"WN19057","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      34"
+    },{
+      "ID":1084,"Bedrijfskenmerken":"WN19057","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":1085,"Bedrijfskenmerken":"WN19057","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      28"
+    },{
+      "ID":1086,"Bedrijfskenmerken":"WN19057","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      29"
+    },{
+      "ID":1087,"Bedrijfskenmerken":"WN19057","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":1088,"Bedrijfskenmerken":"WN19057","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":1089,"Bedrijfskenmerken":"WN19067","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":1090,"Bedrijfskenmerken":"WN19067","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":1091,"Bedrijfskenmerken":"WN19067","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":1092,"Bedrijfskenmerken":"WN19067","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":1093,"Bedrijfskenmerken":"WN19067","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":1094,"Bedrijfskenmerken":"WN19067","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":1095,"Bedrijfskenmerken":"WN19067","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":1096,"Bedrijfskenmerken":"WN19067","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":1097,"Bedrijfskenmerken":"WN19067","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":1098,"Bedrijfskenmerken":"WN19067","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":1099,"Bedrijfskenmerken":"WN19067","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":1100,"Bedrijfskenmerken":"WN19067","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":1101,"Bedrijfskenmerken":"WN19067","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":1102,"Bedrijfskenmerken":"WN19067","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":1103,"Bedrijfskenmerken":"WN19067","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":1104,"Bedrijfskenmerken":"WN19067","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":1105,"Bedrijfskenmerken":"WN19067","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":1106,"Bedrijfskenmerken":"WN19067","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":1107,"Bedrijfskenmerken":"WN19067","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":1108,"Bedrijfskenmerken":"WN19067","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       5"
+    },{
+      "ID":1109,"Bedrijfskenmerken":"WN19067","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       4"
+    },{
+      "ID":1110,"Bedrijfskenmerken":"WN19067","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       6"
+    },{
+      "ID":1111,"Bedrijfskenmerken":"WN19067","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":1112,"Bedrijfskenmerken":"WN19067","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       7"
+    },{
+      "ID":1113,"Bedrijfskenmerken":"WN19067","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":1114,"Bedrijfskenmerken":"WN19067","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":1115,"Bedrijfskenmerken":"WN19067","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      12"
+    },{
+      "ID":1116,"Bedrijfskenmerken":"WN19067","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":1117,"Bedrijfskenmerken":"WN19067","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":1118,"Bedrijfskenmerken":"WN19067","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":1119,"Bedrijfskenmerken":"WN19067","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       9"
+    },{
+      "ID":1120,"Bedrijfskenmerken":"WN19067","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       8"
+    },{
+      "ID":1121,"Bedrijfskenmerken":"WN19067","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":1122,"Bedrijfskenmerken":"WN19069","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":1123,"Bedrijfskenmerken":"WN19069","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":1124,"Bedrijfskenmerken":"WN19069","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":1125,"Bedrijfskenmerken":"WN19069","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      19"
+    },{
+      "ID":1126,"Bedrijfskenmerken":"WN19069","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":1127,"Bedrijfskenmerken":"WN19069","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":1128,"Bedrijfskenmerken":"WN19069","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      15"
+    },{
+      "ID":1129,"Bedrijfskenmerken":"WN19069","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":1130,"Bedrijfskenmerken":"WN19069","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":1131,"Bedrijfskenmerken":"WN19069","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":1132,"Bedrijfskenmerken":"WN19069","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      21"
+    },{
+      "ID":1133,"Bedrijfskenmerken":"WN19069","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":1134,"Bedrijfskenmerken":"WN19069","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      10"
+    },{
+      "ID":1135,"Bedrijfskenmerken":"WN19069","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      11"
+    },{
+      "ID":1136,"Bedrijfskenmerken":"WN19069","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":1137,"Bedrijfskenmerken":"WN19069","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":1138,"Bedrijfskenmerken":"WN19069","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":1139,"Bedrijfskenmerken":"WN19069","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      13"
+    },{
+      "ID":1140,"Bedrijfskenmerken":"WN19069","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":1141,"Bedrijfskenmerken":"WN19069","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      14"
+    },{
+      "ID":1142,"Bedrijfskenmerken":"WN19069","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":1143,"Bedrijfskenmerken":"WN19069","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      18"
+    },{
+      "ID":1144,"Bedrijfskenmerken":"WN19069","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":1145,"Bedrijfskenmerken":"WN19069","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      16"
+    },{
+      "ID":1146,"Bedrijfskenmerken":"WN19069","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      17"
+    },{
+      "ID":1147,"Bedrijfskenmerken":"WN19069","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      23"
+    },{
+      "ID":1148,"Bedrijfskenmerken":"WN19069","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      27"
+    },{
+      "ID":1149,"Bedrijfskenmerken":"WN19069","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      23"
+    },{
+      "ID":1150,"Bedrijfskenmerken":"WN19069","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      18"
+    },{
+      "ID":1151,"Bedrijfskenmerken":"WN19069","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      23"
+    },{
+      "ID":1152,"Bedrijfskenmerken":"WN19069","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      20"
+    },{
+      "ID":1153,"Bedrijfskenmerken":"WN19069","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":1154,"Bedrijfskenmerken":"WN19069","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"      24"
+    },{
+      "ID":1155,"Bedrijfskenmerken":"WN99999","Marges":"MW00000","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":1156,"Bedrijfskenmerken":"WN99999","Marges":"MW00000","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1157,"Bedrijfskenmerken":"WN99999","Marges":"MW00000","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1158,"Bedrijfskenmerken":"WN99999","Marges":"MW00000","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":1159,"Bedrijfskenmerken":"WN99999","Marges":"MW00000","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1160,"Bedrijfskenmerken":"WN99999","Marges":"MW00000","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1161,"Bedrijfskenmerken":"WN99999","Marges":"MW00000","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1162,"Bedrijfskenmerken":"WN99999","Marges":"MW00000","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1163,"Bedrijfskenmerken":"WN99999","Marges":"MW00000","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1164,"Bedrijfskenmerken":"WN99999","Marges":"MW00000","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1165,"Bedrijfskenmerken":"WN99999","Marges":"MW00000","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1166,"Bedrijfskenmerken":"WN99999","Marges":"MOG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1167,"Bedrijfskenmerken":"WN99999","Marges":"MOG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1168,"Bedrijfskenmerken":"WN99999","Marges":"MOG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1169,"Bedrijfskenmerken":"WN99999","Marges":"MOG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1170,"Bedrijfskenmerken":"WN99999","Marges":"MOG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1171,"Bedrijfskenmerken":"WN99999","Marges":"MOG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1172,"Bedrijfskenmerken":"WN99999","Marges":"MOG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1173,"Bedrijfskenmerken":"WN99999","Marges":"MOG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1174,"Bedrijfskenmerken":"WN99999","Marges":"MOG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1175,"Bedrijfskenmerken":"WN99999","Marges":"MOG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1176,"Bedrijfskenmerken":"WN99999","Marges":"MOG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       0"
+    },{
+      "ID":1177,"Bedrijfskenmerken":"WN99999","Marges":"MBG0095","Perioden":"2014JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":1178,"Bedrijfskenmerken":"WN99999","Marges":"MBG0095","Perioden":"2015JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":1179,"Bedrijfskenmerken":"WN99999","Marges":"MBG0095","Perioden":"2016JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":1180,"Bedrijfskenmerken":"WN99999","Marges":"MBG0095","Perioden":"2017JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       2"
+    },{
+      "ID":1181,"Bedrijfskenmerken":"WN99999","Marges":"MBG0095","Perioden":"2018JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":1182,"Bedrijfskenmerken":"WN99999","Marges":"MBG0095","Perioden":"2019JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":1183,"Bedrijfskenmerken":"WN99999","Marges":"MBG0095","Perioden":"2020JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":1184,"Bedrijfskenmerken":"WN99999","Marges":"MBG0095","Perioden":"2021JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":1185,"Bedrijfskenmerken":"WN99999","Marges":"MBG0095","Perioden":"2022JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":1186,"Bedrijfskenmerken":"WN99999","Marges":"MBG0095","Perioden":"2023JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    },{
+      "ID":1187,"Bedrijfskenmerken":"WN99999","Marges":"MBG0095","Perioden":"2024JJ00","Arbeidsongeval4DagenVerzuimOfMeer_1":"       1"
+    }
+  ]
+}

@@ -1,0 +1,1011 @@
+[
+  {
+    "file": "论文流水线\\阶段3-B-工作事故调查测量审计\\Appendix_en_v2_AWEH.md",
+    "chars": 21372,
+    "level": "PASS",
+    "reason": "无阻断项、无警告项",
+    "ai": {
+      "available": true,
+      "ai_score": 52.2,
+      "risk": "low",
+      "paragraphs": [
+        {
+          "index": 0,
+          "score": 39.7,
+          "len": 103
+        },
+        {
+          "index": 1,
+          "score": 16.8,
+          "len": 373
+        },
+        {
+          "index": 2,
+          "score": 43.0,
+          "len": 83
+        },
+        {
+          "index": 3,
+          "score": 24.0,
+          "len": 199
+        },
+        {
+          "index": 4,
+          "score": 53.0,
+          "len": 106
+        },
+        {
+          "index": 5,
+          "score": 53.0,
+          "len": 106
+        },
+        {
+          "index": 6,
+          "score": 53.0,
+          "len": 106
+        },
+        {
+          "index": 7,
+          "score": 53.0,
+          "len": 106
+        },
+        {
+          "index": 8,
+          "score": 53.0,
+          "len": 106
+        },
+        {
+          "index": 9,
+          "score": 53.0,
+          "len": 106
+        },
+        {
+          "index": 10,
+          "score": 53.0,
+          "len": 106
+        },
+        {
+          "index": 11,
+          "score": 53.0,
+          "len": 106
+        },
+        {
+          "index": 12,
+          "score": 53.0,
+          "len": 106
+        },
+        {
+          "index": 13,
+          "score": 53.0,
+          "len": 106
+        },
+        {
+          "index": 14,
+          "score": 53.0,
+          "len": 106
+        },
+        {
+          "index": 15,
+          "score": 53.0,
+          "len": 106
+        },
+        {
+          "index": 16,
+          "score": 21.8,
+          "len": 169
+        },
+        {
+          "index": 17,
+          "score": 64.7,
+          "len": 36
+        },
+        {
+          "index": 18,
+          "score": 23.0,
+          "len": 80
+        },
+        {
+          "index": 19,
+          "score": 23.0,
+          "len": 83
+        },
+        {
+          "index": 20,
+          "score": 23.0,
+          "len": 81
+        },
+        {
+          "index": 21,
+          "score": 23.0,
+          "len": 78
+        },
+        {
+          "index": 22,
+          "score": 23.0,
+          "len": 78
+        },
+        {
+          "index": 23,
+          "score": 23.0,
+          "len": 70
+        },
+        {
+          "index": 24,
+          "score": 23.0,
+          "len": 74
+        },
+        {
+          "index": 25,
+          "score": 23.0,
+          "len": 76
+        },
+        {
+          "index": 26,
+          "score": 23.0,
+          "len": 83
+        },
+        {
+          "index": 27,
+          "score": 23.0,
+          "len": 95
+        },
+        {
+          "index": 28,
+          "score": 23.8,
+          "len": 179
+        },
+        {
+          "index": 29,
+          "score": 47.7,
+          "len": 64
+        },
+        {
+          "index": 30,
+          "score": 23.0,
+          "len": 83
+        },
+        {
+          "index": 31,
+          "score": 23.0,
+          "len": 67
+        },
+        {
+          "index": 32,
+          "score": 23.0,
+          "len": 66
+        },
+        {
+          "index": 33,
+          "score": 23.0,
+          "len": 66
+        },
+        {
+          "index": 34,
+          "score": 23.0,
+          "len": 66
+        },
+        {
+          "index": 35,
+          "score": 23.0,
+          "len": 66
+        },
+        {
+          "index": 36,
+          "score": 23.0,
+          "len": 66
+        },
+        {
+          "index": 37,
+          "score": 23.0,
+          "len": 67
+        },
+        {
+          "index": 38,
+          "score": 23.0,
+          "len": 66
+        },
+        {
+          "index": 39,
+          "score": 23.0,
+          "len": 66
+        },
+        {
+          "index": 40,
+          "score": 23.0,
+          "len": 67
+        },
+        {
+          "index": 41,
+          "score": 23.0,
+          "len": 66
+        },
+        {
+          "index": 42,
+          "score": 23.0,
+          "len": 77
+        },
+        {
+          "index": 43,
+          "score": 40.7,
+          "len": 112
+        },
+        {
+          "index": 44,
+          "score": 30.1,
+          "len": 151
+        },
+        {
+          "index": 45,
+          "score": 53.0,
+          "len": 59
+        },
+        {
+          "index": 46,
+          "score": 53.0,
+          "len": 59
+        },
+        {
+          "index": 47,
+          "score": 53.0,
+          "len": 59
+        },
+        {
+          "index": 48,
+          "score": 53.0,
+          "len": 62
+        },
+        {
+          "index": 49,
+          "score": 53.0,
+          "len": 61
+        },
+        {
+          "index": 50,
+          "score": 53.0,
+          "len": 62
+        },
+        {
+          "index": 51,
+          "score": 53.0,
+          "len": 61
+        },
+        {
+          "index": 52,
+          "score": 53.0,
+          "len": 61
+        },
+        {
+          "index": 53,
+          "score": 53.0,
+          "len": 61
+        },
+        {
+          "index": 54,
+          "score": 53.0,
+          "len": 61
+        },
+        {
+          "index": 55,
+          "score": 53.0,
+          "len": 61
+        },
+        {
+          "index": 56,
+          "score": 9.3,
+          "len": 191
+        },
+        {
+          "index": 57,
+          "score": 47.7,
+          "len": 59
+        },
+        {
+          "index": 58,
+          "score": 23.0,
+          "len": 96
+        },
+        {
+          "index": 59,
+          "score": 23.0,
+          "len": 68
+        },
+        {
+          "index": 60,
+          "score": 23.0,
+          "len": 61
+        },
+        {
+          "index": 61,
+          "score": 23.0,
+          "len": 53
+        },
+        {
+          "index": 62,
+          "score": 23.0,
+          "len": 52
+        },
+        {
+          "index": 63,
+          "score": 36.9,
+          "len": 317
+        },
+        {
+          "index": 64,
+          "score": 43.0,
+          "len": 88
+        },
+        {
+          "index": 65,
+          "score": 23.0,
+          "len": 78
+        },
+        {
+          "index": 66,
+          "score": 53.0,
+          "len": 55
+        },
+        {
+          "index": 67,
+          "score": 53.0,
+          "len": 55
+        },
+        {
+          "index": 68,
+          "score": 53.0,
+          "len": 55
+        },
+        {
+          "index": 69,
+          "score": 53.0,
+          "len": 55
+        },
+        {
+          "index": 70,
+          "score": 53.0,
+          "len": 55
+        },
+        {
+          "index": 71,
+          "score": 53.0,
+          "len": 55
+        },
+        {
+          "index": 72,
+          "score": 23.0,
+          "len": 83
+        },
+        {
+          "index": 73,
+          "score": 23.0,
+          "len": 66
+        },
+        {
+          "index": 74,
+          "score": 23.0,
+          "len": 66
+        },
+        {
+          "index": 75,
+          "score": 23.0,
+          "len": 66
+        },
+        {
+          "index": 76,
+          "score": 23.0,
+          "len": 67
+        },
+        {
+          "index": 77,
+          "score": 14.0,
+          "len": 183
+        },
+        {
+          "index": 78,
+          "score": 53.0,
+          "len": 52
+        },
+        {
+          "index": 79,
+          "score": 9.3,
+          "len": 28
+        },
+        {
+          "index": 80,
+          "score": 23.0,
+          "len": 51
+        },
+        {
+          "index": 81,
+          "score": 23.0,
+          "len": 59
+        },
+        {
+          "index": 82,
+          "score": 23.0,
+          "len": 60
+        },
+        {
+          "index": 83,
+          "score": 23.0,
+          "len": 57
+        },
+        {
+          "index": 84,
+          "score": 23.0,
+          "len": 56
+        },
+        {
+          "index": 85,
+          "score": 35.7,
+          "len": 73
+        },
+        {
+          "index": 86,
+          "score": 23.0,
+          "len": 93
+        },
+        {
+          "index": 87,
+          "score": 23.0,
+          "len": 85
+        },
+        {
+          "index": 88,
+          "score": 23.0,
+          "len": 84
+        },
+        {
+          "index": 89,
+          "score": 23.0,
+          "len": 84
+        },
+        {
+          "index": 90,
+          "score": 23.0,
+          "len": 84
+        },
+        {
+          "index": 91,
+          "score": 23.0,
+          "len": 93
+        },
+        {
+          "index": 92,
+          "score": 23.0,
+          "len": 82
+        },
+        {
+          "index": 93,
+          "score": 23.0,
+          "len": 76
+        },
+        {
+          "index": 94,
+          "score": 23.0,
+          "len": 72
+        },
+        {
+          "index": 95,
+          "score": 12.0,
+          "len": 467
+        },
+        {
+          "index": 96,
+          "score": 53.0,
+          "len": 53
+        },
+        {
+          "index": 97,
+          "score": 18.0,
+          "len": 30
+        },
+        {
+          "index": 98,
+          "score": 9.0,
+          "len": 240
+        },
+        {
+          "index": 99,
+          "score": 13.0,
+          "len": 197
+        },
+        {
+          "index": 100,
+          "score": 13.0,
+          "len": 142
+        },
+        {
+          "index": 101,
+          "score": 9.0,
+          "len": 218
+        },
+        {
+          "index": 102,
+          "score": 9.0,
+          "len": 209
+        },
+        {
+          "index": 103,
+          "score": 14.0,
+          "len": 140
+        },
+        {
+          "index": 104,
+          "score": 14.0,
+          "len": 165
+        },
+        {
+          "index": 105,
+          "score": 9.0,
+          "len": 272
+        },
+        {
+          "index": 106,
+          "score": 9.0,
+          "len": 470
+        },
+        {
+          "index": 107,
+          "score": 43.0,
+          "len": 63
+        },
+        {
+          "index": 108,
+          "score": 9.7,
+          "len": 29
+        },
+        {
+          "index": 109,
+          "score": 24.0,
+          "len": 139
+        },
+        {
+          "index": 110,
+          "score": 23.0,
+          "len": 117
+        },
+        {
+          "index": 111,
+          "score": 23.0,
+          "len": 93
+        },
+        {
+          "index": 112,
+          "score": 23.0,
+          "len": 106
+        },
+        {
+          "index": 113,
+          "score": 24.0,
+          "len": 120
+        },
+        {
+          "index": 114,
+          "score": 24.0,
+          "len": 122
+        },
+        {
+          "index": 115,
+          "score": 23.0,
+          "len": 109
+        },
+        {
+          "index": 116,
+          "score": 23.0,
+          "len": 90
+        },
+        {
+          "index": 117,
+          "score": 47.7,
+          "len": 62
+        },
+        {
+          "index": 118,
+          "score": 23.0,
+          "len": 66
+        },
+        {
+          "index": 119,
+          "score": 19.0,
+          "len": 253
+        },
+        {
+          "index": 120,
+          "score": 24.0,
+          "len": 193
+        },
+        {
+          "index": 121,
+          "score": 19.0,
+          "len": 330
+        },
+        {
+          "index": 122,
+          "score": 25.7,
+          "len": 213
+        },
+        {
+          "index": 123,
+          "score": 24.0,
+          "len": 195
+        },
+        {
+          "index": 124,
+          "score": 24.0,
+          "len": 181
+        },
+        {
+          "index": 125,
+          "score": 19.0,
+          "len": 248
+        },
+        {
+          "index": 126,
+          "score": 19.0,
+          "len": 276
+        },
+        {
+          "index": 127,
+          "score": 24.0,
+          "len": 182
+        },
+        {
+          "index": 128,
+          "score": 39.7,
+          "len": 120
+        },
+        {
+          "index": 129,
+          "score": 23.0,
+          "len": 91
+        },
+        {
+          "index": 130,
+          "score": 23.0,
+          "len": 98
+        },
+        {
+          "index": 131,
+          "score": 23.0,
+          "len": 87
+        },
+        {
+          "index": 132,
+          "score": 23.0,
+          "len": 102
+        },
+        {
+          "index": 133,
+          "score": 23.0,
+          "len": 89
+        },
+        {
+          "index": 134,
+          "score": 23.0,
+          "len": 76
+        },
+        {
+          "index": 135,
+          "score": 23.0,
+          "len": 87
+        },
+        {
+          "index": 136,
+          "score": 23.0,
+          "len": 96
+        },
+        {
+          "index": 137,
+          "score": 23.0,
+          "len": 82
+        },
+        {
+          "index": 138,
+          "score": 23.0,
+          "len": 93
+        },
+        {
+          "index": 139,
+          "score": 23.0,
+          "len": 95
+        },
+        {
+          "index": 140,
+          "score": 23.0,
+          "len": 73
+        },
+        {
+          "index": 141,
+          "score": 23.0,
+          "len": 84
+        },
+        {
+          "index": 142,
+          "score": 23.0,
+          "len": 72
+        },
+        {
+          "index": 143,
+          "score": 23.0,
+          "len": 95
+        },
+        {
+          "index": 144,
+          "score": 23.0,
+          "len": 93
+        },
+        {
+          "index": 145,
+          "score": 13.0,
+          "len": 123
+        },
+        {
+          "index": 146,
+          "score": 23.0,
+          "len": 94
+        },
+        {
+          "index": 147,
+          "score": 23.0,
+          "len": 100
+        },
+        {
+          "index": 148,
+          "score": 23.0,
+          "len": 104
+        },
+        {
+          "index": 149,
+          "score": 23.0,
+          "len": 102
+        },
+        {
+          "index": 150,
+          "score": 23.0,
+          "len": 83
+        },
+        {
+          "index": 151,
+          "score": 23.0,
+          "len": 104
+        },
+        {
+          "index": 152,
+          "score": 23.0,
+          "len": 75
+        },
+        {
+          "index": 153,
+          "score": 23.0,
+          "len": 93
+        },
+        {
+          "index": 154,
+          "score": 23.0,
+          "len": 106
+        },
+        {
+          "index": 155,
+          "score": 23.0,
+          "len": 92
+        },
+        {
+          "index": 156,
+          "score": 23.0,
+          "len": 92
+        },
+        {
+          "index": 157,
+          "score": 23.0,
+          "len": 78
+        },
+        {
+          "index": 158,
+          "score": 15.7,
+          "len": 298
+        },
+        {
+          "index": 159,
+          "score": 39.7,
+          "len": 92
+        },
+        {
+          "index": 160,
+          "score": 24.4,
+          "len": 126
+        },
+        {
+          "index": 161,
+          "score": 23.0,
+          "len": 78
+        },
+        {
+          "index": 162,
+          "score": 23.0,
+          "len": 99
+        },
+        {
+          "index": 163,
+          "score": 23.0,
+          "len": 99
+        },
+        {
+          "index": 164,
+          "score": 23.0,
+          "len": 99
+        },
+        {
+          "index": 165,
+          "score": 23.0,
+          "len": 99
+        },
+        {
+          "index": 166,
+          "score": 23.0,
+          "len": 107
+        },
+        {
+          "index": 167,
+          "score": 9.9,
+          "len": 691
+        },
+        {
+          "index": 168,
+          "score": 39.7,
+          "len": 84
+        },
+        {
+          "index": 169,
+          "score": 27.4,
+          "len": 152
+        },
+        {
+          "index": 170,
+          "score": 53.0,
+          "len": 120
+        },
+        {
+          "index": 171,
+          "score": 53.0,
+          "len": 120
+        },
+        {
+          "index": 172,
+          "score": 53.0,
+          "len": 120
+        },
+        {
+          "index": 173,
+          "score": 53.0,
+          "len": 120
+        },
+        {
+          "index": 174,
+          "score": 53.0,
+          "len": 120
+        },
+        {
+          "index": 175,
+          "score": 53.0,
+          "len": 120
+        },
+        {
+          "index": 176,
+          "score": 53.0,
+          "len": 120
+        },
+        {
+          "index": 177,
+          "score": 53.0,
+          "len": 120
+        },
+        {
+          "index": 178,
+          "score": 53.0,
+          "len": 120
+        },
+        {
+          "index": 179,
+          "score": 53.0,
+          "len": 120
+        },
+        {
+          "index": 180,
+          "score": 53.0,
+          "len": 120
+        },
+        {
+          "index": 181,
+          "score": 53.0,
+          "len": 120
+        },
+        {
+          "index": 182,
+          "score": 8.3,
+          "len": 374
+        }
+      ]
+    },
+    "findings": [
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆句。",
+        "match": "These appendix tables reproduce the deri…",
+        "line": 3,
+        "paragraph": 2,
+        "offset": 105
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "Note: Medical-help old categories (6) ar…",
+        "line": 85,
+        "paragraph": 17,
+        "offset": 5982
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆句。",
+        "match": "Note: Each cell is the number of suppres…",
+        "line": 130,
+        "paragraph": 26,
+        "offset": 8714
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "External anchors: E1 CBS news release 20…",
+        "line": 145,
+        "paragraph": 29,
+        "offset": 10875
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆句。",
+        "match": "Note: 28 categories had point estimates …",
+        "line": 209,
+        "paragraph": 37,
+        "offset": 17437
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "Note: Percentages are the work-accident …",
+        "line": 222,
+        "paragraph": 40,
+        "offset": 18577
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆句。",
+        "match": "Note: Published percentages and 95% conf…",
+        "line": 241,
+        "paragraph": 43,
+        "offset": 20996
+      }
+    ],
+    "suppressed": [
+      {
+        "rule": "hedge",
+        "label": "对冲词密度",
+        "count": 2,
+        "per_1000": 0.09,
+        "reason": "未达密度门控（单次/低频不处理）"
+      }
+    ]
+  }
+]

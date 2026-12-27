@@ -1,0 +1,198 @@
+{
+  "tool": "reference_verify (Crossref/DOI registries) 2026-12-27",
+  "n_references": 19,
+  "summary": "18 VERIFIED, 1 CHECK (Koppes 2014, initials formatting only; record exists with same DOI/title/year), 0 NOT FOUND",
+  "retraction_check": "retraction_watch 19 DOIs: 0 changed, 4 unknown (unknown != clean); individual retraction_check on 8 DOIs (including the 4 oldest/non-journal items): all clear (Crossref no registered update notice); occasional lag caveat applies",
+  "references": [
+    {
+      "id": "1",
+      "authors": "Koppes LJ, van der Klauw M, Venema T",
+      "title": "Determinanten van arbeidsongevallen in Nederland: verschillen tussen een retrospectieve en prospectieve onderzoeksopzet",
+      "venue": "Tijdschrift voor Arbeidsvraagstukken",
+      "year": 2014,
+      "doi": "10.5117/2014.030.001.053",
+      "verify_status": "CHECK (record first author formatted 'L.J. Koppes'; DOI and title match)",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "2",
+      "authors": "de Vroome EMM, Koppes LLJ, Smulders PGW, van den Bossche SNJ",
+      "title": "Verzuimmeting via zelfrapportage en registratie: verschillen tussen de Nationale Enquête Arbeidsomstandigheden en de Nationale Verzuim Statistiek",
+      "venue": "TSG",
+      "year": 2010,
+      "doi": "10.1007/bf03089552",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "3",
+      "authors": "Philipsen NJ",
+      "title": "Industrial Accidents and Occupational Diseases: Some Empirical Findings for The Netherlands, Belgium, Germany and Great Britain",
+      "venue": "Tort and Insurance Law",
+      "year": 2007,
+      "doi": "10.1007/978-3-211-71556-7_4",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "4",
+      "authors": "Tedone T",
+      "title": "Counting injuries and illnesses in the workplace: an international review",
+      "venue": "Monthly Labor Review",
+      "year": 2017,
+      "doi": "10.21916/mlr.2017.23",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "5",
+      "authors": "Bellamy LJ, Manuel HJ, Oh JIH",
+      "title": "Investigated Serious Occupational Accidents in The Netherlands, 1998-2009",
+      "venue": "International Journal of Occupational Safety and Ergonomics",
+      "year": 2014,
+      "doi": "10.1080/10803548.2014.11077033",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "6",
+      "authors": "van der Klauw M, Oude Hengel KM, Roozeboom MB, Koppes LLJ, Venema A",
+      "title": "Occupational accidents in the Netherlands: incidence, mental harm, and their relationship with psychosocial factors at work",
+      "venue": "International Journal of Injury Control and Safety Promotion",
+      "year": 2014,
+      "doi": "10.1080/17457300.2014.966119",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "7",
+      "authors": "Papazoglou IA, Aneziris ON, Bellamy LJ, et al.",
+      "title": "Uncertainty Assessment in the Quantification of Risk Rates of Occupational Accidents",
+      "venue": "Risk Analysis",
+      "year": 2015,
+      "doi": "10.1111/risa.12354",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "8",
+      "authors": "Molinero-Ruiz E, Pitarque S, Fondevila-McDonald A, et al.",
+      "title": "How reliable and valid is the coding of the variables of the European Statistics on Accidents at Work (ESAW)? A need to improve preventive public policies",
+      "venue": "Safety Science",
+      "year": 2015,
+      "doi": "10.1016/j.ssci.2015.05.005",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "9",
+      "authors": "Hungnes H, Skjerpen T, Hamre J, et al.",
+      "title": "Structural Break in the Norwegian Labor Force Survey Due to a Redesign During a Pandemic",
+      "venue": "Journal of Official Statistics",
+      "year": 2024,
+      "doi": "10.1177/0282423x241235267",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "10",
+      "authors": "Anderson NJ, Smith CK, Foley MP",
+      "title": "Work-related injury burden, workers' compensation claim filing, and barriers: Results from a statewide survey of janitors",
+      "venue": "American Journal of Industrial Medicine",
+      "year": 2021,
+      "doi": "10.1002/ajim.23319",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "11",
+      "authors": "Marcum J, Chin B, Anderson NJ, et al.",
+      "title": "Self-Reported Work-Related Injury or Illness - Washington, 2011-2014",
+      "venue": "MMWR Morbidity and Mortality Weekly Report",
+      "year": 2017,
+      "doi": "10.15585/mmwr.mm6611a6",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "12",
+      "authors": "Mohammadrezaei M, Meredith D, McNamara J",
+      "title": "Counting Farm Injuries and Fatalities: An Assessment of Irish Occupational Health and Safety Surveillance Data Systems",
+      "venue": "Journal of Agromedicine",
+      "year": 2024,
+      "doi": "10.1080/1059924x.2024.2317862",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "13",
+      "authors": "Janson B, Oude Hengel KM, Renaud L, et al.",
+      "title": "Self-Reported Physical Work Demands in the Dutch Working Population from 2014 to 2023: A Repeated Cross-Sectional Study",
+      "venue": "IISE Transactions on Occupational Ergonomics and Human Factors",
+      "year": 2026,
+      "doi": "10.1080/24725838.2025.2602712",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "14",
+      "authors": "Schenk L, Oberg M",
+      "title": "Comparing Data from the Poisons Information Centre with Employers' Accident Reports Reveal Under-Recognized Hazards at the Workplace",
+      "venue": "Annals of Work Exposures and Health",
+      "year": 2018,
+      "doi": "10.1093/annweh/wxy009",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "15",
+      "authors": "Pulido JA, Barrero LH, Mathiassen SE, et al.",
+      "title": "Correctness of Self-Reported Task Durations: A Systematic Review",
+      "venue": "Annals of Work Exposures and Health",
+      "year": 2017,
+      "doi": "10.1093/annweh/wxx094",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "16",
+      "authors": "Mueller W, Jones K, Mohamed H, et al.",
+      "title": "Recall of exposure in UK farmers and pesticide applicators: trends with follow-up time",
+      "venue": "Annals of Work Exposures and Health",
+      "year": 2022,
+      "doi": "10.1093/annweh/wxac002",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "17",
+      "authors": "Fouquet N, Bodin J, Chazelle E, et al.",
+      "title": "Use of Multiple Data Sources for Surveillance of Work-Related Chronic Low-Back Pain and Disc-Related Sciatica in a French Region",
+      "venue": "Annals of Work Exposures and Health",
+      "year": 2018,
+      "doi": "10.1093/annweh/wxy023",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "18",
+      "authors": "Hurtado DA, Greenspan SA, Vogt HP, et al.",
+      "title": "Does Experiencing an Injury Claim Impact Small Construction Company Leaders' Participation in a Fall Protection Survey?",
+      "venue": "Annals of Work Exposures and Health",
+      "year": 2020,
+      "doi": "10.1093/annweh/wxaa060",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    },
+    {
+      "id": "19",
+      "authors": "Ngabirano L, Fadel M, Leclerc A, et al.",
+      "title": "Comparison Between a Job-Exposure Matrix (JEM) Score and Self-Reported Exposures for Carrying Heavy Loads Over the Working Lifetime in the CONSTANCES Cohort",
+      "venue": "Annals of Work Exposures and Health",
+      "year": 2020,
+      "doi": "10.1093/annweh/wxaa015",
+      "verify_status": "VERIFIED",
+      "retraction": "unknown in batch; 8 individually clear; batch reported 0 changed and 4 unknown"
+    }
+  ]
+}

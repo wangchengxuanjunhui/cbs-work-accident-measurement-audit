@@ -1,0 +1,71 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/84433NED/$metadata#Cbs.OData.WebAPI.CategoryGroups","value":[
+    {
+      "ID":0,"DimensionKey":"Beroep","Title":"Beroepsniveau","Description":"","ParentID":null
+    },{
+      "ID":1,"DimensionKey":"Beroep","Title":"Beroepsniveau","Description":"","ParentID":0
+    },{
+      "ID":2,"DimensionKey":"Beroep","Title":"Beroepsklasse (2-digits)","Description":"","ParentID":null
+    },{
+      "ID":3,"DimensionKey":"Beroep","Title":"Beroepsklasse (2-digits)","Description":"","ParentID":2
+    },{
+      "ID":4,"DimensionKey":"Beroep","Title":"Beroepssegment (3-digits) per klasse","Description":"","ParentID":null
+    },{
+      "ID":5,"DimensionKey":"Beroep","Title":"Totaal","Description":null,"ParentID":4
+    },{
+      "ID":6,"DimensionKey":"Beroep","Title":"01-Pedagogische beroepen","Description":"","ParentID":4
+    },{
+      "ID":7,"DimensionKey":"Beroep","Title":"02-Creatieve en taalkundige beroepen","Description":"","ParentID":4
+    },{
+      "ID":8,"DimensionKey":"Beroep","Title":"03-Commerci\u00eble beroepen","Description":"","ParentID":4
+    },{
+      "ID":9,"DimensionKey":"Beroep","Title":"04-Bedrijfseconomische en administrat...","Description":"","ParentID":4
+    },{
+      "ID":10,"DimensionKey":"Beroep","Title":"05-Managers","Description":"","ParentID":4
+    },{
+      "ID":11,"DimensionKey":"Beroep","Title":"06-Openbaar bestuur, veiligheid en ju.","Description":"","ParentID":4
+    },{
+      "ID":12,"DimensionKey":"Beroep","Title":"07-Technische beroepen","Description":"","ParentID":4
+    },{
+      "ID":13,"DimensionKey":"Beroep","Title":"08-ICT beroepen","Description":"","ParentID":4
+    },{
+      "ID":14,"DimensionKey":"Beroep","Title":"09-Agrarische beroepen","Description":"","ParentID":4
+    },{
+      "ID":15,"DimensionKey":"Beroep","Title":"10-Zorg en welzijn beroepen","Description":"","ParentID":4
+    },{
+      "ID":16,"DimensionKey":"Beroep","Title":"11-Dienstverlenende beroepen","Description":"","ParentID":4
+    },{
+      "ID":17,"DimensionKey":"Beroep","Title":"12-Transport en logistiek beroepen","Description":"","ParentID":4
+    },{
+      "ID":18,"DimensionKey":"Beroep","Title":"13-Beroepsklasse overig","Description":"","ParentID":4
+    },{
+      "ID":19,"DimensionKey":"Beroep","Title":"Beroepsgroep (4 digits) per klasse","Description":"","ParentID":null
+    },{
+      "ID":20,"DimensionKey":"Beroep","Title":"Totaal","Description":null,"ParentID":19
+    },{
+      "ID":21,"DimensionKey":"Beroep","Title":"01-Pedagogische beroepen","Description":null,"ParentID":19
+    },{
+      "ID":22,"DimensionKey":"Beroep","Title":"03-Commerci\u00eble beroepen","Description":null,"ParentID":19
+    },{
+      "ID":23,"DimensionKey":"Beroep","Title":"04-Bedrijfseconomische en administrat\u2026","Description":null,"ParentID":19
+    },{
+      "ID":24,"DimensionKey":"Beroep","Title":"05-Managers","Description":null,"ParentID":19
+    },{
+      "ID":25,"DimensionKey":"Beroep","Title":"06-Openbaar bestuur, veiligheid en ju\u2026","Description":null,"ParentID":19
+    },{
+      "ID":26,"DimensionKey":"Beroep","Title":"07-Technische beroepen","Description":null,"ParentID":19
+    },{
+      "ID":27,"DimensionKey":"Beroep","Title":"08-ICT beroepen","Description":null,"ParentID":19
+    },{
+      "ID":28,"DimensionKey":"Beroep","Title":"09-Agrarische beroepen","Description":null,"ParentID":19
+    },{
+      "ID":29,"DimensionKey":"Beroep","Title":"10-Zorg en welzijn beroepen","Description":null,"ParentID":19
+    },{
+      "ID":30,"DimensionKey":"Beroep","Title":"11-Dienstverlenende beroepen","Description":null,"ParentID":19
+    },{
+      "ID":31,"DimensionKey":"Beroep","Title":"12-Transport en logistiek beroepen","Description":null,"ParentID":19
+    },{
+      "ID":32,"DimensionKey":"Beroep","Title":"13-Beroepsklasse overig","Description":null,"ParentID":19
+    }
+  ]
+}

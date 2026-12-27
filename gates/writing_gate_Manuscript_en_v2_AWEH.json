@@ -1,0 +1,1158 @@
+[
+  {
+    "file": "论文流水线\\阶段3-B-工作事故调查测量审计\\Manuscript_en_v2_AWEH.md",
+    "chars": 48027,
+    "level": "PASS",
+    "reason": "无阻断项、无警告项",
+    "ai": {
+      "available": true,
+      "ai_score": 36.1,
+      "risk": "low",
+      "paragraphs": [
+        {
+          "index": 0,
+          "score": 50.7,
+          "len": 152
+        },
+        {
+          "index": 1,
+          "score": 13.4,
+          "len": 11
+        },
+        {
+          "index": 2,
+          "score": 53.2,
+          "len": 233
+        },
+        {
+          "index": 3,
+          "score": 62.0,
+          "len": 307
+        },
+        {
+          "index": 4,
+          "score": 37.3,
+          "len": 916
+        },
+        {
+          "index": 5,
+          "score": 46.7,
+          "len": 175
+        },
+        {
+          "index": 6,
+          "score": 49.7,
+          "len": 106
+        },
+        {
+          "index": 7,
+          "score": 18.3,
+          "len": 15
+        },
+        {
+          "index": 8,
+          "score": 10.4,
+          "len": 572
+        },
+        {
+          "index": 9,
+          "score": 12.7,
+          "len": 838
+        },
+        {
+          "index": 10,
+          "score": 10.5,
+          "len": 668
+        },
+        {
+          "index": 11,
+          "score": 17.2,
+          "len": 713
+        },
+        {
+          "index": 12,
+          "score": 15.7,
+          "len": 1489
+        },
+        {
+          "index": 13,
+          "score": 29.3,
+          "len": 24
+        },
+        {
+          "index": 14,
+          "score": 44.7,
+          "len": 33
+        },
+        {
+          "index": 15,
+          "score": 15.0,
+          "len": 637
+        },
+        {
+          "index": 16,
+          "score": 13.4,
+          "len": 600
+        },
+        {
+          "index": 17,
+          "score": 44.7,
+          "len": 38
+        },
+        {
+          "index": 18,
+          "score": 36.6,
+          "len": 909
+        },
+        {
+          "index": 19,
+          "score": 8.0,
+          "len": 1296
+        },
+        {
+          "index": 20,
+          "score": 44.7,
+          "len": 35
+        },
+        {
+          "index": 21,
+          "score": 8.0,
+          "len": 1060
+        },
+        {
+          "index": 22,
+          "score": 12.2,
+          "len": 10
+        },
+        {
+          "index": 23,
+          "score": 34.2,
+          "len": 28
+        },
+        {
+          "index": 24,
+          "score": 26.2,
+          "len": 1024
+        },
+        {
+          "index": 25,
+          "score": 39.9,
+          "len": 1194
+        },
+        {
+          "index": 26,
+          "score": 35.4,
+          "len": 29
+        },
+        {
+          "index": 27,
+          "score": 17.5,
+          "len": 877
+        },
+        {
+          "index": 28,
+          "score": 24.3,
+          "len": 922
+        },
+        {
+          "index": 29,
+          "score": 7.6,
+          "len": 742
+        },
+        {
+          "index": 30,
+          "score": 49.7,
+          "len": 45
+        },
+        {
+          "index": 31,
+          "score": 14.6,
+          "len": 602
+        },
+        {
+          "index": 32,
+          "score": 19.5,
+          "len": 599
+        },
+        {
+          "index": 33,
+          "score": 44.7,
+          "len": 31
+        },
+        {
+          "index": 34,
+          "score": 18.6,
+          "len": 845
+        },
+        {
+          "index": 35,
+          "score": 23.7,
+          "len": 907
+        },
+        {
+          "index": 36,
+          "score": 44.7,
+          "len": 37
+        },
+        {
+          "index": 37,
+          "score": 16.7,
+          "len": 680
+        },
+        {
+          "index": 38,
+          "score": 15.7,
+          "len": 439
+        },
+        {
+          "index": 39,
+          "score": 16.8,
+          "len": 629
+        },
+        {
+          "index": 40,
+          "score": 49.7,
+          "len": 45
+        },
+        {
+          "index": 41,
+          "score": 13.7,
+          "len": 1053
+        },
+        {
+          "index": 42,
+          "score": 49.7,
+          "len": 40
+        },
+        {
+          "index": 43,
+          "score": 24.8,
+          "len": 1098
+        },
+        {
+          "index": 44,
+          "score": 14.0,
+          "len": 777
+        },
+        {
+          "index": 45,
+          "score": 10.6,
+          "len": 703
+        },
+        {
+          "index": 46,
+          "score": 29.3,
+          "len": 24
+        },
+        {
+          "index": 47,
+          "score": 18.5,
+          "len": 1245
+        },
+        {
+          "index": 48,
+          "score": 44.7,
+          "len": 35
+        },
+        {
+          "index": 49,
+          "score": 22.7,
+          "len": 1582
+        },
+        {
+          "index": 50,
+          "score": 11.3,
+          "len": 976
+        },
+        {
+          "index": 51,
+          "score": 15.9,
+          "len": 13
+        },
+        {
+          "index": 52,
+          "score": 14.7,
+          "len": 691
+        },
+        {
+          "index": 53,
+          "score": 7.0,
+          "len": 775
+        },
+        {
+          "index": 54,
+          "score": 15.7,
+          "len": 730
+        },
+        {
+          "index": 55,
+          "score": 11.5,
+          "len": 848
+        },
+        {
+          "index": 56,
+          "score": 12.6,
+          "len": 690
+        },
+        {
+          "index": 57,
+          "score": 30.9,
+          "len": 440
+        },
+        {
+          "index": 58,
+          "score": 6.5,
+          "len": 579
+        },
+        {
+          "index": 59,
+          "score": 17.1,
+          "len": 14
+        },
+        {
+          "index": 60,
+          "score": 12.8,
+          "len": 1088
+        },
+        {
+          "index": 61,
+          "score": 18.3,
+          "len": 15
+        },
+        {
+          "index": 62,
+          "score": 60.3,
+          "len": 149
+        },
+        {
+          "index": 63,
+          "score": 22.0,
+          "len": 18
+        },
+        {
+          "index": 64,
+          "score": 49.7,
+          "len": 40
+        },
+        {
+          "index": 65,
+          "score": 63.7,
+          "len": 309
+        },
+        {
+          "index": 66,
+          "score": 46.9,
+          "len": 256
+        },
+        {
+          "index": 67,
+          "score": 46.7,
+          "len": 119
+        },
+        {
+          "index": 68,
+          "score": 35.7,
+          "len": 259
+        },
+        {
+          "index": 69,
+          "score": 15.9,
+          "len": 13
+        },
+        {
+          "index": 70,
+          "score": 9.0,
+          "len": 225
+        },
+        {
+          "index": 71,
+          "score": 8.0,
+          "len": 250
+        },
+        {
+          "index": 72,
+          "score": 10.5,
+          "len": 218
+        },
+        {
+          "index": 73,
+          "score": 13.0,
+          "len": 133
+        },
+        {
+          "index": 74,
+          "score": 8.0,
+          "len": 247
+        },
+        {
+          "index": 75,
+          "score": 8.0,
+          "len": 257
+        },
+        {
+          "index": 76,
+          "score": 8.0,
+          "len": 275
+        },
+        {
+          "index": 77,
+          "score": 13.2,
+          "len": 184
+        },
+        {
+          "index": 78,
+          "score": 8.0,
+          "len": 271
+        },
+        {
+          "index": 79,
+          "score": 13.0,
+          "len": 192
+        },
+        {
+          "index": 80,
+          "score": 13.0,
+          "len": 195
+        },
+        {
+          "index": 81,
+          "score": 8.0,
+          "len": 224
+        },
+        {
+          "index": 82,
+          "score": 8.0,
+          "len": 240
+        },
+        {
+          "index": 83,
+          "score": 13.2,
+          "len": 179
+        },
+        {
+          "index": 84,
+          "score": 13.0,
+          "len": 198
+        },
+        {
+          "index": 85,
+          "score": 8.0,
+          "len": 231
+        },
+        {
+          "index": 86,
+          "score": 8.0,
+          "len": 270
+        },
+        {
+          "index": 87,
+          "score": 8.0,
+          "len": 277
+        },
+        {
+          "index": 88,
+          "score": 9.0,
+          "len": 223
+        },
+        {
+          "index": 89,
+          "score": 8.0,
+          "len": 238
+        },
+        {
+          "index": 90,
+          "score": 8.0,
+          "len": 254
+        },
+        {
+          "index": 91,
+          "score": 8.0,
+          "len": 285
+        },
+        {
+          "index": 92,
+          "score": 8.0,
+          "len": 318
+        },
+        {
+          "index": 93,
+          "score": 8.0,
+          "len": 263
+        },
+        {
+          "index": 94,
+          "score": 10.5,
+          "len": 227
+        },
+        {
+          "index": 95,
+          "score": 10.5,
+          "len": 227
+        },
+        {
+          "index": 96,
+          "score": 10.5,
+          "len": 227
+        },
+        {
+          "index": 97,
+          "score": 10.5,
+          "len": 216
+        },
+        {
+          "index": 98,
+          "score": 10.5,
+          "len": 262
+        },
+        {
+          "index": 99,
+          "score": 13.0,
+          "len": 135
+        },
+        {
+          "index": 100,
+          "score": 18.5,
+          "len": 303
+        },
+        {
+          "index": 101,
+          "score": 11.0,
+          "len": 9
+        },
+        {
+          "index": 102,
+          "score": 39.7,
+          "len": 125
+        },
+        {
+          "index": 103,
+          "score": 24.0,
+          "len": 162
+        },
+        {
+          "index": 104,
+          "score": 53.0,
+          "len": 74
+        },
+        {
+          "index": 105,
+          "score": 53.0,
+          "len": 73
+        },
+        {
+          "index": 106,
+          "score": 53.0,
+          "len": 74
+        },
+        {
+          "index": 107,
+          "score": 53.0,
+          "len": 74
+        },
+        {
+          "index": 108,
+          "score": 53.0,
+          "len": 74
+        },
+        {
+          "index": 109,
+          "score": 53.0,
+          "len": 74
+        },
+        {
+          "index": 110,
+          "score": 53.0,
+          "len": 73
+        },
+        {
+          "index": 111,
+          "score": 53.0,
+          "len": 74
+        },
+        {
+          "index": 112,
+          "score": 53.0,
+          "len": 74
+        },
+        {
+          "index": 113,
+          "score": 53.0,
+          "len": 74
+        },
+        {
+          "index": 114,
+          "score": 53.0,
+          "len": 73
+        },
+        {
+          "index": 115,
+          "score": 53.0,
+          "len": 73
+        },
+        {
+          "index": 116,
+          "score": 6.5,
+          "len": 313
+        },
+        {
+          "index": 117,
+          "score": 39.7,
+          "len": 100
+        },
+        {
+          "index": 118,
+          "score": 23.0,
+          "len": 85
+        },
+        {
+          "index": 119,
+          "score": 19.0,
+          "len": 222
+        },
+        {
+          "index": 120,
+          "score": 24.0,
+          "len": 170
+        },
+        {
+          "index": 121,
+          "score": 19.0,
+          "len": 220
+        },
+        {
+          "index": 122,
+          "score": 19.0,
+          "len": 242
+        },
+        {
+          "index": 123,
+          "score": 19.0,
+          "len": 244
+        },
+        {
+          "index": 124,
+          "score": 9.0,
+          "len": 267
+        },
+        {
+          "index": 125,
+          "score": 39.7,
+          "len": 59
+        },
+        {
+          "index": 126,
+          "score": 23.0,
+          "len": 93
+        },
+        {
+          "index": 127,
+          "score": 23.0,
+          "len": 84
+        },
+        {
+          "index": 128,
+          "score": 23.0,
+          "len": 89
+        },
+        {
+          "index": 129,
+          "score": 23.0,
+          "len": 72
+        },
+        {
+          "index": 130,
+          "score": 23.0,
+          "len": 76
+        },
+        {
+          "index": 131,
+          "score": 23.0,
+          "len": 93
+        },
+        {
+          "index": 132,
+          "score": 23.0,
+          "len": 98
+        },
+        {
+          "index": 133,
+          "score": 23.0,
+          "len": 86
+        },
+        {
+          "index": 134,
+          "score": 23.0,
+          "len": 81
+        },
+        {
+          "index": 135,
+          "score": 8.0,
+          "len": 512
+        },
+        {
+          "index": 136,
+          "score": 22.0,
+          "len": 18
+        },
+        {
+          "index": 137,
+          "score": 38.7,
+          "len": 436
+        },
+        {
+          "index": 138,
+          "score": 46.1,
+          "len": 226
+        },
+        {
+          "index": 139,
+          "score": 48.4,
+          "len": 148
+        },
+        {
+          "index": 140,
+          "score": 18.3,
+          "len": 15
+        },
+        {
+          "index": 141,
+          "score": 23.0,
+          "len": 91
+        }
+      ]
+    },
+    "findings": [
+      {
+        "rule": "limitation_marker",
+        "label": "局限性表述",
+        "severity": "advisory",
+        "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+        "match": "limitation",
+        "offset": 31314,
+        "end": 31324,
+        "line": 113,
+        "paragraph": 57
+      },
+      {
+        "rule": "limitation_marker",
+        "label": "局限性表述",
+        "severity": "advisory",
+        "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+        "match": "Limitation",
+        "offset": 32348,
+        "end": 32358,
+        "line": 117,
+        "paragraph": 59
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆句。",
+        "match": "In the Netherlands, the annual national …",
+        "line": 17,
+        "paragraph": 9,
+        "offset": 1931
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "Self-reported surveys are a core instrum…",
+        "line": 19,
+        "paragraph": 10,
+        "offset": 2505
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆句。",
+        "match": "Several methodological findings of this …",
+        "line": 21,
+        "paragraph": 11,
+        "offset": 3345
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "The CBS tables themselves record multipl…",
+        "line": 23,
+        "paragraph": 12,
+        "offset": 4015
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "We therefore audited the eight public St…",
+        "line": 25,
+        "paragraph": 13,
+        "offset": 4730
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "This was a retrospective measurement aud…",
+        "line": 31,
+        "paragraph": 16,
+        "offset": 6282
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "We also used the official survey documen…",
+        "line": 33,
+        "paragraph": 17,
+        "offset": 6921
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "The employee outcome is the percentage o…",
+        "line": 37,
+        "paragraph": 19,
+        "offset": 7563
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "Absolute changes are expressed in percen…",
+        "line": 39,
+        "paragraph": 20,
+        "offset": 8474
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "We performed eight sensitivity analyses …",
+        "line": 43,
+        "paragraph": 22,
+        "offset": 9809
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "Among employees, the work-accident propo…",
+        "line": 49,
+        "paragraph": 25,
+        "offset": 10913
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "The components moved differently. Betwee…",
+        "line": 51,
+        "paragraph": 26,
+        "offset": 11939
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "Five candidate discontinuities were asse…",
+        "line": 55,
+        "paragraph": 28,
+        "offset": 13166
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "From the 2022 reporting year, the NEA da…",
+        "line": 57,
+        "paragraph": 29,
+        "offset": 14045
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "The 2024 occupational table (84433NED) w…",
+        "line": 59,
+        "paragraph": 30,
+        "offset": 14969
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "The log change in the total employee pro…",
+        "line": 63,
+        "paragraph": 32,
+        "offset": 15760
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "The component tracks closed to the total…",
+        "line": 65,
+        "paragraph": 33,
+        "offset": 16364
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "CBS suppresses cells based on fewer than…",
+        "line": 69,
+        "paragraph": 35,
+        "offset": 16998
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "The four-day-or-longer tables showed str…",
+        "line": 71,
+        "paragraph": 36,
+        "offset": 17845
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "In 2024-2025, 28 industry categories had…",
+        "line": 75,
+        "paragraph": 38,
+        "offset": 18793
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆句。",
+        "match": "Over 2014-2025, 26 industry categories h…",
+        "line": 77,
+        "paragraph": 39,
+        "offset": 19475
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "For occupations, the unknown-level propo…",
+        "line": 79,
+        "paragraph": 40,
+        "offset": 19916
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "Men fell from 3.9% (3.6-4.3) in 2014 to …",
+        "line": 83,
+        "paragraph": 42,
+        "offset": 20594
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "The 84030NED and 84031NED tables gave id…",
+        "line": 87,
+        "paragraph": 44,
+        "offset": 21691
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆句。",
+        "match": "Block sums in 84030NED differed from the…",
+        "line": 89,
+        "paragraph": 45,
+        "offset": 22791
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "In 2024, accident reasons summed to 85 t…",
+        "line": 91,
+        "paragraph": 46,
+        "offset": 23570
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "Across the six biennial waves of 83731NE…",
+        "line": 95,
+        "paragraph": 48,
+        "offset": 24301
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "The sensitivity analyses were consistent…",
+        "line": 99,
+        "paragraph": 50,
+        "offset": 25585
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "All 30 news-release table values for 201…",
+        "line": 101,
+        "paragraph": 51,
+        "offset": 27169
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "This audit shows that the Dutch survey-b…",
+        "line": 105,
+        "paragraph": 53,
+        "offset": 28162
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "After 2015 the decline was concentrated …",
+        "line": 107,
+        "paragraph": 54,
+        "offset": 28855
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "The 2019-2020 step was the largest non-o…",
+        "line": 109,
+        "paragraph": 55,
+        "offset": 29632
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "The 2024 occupational table was correcte…",
+        "line": 111,
+        "paragraph": 56,
+        "offset": 30364
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "Declining response rates (NEA 38.6% in 2…",
+        "line": 113,
+        "paragraph": 57,
+        "offset": 31214
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "For users, four citation boundaries foll…",
+        "line": 115,
+        "paragraph": 58,
+        "offset": 31906
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "Limitations: this is an audit of publish…",
+        "line": 117,
+        "paragraph": 59,
+        "offset": 32348
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "The Dutch survey-based employee work-acc…",
+        "line": 121,
+        "paragraph": 61,
+        "offset": 32945
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆句。",
+        "match": "Note: Source 83158NED total key. \"4+ sha…",
+        "line": 192,
+        "paragraph": 75,
+        "offset": 43756
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆句。",
+        "match": "Note: Employee rows use the 83158NED tot…",
+        "line": 204,
+        "paragraph": 78,
+        "offset": 45390
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "Note: Cells with fewer than 100 observat…",
+        "line": 219,
+        "paragraph": 81,
+        "offset": 46568
+      }
+    ],
+    "suppressed": [
+      {
+        "rule": "hedge",
+        "label": "对冲词密度",
+        "count": 6,
+        "per_1000": 0.12,
+        "reason": "未达密度门控（单次/低频不处理）"
+      }
+    ]
+  }
+]

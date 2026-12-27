@@ -1,0 +1,181 @@
+key,title,year,value,lo,hi,missing
+T001040,Totaal,2014,3.4,3.2,3.7,False
+T001040,Totaal,2015,3.0,2.8,3.2,False
+T001040,Totaal,2016,3.0,2.8,3.1,False
+T001040,Totaal,2017,3.4,3.2,3.5,False
+T001040,Totaal,2018,3.1,3.0,3.3,False
+T001040,Totaal,2019,3.3,3.1,3.4,False
+T001040,Totaal,2020,2.5,2.4,2.7,False
+T001040,Totaal,2021,2.6,2.4,2.8,False
+T001040,Totaal,2022,2.6,2.5,2.7,False
+T001040,Totaal,2023,2.7,2.5,2.8,False
+T001040,Totaal,2024,2.4,2.3,2.6,False
+T001040,Totaal,2025,2.5,2.4,2.7,False
+A051735,Herkomst: geboren in Nederland,2014,3.4,3.2,3.7,False
+A051735,Herkomst: geboren in Nederland,2015,3.0,2.8,3.2,False
+A051735,Herkomst: geboren in Nederland,2016,2.9,2.7,3.1,False
+A051735,Herkomst: geboren in Nederland,2017,3.3,3.1,3.5,False
+A051735,Herkomst: geboren in Nederland,2018,3.1,2.9,3.2,False
+A051735,Herkomst: geboren in Nederland,2019,3.2,3.0,3.4,False
+A051735,Herkomst: geboren in Nederland,2020,2.4,2.3,2.6,False
+A051735,Herkomst: geboren in Nederland,2021,2.4,2.3,2.6,False
+A051735,Herkomst: geboren in Nederland,2022,2.5,2.3,2.6,False
+A051735,Herkomst: geboren in Nederland,2023,2.5,2.3,2.6,False
+A051735,Herkomst: geboren in Nederland,2024,2.2,2.1,2.4,False
+A051735,Herkomst: geboren in Nederland,2025,2.3,2.2,2.5,False
+A051736,Herkomst: geboren buiten Nederland,2014,3.5,2.9,4.3,False
+A051736,Herkomst: geboren buiten Nederland,2015,3.3,2.7,3.9,False
+A051736,Herkomst: geboren buiten Nederland,2016,3.4,2.8,4.0,False
+A051736,Herkomst: geboren buiten Nederland,2017,3.9,3.2,4.6,False
+A051736,Herkomst: geboren buiten Nederland,2018,3.5,3.0,4.1,False
+A051736,Herkomst: geboren buiten Nederland,2019,3.7,3.1,4.2,False
+A051736,Herkomst: geboren buiten Nederland,2020,3.3,2.8,3.9,False
+A051736,Herkomst: geboren buiten Nederland,2021,3.7,3.1,4.3,False
+A051736,Herkomst: geboren buiten Nederland,2022,3.3,2.8,3.8,False
+A051736,Herkomst: geboren buiten Nederland,2023,3.9,3.4,4.5,False
+A051736,Herkomst: geboren buiten Nederland,2024,3.6,3.2,4.2,False
+A051736,Herkomst: geboren buiten Nederland,2025,3.6,3.2,4.2,False
+A051760,"Herkomst: geb. in NL, ouders in NL",2014,3.4,3.2,3.7,False
+A051760,"Herkomst: geb. in NL, ouders in NL",2015,3.0,2.8,3.2,False
+A051760,"Herkomst: geb. in NL, ouders in NL",2016,2.9,2.7,3.1,False
+A051760,"Herkomst: geb. in NL, ouders in NL",2017,3.3,3.1,3.5,False
+A051760,"Herkomst: geb. in NL, ouders in NL",2018,3.0,2.9,3.2,False
+A051760,"Herkomst: geb. in NL, ouders in NL",2019,3.2,3.0,3.4,False
+A051760,"Herkomst: geb. in NL, ouders in NL",2020,2.4,2.3,2.6,False
+A051760,"Herkomst: geb. in NL, ouders in NL",2021,2.4,2.2,2.5,False
+A051760,"Herkomst: geb. in NL, ouders in NL",2022,2.4,2.2,2.5,False
+A051760,"Herkomst: geb. in NL, ouders in NL",2023,2.4,2.3,2.6,False
+A051760,"Herkomst: geb. in NL, ouders in NL",2024,2.2,2.1,2.3,False
+A051760,"Herkomst: geb. in NL, ouders in NL",2025,2.2,2.1,2.4,False
+A051761,"Herkomst: geb. in NL, ouder(s) in Europa",2014,2.9,1.9,4.3,False
+A051761,"Herkomst: geb. in NL, ouder(s) in Europa",2015,3.1,2.2,4.5,False
+A051761,"Herkomst: geb. in NL, ouder(s) in Europa",2016,2.8,1.9,4.1,False
+A051761,"Herkomst: geb. in NL, ouder(s) in Europa",2017,3.8,2.7,5.4,False
+A051761,"Herkomst: geb. in NL, ouder(s) in Europa",2018,3.7,2.7,5.0,False
+A051761,"Herkomst: geb. in NL, ouder(s) in Europa",2019,3.2,2.3,4.4,False
+A051761,"Herkomst: geb. in NL, ouder(s) in Europa",2020,2.7,1.9,3.9,False
+A051761,"Herkomst: geb. in NL, ouder(s) in Europa",2021,3.6,2.6,5.0,False
+A051761,"Herkomst: geb. in NL, ouder(s) in Europa",2022,2.0,1.4,2.9,False
+A051761,"Herkomst: geb. in NL, ouder(s) in Europa",2023,2.2,1.5,3.3,False
+A051761,"Herkomst: geb. in NL, ouder(s) in Europa",2024,2.6,1.8,3.6,False
+A051761,"Herkomst: geb. in NL, ouder(s) in Europa",2025,2.2,1.5,3.3,False
+A051762,"Herkomst: geb. NL, ouder(s) buit. Europa",2014,3.8,2.8,5.1,False
+A051762,"Herkomst: geb. NL, ouder(s) buit. Europa",2015,2.9,2.3,3.9,False
+A051762,"Herkomst: geb. NL, ouder(s) buit. Europa",2016,2.9,2.2,3.7,False
+A051762,"Herkomst: geb. NL, ouder(s) buit. Europa",2017,3.1,2.4,4.0,False
+A051762,"Herkomst: geb. NL, ouder(s) buit. Europa",2018,3.4,2.7,4.1,False
+A051762,"Herkomst: geb. NL, ouder(s) buit. Europa",2019,3.2,2.6,4.0,False
+A051762,"Herkomst: geb. NL, ouder(s) buit. Europa",2020,2.4,1.9,3.0,False
+A051762,"Herkomst: geb. NL, ouder(s) buit. Europa",2021,2.7,2.0,3.5,False
+A051762,"Herkomst: geb. NL, ouder(s) buit. Europa",2022,3.6,2.9,4.4,False
+A051762,"Herkomst: geb. NL, ouder(s) buit. Europa",2023,3.2,2.6,3.9,False
+A051762,"Herkomst: geb. NL, ouder(s) buit. Europa",2024,2.3,1.8,2.9,False
+A051762,"Herkomst: geb. NL, ouder(s) buit. Europa",2025,2.9,2.3,3.7,False
+A051763,Herkomst: geboren in Europa (excl. NL),2014,3.0,2.1,4.4,False
+A051763,Herkomst: geboren in Europa (excl. NL),2015,3.6,2.7,5.0,False
+A051763,Herkomst: geboren in Europa (excl. NL),2016,2.5,1.7,3.6,False
+A051763,Herkomst: geboren in Europa (excl. NL),2017,3.8,2.8,5.2,False
+A051763,Herkomst: geboren in Europa (excl. NL),2018,3.5,2.7,4.7,False
+A051763,Herkomst: geboren in Europa (excl. NL),2019,3.8,2.9,4.9,False
+A051763,Herkomst: geboren in Europa (excl. NL),2020,3.8,2.9,4.9,False
+A051763,Herkomst: geboren in Europa (excl. NL),2021,3.6,2.7,4.8,False
+A051763,Herkomst: geboren in Europa (excl. NL),2022,2.8,2.2,3.6,False
+A051763,Herkomst: geboren in Europa (excl. NL),2023,4.2,3.5,5.1,False
+A051763,Herkomst: geboren in Europa (excl. NL),2024,3.9,3.2,4.7,False
+A051763,Herkomst: geboren in Europa (excl. NL),2025,4.1,3.4,4.9,False
+A051764,Herkomst: geboren buiten Europa,2014,3.8,3.0,4.8,False
+A051764,Herkomst: geboren buiten Europa,2015,3.0,2.4,3.9,False
+A051764,Herkomst: geboren buiten Europa,2016,3.8,3.1,4.7,False
+A051764,Herkomst: geboren buiten Europa,2017,3.9,3.1,4.8,False
+A051764,Herkomst: geboren buiten Europa,2018,3.5,2.9,4.2,False
+A051764,Herkomst: geboren buiten Europa,2019,3.6,3.0,4.3,False
+A051764,Herkomst: geboren buiten Europa,2020,3.0,2.4,3.6,False
+A051764,Herkomst: geboren buiten Europa,2021,3.7,3.1,4.6,False
+A051764,Herkomst: geboren buiten Europa,2022,3.6,3.0,4.3,False
+A051764,Herkomst: geboren buiten Europa,2023,3.7,3.1,4.4,False
+A051764,Herkomst: geboren buiten Europa,2024,3.5,2.9,4.2,False
+A051764,Herkomst: geboren buiten Europa,2025,3.3,2.8,4.0,False
+1012600,Herkomstland: Nederland,2014,3.4,3.2,3.7,False
+1012600,Herkomstland: Nederland,2015,3.0,2.8,3.2,False
+1012600,Herkomstland: Nederland,2016,2.9,2.7,3.1,False
+1012600,Herkomstland: Nederland,2017,3.3,3.1,3.5,False
+1012600,Herkomstland: Nederland,2018,3.0,2.9,3.2,False
+1012600,Herkomstland: Nederland,2019,3.2,3.0,3.4,False
+1012600,Herkomstland: Nederland,2020,2.4,2.3,2.6,False
+1012600,Herkomstland: Nederland,2021,2.4,2.2,2.5,False
+1012600,Herkomstland: Nederland,2022,2.4,2.2,2.5,False
+1012600,Herkomstland: Nederland,2023,2.4,2.3,2.6,False
+1012600,Herkomstland: Nederland,2024,2.2,2.1,2.3,False
+1012600,Herkomstland: Nederland,2025,2.2,2.1,2.4,False
+H007933,Herkomstland: Europa (excl. Nederland),2014,3.0,2.2,3.9,False
+H007933,Herkomstland: Europa (excl. Nederland),2015,3.4,2.7,4.4,False
+H007933,Herkomstland: Europa (excl. Nederland),2016,2.6,2.0,3.4,False
+H007933,Herkomstland: Europa (excl. Nederland),2017,3.8,3.0,4.8,False
+H007933,Herkomstland: Europa (excl. Nederland),2018,3.6,2.9,4.5,False
+H007933,Herkomstland: Europa (excl. Nederland),2019,3.6,2.9,4.4,False
+H007933,Herkomstland: Europa (excl. Nederland),2020,3.4,2.8,4.3,False
+H007933,Herkomstland: Europa (excl. Nederland),2021,3.6,2.9,4.5,False
+H007933,Herkomstland: Europa (excl. Nederland),2022,2.5,2.0,3.2,False
+H007933,Herkomstland: Europa (excl. Nederland),2023,3.6,3.0,4.3,False
+H007933,Herkomstland: Europa (excl. Nederland),2024,3.5,3.0,4.2,False
+H007933,Herkomstland: Europa (excl. Nederland),2025,3.6,3.0,4.2,False
+H008859,Herkomstland: buiten Europa,2014,3.8,3.1,4.6,False
+H008859,Herkomstland: buiten Europa,2015,3.0,2.5,3.6,False
+H008859,Herkomstland: buiten Europa,2016,3.4,2.9,4.0,False
+H008859,Herkomstland: buiten Europa,2017,3.5,3.0,4.1,False
+H008859,Herkomstland: buiten Europa,2018,3.4,3.0,3.9,False
+H008859,Herkomstland: buiten Europa,2019,3.4,3.0,3.9,False
+H008859,Herkomstland: buiten Europa,2020,2.7,2.3,3.1,False
+H008859,Herkomstland: buiten Europa,2021,3.2,2.7,3.8,False
+H008859,Herkomstland: buiten Europa,2022,3.6,3.1,4.1,False
+H008859,Herkomstland: buiten Europa,2023,3.5,3.0,4.0,False
+H008859,Herkomstland: buiten Europa,2024,2.9,2.5,3.4,False
+H008859,Herkomstland: buiten Europa,2025,3.1,2.7,3.6,False
+2021209,Arbeidsduur: deeltijd,2014,3.3,3.0,3.6,False
+2021209,Arbeidsduur: deeltijd,2015,3.0,2.7,3.2,False
+2021209,Arbeidsduur: deeltijd,2016,2.9,2.7,3.2,False
+2021209,Arbeidsduur: deeltijd,2017,3.1,2.8,3.3,False
+2021209,Arbeidsduur: deeltijd,2018,3.1,2.9,3.3,False
+2021209,Arbeidsduur: deeltijd,2019,3.1,2.9,3.3,False
+2021209,Arbeidsduur: deeltijd,2020,2.5,2.3,2.7,False
+2021209,Arbeidsduur: deeltijd,2021,2.6,2.4,2.9,False
+2021209,Arbeidsduur: deeltijd,2022,2.6,2.4,2.8,False
+2021209,Arbeidsduur: deeltijd,2023,2.7,2.5,2.9,False
+2021209,Arbeidsduur: deeltijd,2024,2.5,2.3,2.7,False
+2021209,Arbeidsduur: deeltijd,2025,2.6,2.4,2.8,False
+2021211,Arbeidsduur: minder dan 20 uur per week,2014,2.9,2.5,3.4,False
+2021211,Arbeidsduur: minder dan 20 uur per week,2015,2.9,2.5,3.3,False
+2021211,Arbeidsduur: minder dan 20 uur per week,2016,2.9,2.6,3.3,False
+2021211,Arbeidsduur: minder dan 20 uur per week,2017,3.1,2.7,3.5,False
+2021211,Arbeidsduur: minder dan 20 uur per week,2018,3.0,2.7,3.4,False
+2021211,Arbeidsduur: minder dan 20 uur per week,2019,2.9,2.6,3.2,False
+2021211,Arbeidsduur: minder dan 20 uur per week,2020,2.5,2.2,2.8,False
+2021211,Arbeidsduur: minder dan 20 uur per week,2021,2.4,2.0,2.8,False
+2021211,Arbeidsduur: minder dan 20 uur per week,2022,2.6,2.2,3.0,False
+2021211,Arbeidsduur: minder dan 20 uur per week,2023,2.8,2.5,3.3,False
+2021211,Arbeidsduur: minder dan 20 uur per week,2024,2.2,1.9,2.5,False
+2021211,Arbeidsduur: minder dan 20 uur per week,2025,2.7,2.3,3.1,False
+2021230,Arbeidsduur: 20 tot 35 uur per week,2014,3.5,3.2,3.9,False
+2021230,Arbeidsduur: 20 tot 35 uur per week,2015,3.0,2.7,3.3,False
+2021230,Arbeidsduur: 20 tot 35 uur per week,2016,2.9,2.6,3.3,False
+2021230,Arbeidsduur: 20 tot 35 uur per week,2017,3.1,2.8,3.5,False
+2021230,Arbeidsduur: 20 tot 35 uur per week,2018,3.1,2.8,3.4,False
+2021230,Arbeidsduur: 20 tot 35 uur per week,2019,3.2,2.9,3.5,False
+2021230,Arbeidsduur: 20 tot 35 uur per week,2020,2.5,2.2,2.8,False
+2021230,Arbeidsduur: 20 tot 35 uur per week,2021,2.8,2.5,3.1,False
+2021230,Arbeidsduur: 20 tot 35 uur per week,2022,2.6,2.3,2.8,False
+2021230,Arbeidsduur: 20 tot 35 uur per week,2023,2.7,2.4,2.9,False
+2021230,Arbeidsduur: 20 tot 35 uur per week,2024,2.6,2.4,2.9,False
+2021230,Arbeidsduur: 20 tot 35 uur per week,2025,2.5,2.3,2.8,False
+2021240,Arbeidsduur: voltijd,2014,3.6,3.3,3.9,False
+2021240,Arbeidsduur: voltijd,2015,3.1,2.8,3.3,False
+2021240,Arbeidsduur: voltijd,2016,3.0,2.7,3.2,False
+2021240,Arbeidsduur: voltijd,2017,3.6,3.4,3.9,False
+2021240,Arbeidsduur: voltijd,2018,3.1,2.9,3.4,False
+2021240,Arbeidsduur: voltijd,2019,3.5,3.2,3.7,False
+2021240,Arbeidsduur: voltijd,2020,2.6,2.3,2.8,False
+2021240,Arbeidsduur: voltijd,2021,2.5,2.3,2.8,False
+2021240,Arbeidsduur: voltijd,2022,2.6,2.4,2.8,False
+2021240,Arbeidsduur: voltijd,2023,2.7,2.5,2.9,False
+2021240,Arbeidsduur: voltijd,2024,2.4,2.2,2.6,False
+2021240,Arbeidsduur: voltijd,2025,2.4,2.2,2.7,False

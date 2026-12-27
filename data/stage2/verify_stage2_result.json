@@ -1,0 +1,110 @@
+{
+ "task": "B-41",
+ "stage": "阶段2-B-工作事故调查测量审计",
+ "generated": "2026-12-27",
+ "assertions_total": 16219,
+ "assertions_failed": 0,
+ "n_groups": 20,
+ "groups": {
+  "raw_load": {
+   "total": 8,
+   "failed": 0,
+   "failures": []
+  },
+  "index": {
+   "total": 8,
+   "failed": 0,
+   "failures": []
+  },
+  "hash": {
+   "total": 72,
+   "failed": 0,
+   "failures": []
+  },
+  "meta": {
+   "total": 31,
+   "failed": 0,
+   "failures": []
+  },
+  "panel_employee": {
+   "total": 385,
+   "failed": 0,
+   "failures": []
+  },
+  "panel_components": {
+   "total": 385,
+   "failed": 0,
+   "failures": []
+  },
+  "panel_industry": {
+   "total": 1393,
+   "failed": 0,
+   "failures": []
+  },
+  "panel_ind2425": {
+   "total": 113,
+   "failed": 0,
+   "failures": []
+  },
+  "panel_occ_levels": {
+   "total": 217,
+   "failed": 0,
+   "failures": []
+  },
+  "panel_occ_detail": {
+   "total": 6913,
+   "failed": 0,
+   "failures": []
+  },
+  "panel_demo": {
+   "total": 1009,
+   "failed": 0,
+   "failures": []
+  },
+  "panel_worker": {
+   "total": 721,
+   "failed": 0,
+   "failures": []
+  },
+  "panel_abs4d": {
+   "total": 111,
+   "failed": 0,
+   "failures": []
+  },
+  "panel_abs4d_bd": {
+   "total": 2333,
+   "failed": 0,
+   "failures": []
+  },
+  "panel_firm": {
+   "total": 1585,
+   "failed": 0,
+   "failures": []
+  },
+  "panel_self": {
+   "total": 505,
+   "failed": 0,
+   "failures": []
+  },
+  "panel_self_type": {
+   "total": 91,
+   "failed": 0,
+   "failures": []
+  },
+  "panel_supp": {
+   "total": 165,
+   "failed": 0,
+   "failures": []
+  },
+  "panel_recon": {
+   "total": 48,
+   "failed": 0,
+   "failures": []
+  },
+  "results": {
+   "total": 126,
+   "failed": 0,
+   "failures": []
+  }
+ }
+}

@@ -1,0 +1,262 @@
+[
+  {
+    "file": "论文流水线\\阶段3-B-工作事故调查测量审计\\STROBE_checklist_en_v2.md",
+    "chars": 7939,
+    "level": "PASS",
+    "reason": "无阻断项、无警告项",
+    "ai": {
+      "available": true,
+      "ai_score": 54.7,
+      "risk": "low",
+      "paragraphs": [
+        {
+          "index": 0,
+          "score": 49.7,
+          "len": 89
+        },
+        {
+          "index": 1,
+          "score": 23.0,
+          "len": 89
+        },
+        {
+          "index": 2,
+          "score": 8.3,
+          "len": 756
+        },
+        {
+          "index": 3,
+          "score": 23.0,
+          "len": 59
+        },
+        {
+          "index": 4,
+          "score": 24.0,
+          "len": 174
+        },
+        {
+          "index": 5,
+          "score": 19.0,
+          "len": 201
+        },
+        {
+          "index": 6,
+          "score": 19.0,
+          "len": 209
+        },
+        {
+          "index": 7,
+          "score": 24.0,
+          "len": 167
+        },
+        {
+          "index": 8,
+          "score": 24.0,
+          "len": 184
+        },
+        {
+          "index": 9,
+          "score": 19.0,
+          "len": 300
+        },
+        {
+          "index": 10,
+          "score": 19.0,
+          "len": 249
+        },
+        {
+          "index": 11,
+          "score": 19.0,
+          "len": 294
+        },
+        {
+          "index": 12,
+          "score": 19.0,
+          "len": 262
+        },
+        {
+          "index": 13,
+          "score": 19.0,
+          "len": 202
+        },
+        {
+          "index": 14,
+          "score": 19.0,
+          "len": 222
+        },
+        {
+          "index": 15,
+          "score": 24.0,
+          "len": 200
+        },
+        {
+          "index": 16,
+          "score": 19.0,
+          "len": 240
+        },
+        {
+          "index": 17,
+          "score": 19.0,
+          "len": 224
+        },
+        {
+          "index": 18,
+          "score": 19.0,
+          "len": 234
+        },
+        {
+          "index": 19,
+          "score": 24.0,
+          "len": 176
+        },
+        {
+          "index": 20,
+          "score": 27.0,
+          "len": 174
+        },
+        {
+          "index": 21,
+          "score": 29.0,
+          "len": 219
+        },
+        {
+          "index": 22,
+          "score": 19.0,
+          "len": 209
+        },
+        {
+          "index": 23,
+          "score": 24.0,
+          "len": 175
+        },
+        {
+          "index": 24,
+          "score": 24.0,
+          "len": 137
+        },
+        {
+          "index": 25,
+          "score": 24.0,
+          "len": 193
+        },
+        {
+          "index": 26,
+          "score": 24.0,
+          "len": 200
+        },
+        {
+          "index": 27,
+          "score": 24.0,
+          "len": 122
+        },
+        {
+          "index": 28,
+          "score": 24.0,
+          "len": 151
+        },
+        {
+          "index": 29,
+          "score": 24.0,
+          "len": 188
+        },
+        {
+          "index": 30,
+          "score": 24.0,
+          "len": 199
+        },
+        {
+          "index": 31,
+          "score": 19.0,
+          "len": 227
+        },
+        {
+          "index": 32,
+          "score": 14.0,
+          "len": 184
+        },
+        {
+          "index": 33,
+          "score": 24.0,
+          "len": 145
+        },
+        {
+          "index": 34,
+          "score": 19.0,
+          "len": 223
+        },
+        {
+          "index": 35,
+          "score": 19.0,
+          "len": 274
+        },
+        {
+          "index": 36,
+          "score": 24.0,
+          "len": 192
+        },
+        {
+          "index": 37,
+          "score": 24.0,
+          "len": 133
+        }
+      ]
+    },
+    "findings": [
+      {
+        "rule": "limitation_marker",
+        "label": "局限性表述",
+        "severity": "advisory",
+        "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+        "match": "limitation",
+        "offset": 3408,
+        "end": 3418,
+        "line": 19,
+        "paragraph": 4
+      },
+      {
+        "rule": "limitation_marker",
+        "label": "局限性表述",
+        "severity": "advisory",
+        "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+        "match": "limitation",
+        "offset": 7128,
+        "end": 7138,
+        "line": 39,
+        "paragraph": 4
+      },
+      {
+        "rule": "limitation_marker",
+        "label": "局限性表述",
+        "severity": "advisory",
+        "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+        "match": "limitation",
+        "offset": 7229,
+        "end": 7239,
+        "line": 39,
+        "paragraph": 4
+      },
+      {
+        "rule": "limitation_marker",
+        "label": "局限性表述",
+        "severity": "advisory",
+        "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+        "match": "limitation",
+        "offset": 7418,
+        "end": 7428,
+        "line": 40,
+        "paragraph": 4
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "Study type: retrospective measurement au…",
+        "line": 5,
+        "paragraph": 3,
+        "offset": 182
+      }
+    ],
+    "suppressed": []
+  }
+]

@@ -1,0 +1,29 @@
+﻿key,category,group,value_2024,ci_lo_2024,ci_hi_2024,value_2025,ci_lo_2025,ci_hi_2025,abs_change_pp,pct_change,overlap,incomplete_ci
+301000,"A Landbouw, bosbouw en visserij",3,5.2,3.5,7.6,2.2,1.3,3.8,-3.0,-57.69,Yes,No
+305700,B Delfstoffenwinning,3,2.4,0.9,6.2,1.0,0.3,3.0,-1.4,-58.33,Yes,No
+300002,B-E Nijverheid (geen bouw) en energie,4,2.3,2.0,2.8,2.7,2.3,3.2,0.4,17.39,Yes,No
+300003,B-F Nijverheid en energie,4,2.7,2.3,3.0,2.9,2.5,3.3,0.2,7.41,Yes,No
+307500,C Industrie,3,2.3,1.9,2.7,2.7,2.2,3.2,0.4,17.39,Yes,No
+346600,D Energievoorziening,3,1.5,0.6,4.1,1.1,0.3,3.5,-0.4,-26.67,Yes,No
+348000,E Waterbedrijven en afvalbeheer,3,4.6,2.6,8.0,5.4,3.3,8.7,0.8,17.39,Yes,No
+350000,F Bouwnijverheid,3,3.4,2.7,4.3,3.3,2.6,4.1,-0.1,-2.94,Yes,No
+300006,"G-I Handel, vervoer en horeca",4,3.2,2.9,3.5,3.6,3.3,4.0,0.4,12.5,Yes,No
+300007,G-N Commerciële dienstverlening,4,2.4,2.2,2.6,2.7,2.5,2.9,0.3,12.5,Yes,No
+354200,G Handel,3,2.7,2.4,3.1,2.6,2.3,3.0,-0.1,-3.7,Yes,No
+383100,H Vervoer en opslag,3,3.3,2.6,4.1,4.8,4.0,5.8,1.5,45.45,Yes,No
+389100,I Horeca,3,4.5,3.8,5.4,5.4,4.5,6.3,0.9,20.0,Yes,No
+391600,J Informatie en communicatie,3,1.2,0.8,1.9,0.7,0.3,1.3,-0.5,-41.67,Yes,No
+396300,K Financiële dienstverlening,3,0.3,0.1,0.8,0.6,0.3,1.3,0.3,100.0,Yes,No
+402000,L Verhuur en handel van onroerend goed,3,0.3,0.1,1.4,0.0,0.0,,-0.3,-100.0,n.a.,Yes
+300010,M-N Zakelijke dienstverlening,4,1.9,1.6,2.3,2.1,1.8,2.5,0.2,10.53,Yes,No
+403300,M Specialistische zakelijke diensten,3,1.0,0.7,1.4,1.2,0.8,1.6,0.2,20.0,Yes,No
+410200,N Verhuur en overige zakelijke diensten,3,3.0,2.4,3.7,3.4,2.7,4.2,0.4,13.33,Yes,No
+300013,O-U Niet-commerciële dienstverlening,4,2.3,2.1,2.5,2.2,2.0,2.4,-0.1,-4.35,Yes,No
+300012,O-Q Overheid en zorg,4,2.2,2.0,2.5,2.2,2.0,2.4,0.0,0.0,Yes,No
+417400,O Openbaar bestuur en overheidsdiensten,3,2.0,1.6,2.6,1.1,0.8,1.5,-0.9,-45.0,No,No
+419000,P Onderwijs,3,1.1,0.9,1.3,1.8,1.4,2.3,0.7,63.64,No,No
+422400,Q Gezondheids- en welzijnszorg,3,2.8,2.5,3.2,2.8,2.5,3.2,0.0,0.0,Yes,No
+300014,"R-U Cultuur, recreatie, overige diensten",4,2.8,2.1,3.8,2.1,1.5,2.9,-0.7,-25.0,Yes,No
+428100,"R Cultuur, sport en recreatie",3,3.1,2.1,4.5,3.1,2.0,4.6,0.0,0.0,Yes,No
+435500,S Overige dienstverlening,3,2.9,1.8,4.5,0.9,0.4,2.0,-2.0,-68.97,Yes,No
+440000,T Huishoudens,3,1.4,0.3,5.5,2.5,1.0,5.9,1.1,78.57,Yes,No

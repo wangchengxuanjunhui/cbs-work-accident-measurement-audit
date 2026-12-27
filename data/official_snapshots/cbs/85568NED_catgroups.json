@@ -1,0 +1,17 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/85568NED/$metadata#Cbs.OData.WebAPI.CategoryGroups","value":[
+    {
+      "ID":0,"DimensionKey":"KenmerkenWerknemers","Title":"Kenmerken werknemers","Description":"NA","ParentID":null
+    },{
+      "ID":1,"DimensionKey":"KenmerkenWerknemers","Title":"Totaal","Description":null,"ParentID":0
+    },{
+      "ID":2,"DimensionKey":"KenmerkenWerknemers","Title":"Geboorteland","Description":"","ParentID":0
+    },{
+      "ID":3,"DimensionKey":"KenmerkenWerknemers","Title":"Geboorteland (ouders) en herkomstland","Description":null,"ParentID":0
+    },{
+      "ID":4,"DimensionKey":"KenmerkenWerknemers","Title":"Herkomstland","Description":"Kenmerk dat weergeeft met welk land een persoon verbonden is op basis van het geboorteland van de ouders of van zichzelf.","ParentID":0
+    },{
+      "ID":5,"DimensionKey":"KenmerkenWerknemers","Title":"Arbeidsduur","Description":"Het aantal uren dat een persoon in een normale of gemiddelde werkweek werkt.","ParentID":0
+    }
+  ]
+}

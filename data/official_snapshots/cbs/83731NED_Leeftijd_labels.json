@@ -1,0 +1,44 @@
+[
+ {
+  "Key": "10000",
+  "Title": "Totaal",
+  "Description": "",
+  "CategoryGroupID": null
+ },
+ {
+  "Key": "53050",
+  "Title": "15 tot 25 jaar",
+  "Description": "",
+  "CategoryGroupID": null
+ },
+ {
+  "Key": "53500",
+  "Title": "25 tot 35 jaar",
+  "Description": "",
+  "CategoryGroupID": null
+ },
+ {
+  "Key": "53700",
+  "Title": "35 tot 45 jaar",
+  "Description": "",
+  "CategoryGroupID": null
+ },
+ {
+  "Key": "53800",
+  "Title": "45 tot 55 jaar",
+  "Description": "",
+  "CategoryGroupID": null
+ },
+ {
+  "Key": "53900",
+  "Title": "55 tot 65 jaar",
+  "Description": "",
+  "CategoryGroupID": null
+ },
+ {
+  "Key": "80200",
+  "Title": "65 jaar of ouder",
+  "Description": "",
+  "CategoryGroupID": null
+ }
+]

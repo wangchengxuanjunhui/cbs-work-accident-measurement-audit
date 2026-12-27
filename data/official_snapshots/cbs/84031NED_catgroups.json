@@ -1,0 +1,15 @@
+{
+  "odata.metadata":"https://opendata.cbs.nl/ODataApi/OData/84031NED/$metadata#Cbs.OData.WebAPI.CategoryGroups","value":[
+    {
+      "ID":0,"DimensionKey":"Bedrijfskenmerken","Title":"Bedrijfstakken/bedrijfsgrootte","Description":"","ParentID":null
+    },{
+      "ID":1,"DimensionKey":"Bedrijfskenmerken","Title":"Totaal","Description":"","ParentID":0
+    },{
+      "ID":2,"DimensionKey":"Bedrijfskenmerken","Title":"Bedrijfstakken 1e digit","Description":null,"ParentID":0
+    },{
+      "ID":3,"DimensionKey":"Bedrijfskenmerken","Title":"Samentellingen bedrijfstakken 1e digit","Description":null,"ParentID":0
+    },{
+      "ID":4,"DimensionKey":"Bedrijfskenmerken","Title":"Bedrijfsgrootte","Description":null,"ParentID":0
+    }
+  ]
+}

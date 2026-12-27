@@ -1,0 +1,66 @@
+{
+  "cbs_esaw_method_page": {
+    "url": "https://www.cbs.nl/nl-nl/onze-diensten/methoden/onderzoeksomschrijvingen/korte-onderzoeksomschrijvingen/european-statistics-on-accidents-at-work--esaw--",
+    "status": 200,
+    "final_url": "https://www.cbs.nl/nl-nl/onze-diensten/methoden/onderzoeksomschrijvingen/korte-onderzoeksomschrijvingen/european-statistics-on-accidents-at-work--esaw--",
+    "bytes": 49775,
+    "sha256": "1a43707e870d8acd12302e071ab8ca658c98ed147dd6489087322472e64cc274",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "zea2025_methodologie.pdf": {
+    "url": "https://www.cbs.nl/-/media/_pdf/2025/27/methodologischrapport_zea2025.pdf",
+    "status": 200,
+    "final_url": "https://www.cbs.nl/-/media/_pdf/2025/27/methodologischrapport_zea2025.pdf",
+    "bytes": 2152735,
+    "sha256": "0177f583bcfee7b6275cb1be6c449a5616199ee4f367c553073cb817d5e7a9f4",
+    "content_type": "application/pdf"
+  },
+  "zea2021.pdf": {
+    "url": "https://www.cbs.nl/-/media/_pdf/2021/27/zea2021.pdf",
+    "status": 200,
+    "final_url": "https://www.cbs.nl/-/media/_pdf/2021/27/zea2021.pdf",
+    "bytes": 4433316,
+    "sha256": "ecc07fde5f513636e706e5660c1b4c28a6c9658ce6d2989c60d842522481c693",
+    "content_type": "application/pdf"
+  },
+  "eurostat_hsw_acc7_work_esms_an_1.pdf": {
+    "url": "https://ec.europa.eu/eurostat/cache/metadata/Annexes/hsw_acc7_work_esms_an_1.pdf",
+    "status": 200,
+    "final_url": "https://ec.europa.eu/eurostat/cache/metadata/Annexes/hsw_acc7_work_esms_an_1.pdf",
+    "bytes": 15551,
+    "sha256": "e83380c8c0724f835aaa71889a6fc5e4a4a532568a723ee17497880edf96ba7d",
+    "content_type": "application/pdf"
+  },
+  "nea2021_methodologie.pdf": {
+    "url": "https://monitorarbeid.tno.nl/wp-content/uploads/sites/16/2023/10/NEA-2021-Methodologie-Digitoegankelijk.pdf",
+    "status": 200,
+    "final_url": "https://monitorarbeid.tno.nl/wp-content/uploads/sites/16/2023/10/NEA-2021-Methodologie-Digitoegankelijk.pdf",
+    "bytes": 2156074,
+    "sha256": "c2071b4a90c62259793c4cb8dddd9111205ad3352e97a2badbfd236bf19775b8",
+    "content_type": "application/pdf"
+  },
+  "nea2025_onepage": {
+    "url": "https://www.cbs.nl/nl-nl/longread/rapportages/2026/nationale-enquete-arbeidsomstandigheden--nea---2025-onderzoeksbeschrijving?onepage=true",
+    "status": 200,
+    "final_url": "https://www.cbs.nl/nl-nl/longread/rapportages/2026/nationale-enquete-arbeidsomstandigheden--nea---2025-onderzoeksbeschrijving?onepage=true",
+    "bytes": 375046,
+    "sha256": "f746148ca26437b447e61d1bbfea6b8c4454e20074e93a21e45328e95862875e",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "nea2025_onderzoek_root": {
+    "url": "https://www.cbs.nl/nl-nl/longread/rapportages/2026/nationale-enquete-arbeidsomstandigheden--nea---2025-onderzoeksbeschrijving",
+    "status": 200,
+    "final_url": "https://www.cbs.nl/nl-nl/longread/rapportages/2026/nationale-enquete-arbeidsomstandigheden--nea---2025-onderzoeksbeschrijving",
+    "bytes": 52844,
+    "sha256": "540cbc9ba85d930cf85c40164bcc72adba01c5f2cc849e7c937db63dbb45c475",
+    "content_type": "text/html; charset=utf-8"
+  },
+  "cbs_arbeidsongevallen_news_search": {
+    "url": "https://www.cbs.nl/nl-nl/zoeken?q=arbeidsongevallen",
+    "status": 200,
+    "final_url": "https://www.cbs.nl/nl-nl/zoeken?q=arbeidsongevallen",
+    "bytes": 76420,
+    "sha256": "bbb1b39ca0e33d34dbdea0802694365eca0d16dac05a683ffa7b0c1edee3fb8c",
+    "content_type": "text/html; charset=utf-8"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-12-27",
+  "dpi": 600,
+  "figures": {
+    "Figure1": {
+      "source_csv": "Figure1_source.csv",
+      "n_rows": 12,
+      "caption_hint": "Employee work-accident proportion 2014-2025 with 95% CI and components.",
+      "png_sha256": "8adad71fc29c75185bcc0f52c1428ea35ca63df452c4403a994e90fcc13b434d",
+      "tif_sha256": "903506d13ce7081205fc6f22fe89860dac3379bb3429c9aaeaddfa3429f0f85d",
+      "source_csv_sha256": "88c7bcb289dced9b8826f96640ccaaa577790f2c098df0f29bf7a3eedbd0b674"
+    },
+    "Figure2": {
+      "source_csv": "Figure2_source.csv",
+      "n_rows": 11,
+      "caption_hint": "Count of accidents with 4+ days of absence 2014-2024 with 95% CI and share of total 2014-2025.",
+      "png_sha256": "443117ee4c2f479d215b83760bcf0cde0a06dc7bfab9f917acafad2160d72d3e",
+      "tif_sha256": "de98782f24c5855eb5ad80a766db4e6797b2ba572876de04736688235ca2ba30",
+      "source_csv_sha256": "a77bc456727f01bbbf3fcde6cbc02a1f803f5b27db8aaedf205d6a9bdcafd975"
+    },
+    "Figure3": {
+      "source_csv": "Figure3_source.csv",
+      "n_rows": 82,
+      "caption_hint": "Heat map of suppressed cells by table and year (8 CBS StatLine tables).",
+      "png_sha256": "3e46bd2cf74cac3136b750b57cd3fea77915cfd9a0c2760966840fb817ce860a",
+      "tif_sha256": "b95c8e830d95c30a5f3bd2838822509514a35da7a5c3a1b012d841de60416797",
+      "source_csv_sha256": "04ab04e12df40f0f9563236d744a1c34c1216c5d660d0836445dba4d5f984dbe"
+    }
+  }
+}

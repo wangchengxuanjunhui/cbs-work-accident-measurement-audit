@@ -1,0 +1,320 @@
+[
+ {
+  "Key": "T001380",
+  "Title": "Totaal",
+  "Description": "",
+  "CategoryGroupID": 1
+ },
+ {
+  "Key": "A044310",
+  "Title": "Oorzaak: ergens aan gesneden of gestoten",
+  "Description": "Betreft arbeidsongevallen waarbij letsel hoofdzakelijk is ontstaan door het ergens aan snijden of stoten.",
+  "CategoryGroupID": 2
+ },
+ {
+  "Key": "A044311",
+  "Title": "Oorzaak: door een voorwerp geraakt",
+  "Description": "Betreft arbeidsongevallen waarbij letsel hoofdzakelijk is ontstaan door het geraakt worden door een voorwerp.",
+  "CategoryGroupID": 2
+ },
+ {
+  "Key": "A044312",
+  "Title": "Oorzaak: een beknelling",
+  "Description": "Betreft arbeidsongevallen waarbij letsel hoofdzakelijk is ontstaan door een beknelling.",
+  "CategoryGroupID": 2
+ },
+ {
+  "Key": "A044313",
+  "Title": "Oorzaak: val van hoogte",
+  "Description": "Betreft arbeidsongevallen waarbij letsel hoofdzakelijk is ontstaan door een val van hoogte bijvoorbeeld van een trap, ladder of steiger.",
+  "CategoryGroupID": 2
+ },
+ {
+  "Key": "A044314",
+  "Title": "Oorzaak: uitglijden, struikelen of  val",
+  "Description": "Betreft arbeidsongevallen waarbij letsel hoofdzakelijk is ontstaan door uitglijden, struikelen of een andere val.",
+  "CategoryGroupID": 2
+ },
+ {
+  "Key": "A044315",
+  "Title": "Oorzaak: bedreigd, gebeten, geschopt",
+  "Description": "Betreft arbeidsongevallen waarbij letsel hoofdzakelijk is ontstaan door het bedreigd, gebeten of geschopt worden door mens of dier.",
+  "CategoryGroupID": 2
+ },
+ {
+  "Key": "A044316",
+  "Title": "Oorzaak: stroom, hitte, kou, lawaai...",
+  "Description": "Betreft arbeidsongevallen waarbij letsel hoofdzakelijk is ontstaan door contact met stroom, hitte, kou, gevaarlijke stoffen of lawaai.",
+  "CategoryGroupID": 2
+ },
+ {
+  "Key": "A044317",
+  "Title": "Oorzaak: fysieke overbelasting",
+  "Description": "Betreft arbeidsongevallen waarbij letsel hoofdzakelijk is ontstaan door fysieke overbelasting zoals bijv. zwaar tillen of een verkeerde beweging.",
+  "CategoryGroupID": 2
+ },
+ {
+  "Key": "A044318",
+  "Title": "Oorzaak: psychische overbelasting",
+  "Description": "Betreft arbeidsongevallen waarbij letsel hoofdzakelijk is ontstaan door psychische overbelasting zoals bijv. intimidatie of stress.",
+  "CategoryGroupID": 2
+ },
+ {
+  "Key": "A044319",
+  "Title": "Oorzaak: verkeersongeval op openbare weg",
+  "Description": "Betreft arbeidsongevallen waarbij letsel hoofdzakelijk is ontstaan door een verkeersongeval op de weg.",
+  "CategoryGroupID": 2
+ },
+ {
+  "Key": "A044320",
+  "Title": "Oorzaak: anders",
+  "Description": "Betreft arbeidsongevallen waarbij letsel hoofdzakelijk op een andere manier is ontstaan.",
+  "CategoryGroupID": 2
+ },
+ {
+  "Key": "A044321",
+  "Title": "Oorzaak: onbekend",
+  "Description": "Betreft arbeidsongevallen waarbij onbekend is hoe het letsel is ontstaan.",
+  "CategoryGroupID": 2
+ },
+ {
+  "Key": "A044323",
+  "Title": "Verwonding: hoofd",
+  "Description": "Betreft arbeidsongevallen met het meest ernstige letsel aan het hoofd, bijvoorbeeld aan de hersenen, het gezicht of de tanden.",
+  "CategoryGroupID": 3
+ },
+ {
+  "Key": "A044324",
+  "Title": "Verwonding: hals en nekwervels",
+  "Description": "Betreft arbeidsongevallen met het meest ernstige letsel aan de hals of nekwervels.",
+  "CategoryGroupID": 3
+ },
+ {
+  "Key": "A044325",
+  "Title": "Verwonding: rug en rugwervels",
+  "Description": "Betreft arbeidsongevallen met het meest ernstige letsel aan de rug of rugwervels",
+  "CategoryGroupID": 3
+ },
+ {
+  "Key": "A044326",
+  "Title": "Verwonding: romp en organen",
+  "Description": "Betreft arbeidsongevallen met het meest ernstige letsel aan de romp, bijvoorbeeld borstkast, ribben, schouderbladen, borststreek, bekken en buik en organen.",
+  "CategoryGroupID": 3
+ },
+ {
+  "Key": "A044327",
+  "Title": "Verwonding: bovenste ledematen",
+  "Description": "Betreft arbeidsongevallen met het meest ernstige letsel aan de bovenste ledematen, bijvoorbeeld schouder, arm of elleboog, hand, een of meerdere vingers of pols.",
+  "CategoryGroupID": 3
+ },
+ {
+  "Key": "A044328",
+  "Title": "Verwonding: onderste ledematen",
+  "Description": "Betreft arbeidsongevallen met het meest ernstige letsel aan de onderste ledematen, bijvoorbeeld heup, been, knie, enkel, voet of een of meerdere tenen.",
+  "CategoryGroupID": 3
+ },
+ {
+  "Key": "A044329",
+  "Title": "Verwonding: gehele lichaam, div. plekken",
+  "Description": "Betreft arbeidsongevallen met het meest ernstige letsel aan het gehele lichaam of op meerdere plaatsen van het lichaam.",
+  "CategoryGroupID": 3
+ },
+ {
+  "Key": "A044330",
+  "Title": "Verwonding: anders",
+  "Description": "Betreft arbeidsongevallen met het meest ernstige letsel aan andere delen van het lichaam.",
+  "CategoryGroupID": 3
+ },
+ {
+  "Key": "A044331",
+  "Title": "Verwonding: onbekend",
+  "Description": "Betreft arbeidsongevallen waarbij onbekend is welk lichaamsdeel het meest ernstige letsel heeft opgelopen.\r\nDit betreft onder andere arbeidsongevallen waarbij niet naar het verwonde lichaamsdeel is gevraagd, omdat er uitsluitend letsel van psychische aard was (vanaf 2022) of omdat het meest ernstige letsel van psychische aard was (tot en met 2021). \r\n",
+  "CategoryGroupID": 3
+ },
+ {
+  "Key": "A044333",
+  "Title": "Soort letsel: wonden en opp. Letsels",
+  "Description": "Betreft arbeidsongevallen met een wond of oppervlakkig letsel als meest ernstige gevolg.",
+  "CategoryGroupID": 4
+ },
+ {
+  "Key": "A044334",
+  "Title": "Soort letsel: botbreuken",
+  "Description": "Betreft arbeidsongevallen met botbreuk(en) als meest ernstige gevolg.",
+  "CategoryGroupID": 4
+ },
+ {
+  "Key": "A044335",
+  "Title": "Soort letsel: ontwrichting, verstuiking",
+  "Description": "Betreft arbeidsongevallen met ontwrichtingen, verstuikingen of verrekkingen als meest ernstige gevolg.",
+  "CategoryGroupID": 4
+ },
+ {
+  "Key": "A044336",
+  "Title": "Soort letsel: hersenschudding, inwendig",
+  "Description": "Betreft arbeidsongevallen met een hersenschudding of inwendige verwonding als meest ernstige gevolg.",
+  "CategoryGroupID": 4
+ },
+ {
+  "Key": "A044337",
+  "Title": "Soort letsel: ander lichamelijk letsel",
+  "Description": "Betreft arbeidsongevallen met een ander soort lichamelijk letsel of verwonding als meest ernstige gevolg. Bijvoorbeeld het verlies van ledematen, verbrandingen, brandwonden en bevriezing, vergiftigingen en infecties, verdrinking en verstikking, effecten van lawaai, trillingen en druk en effecten van extreme temperaturen, licht en straling.",
+  "CategoryGroupID": 4
+ },
+ {
+  "Key": "A044338",
+  "Title": "Soort letsel: psychische schade",
+  "Description": "Betreft arbeidsongevallen met psychische schade als meest ernstige gevolg.",
+  "CategoryGroupID": 4
+ },
+ {
+  "Key": "A044339",
+  "Title": "Soort letsel: onderscheid niet te maken",
+  "Description": "Betreft arbeidsongevallen met een ander soort letsel of verwonding of met meerdere even ernstige letsels als meest ernstige gevolg.",
+  "CategoryGroupID": 4
+ },
+ {
+  "Key": "A044340",
+  "Title": "Soort letsel: onbekend",
+  "Description": "Betreft arbeidsongevallen met onbekend letsel als meest ernstige gevolg.",
+  "CategoryGroupID": 4
+ },
+ {
+  "Key": "A044342",
+  "Title": "Hulp: ja, op het werk",
+  "Description": "Betreft arbeidsongevallen waarbij op het werk medische hulp is ontvangen.\r\n\r\nDe optelsom van alle categorieën kan afwijken van het totaal aantal arbeidsongevallen doordat meerdere categorieën van toepassing kunnen zijn.",
+  "CategoryGroupID": 5
+ },
+ {
+  "Key": "A044343",
+  "Title": "Hulp: ja, eerste hulp ziekenhuis",
+  "Description": "Betreft arbeidsongevallen waarbij op de (spoedeisende) eerste hulp van het ziekenhuis medische hulp is ontvangen.\r\n\r\nDe optelsom van alle categorieën kan afwijken van het totaal aantal arbeidsongevallen doordat meerdere categorieën van toepassing kunnen zijn.",
+  "CategoryGroupID": 5
+ },
+ {
+  "Key": "A044344",
+  "Title": "Hulp: ja, ziekenhuis , niet overnacht",
+  "Description": "Betreft arbeidsongevallen waarbij in het ziekenhuis of kliniek medische hulp is ontvangen maar waarbij het slachtoffer geen nacht hoefde te blijven.\r\n\r\nDe optelsom van alle categorieën kan afwijken van het totaal aantal arbeidsongevallen doordat meerdere categorieën van toepassing kunnen zijn.",
+  "CategoryGroupID": 5
+ },
+ {
+  "Key": "A044345",
+  "Title": "Hulp: ja, ziekenhuis, => 1 overnachting",
+  "Description": "Betreft arbeidsongevallen waarbij in het ziekenhuis of kliniek medische hulp is ontvangen en waarbij het slachtoffer minimaal 1 nacht moest blijven.\r\n\r\nDe optelsom van alle categorieën kan afwijken van het totaal aantal arbeidsongevallen doordat meerdere categorieën van toepassing kunnen zijn.",
+  "CategoryGroupID": 5
+ },
+ {
+  "Key": "A044346",
+  "Title": "Hulp: ja, ergens anders",
+  "Description": "Betreft arbeidsongevallen waarbij op een andere plek medische hulp is ontvangen.\r\n\r\nDe optelsom van alle categorieën kan afwijken van het totaal aantal arbeidsongevallen doordat meerdere categorieën van toepassing kunnen zijn.",
+  "CategoryGroupID": 5
+ },
+ {
+  "Key": "A044347",
+  "Title": "Hulp: nee, geen medische hulp gehad",
+  "Description": "Betreft arbeidsongevallen waarbij geen medische hulp is ontvangen.",
+  "CategoryGroupID": 5
+ },
+ {
+  "Key": "A052998",
+  "Title": "Hulp: op het werk",
+  "Description": "Betreft arbeidsongevallen waarbij op het werk medische hulp is ontvangen.",
+  "CategoryGroupID": 6
+ },
+ {
+  "Key": "A052999",
+  "Title": "Hulp: huisarts of praktijkondersteuner",
+  "Description": "Betreft arbeidsongevallen waarbij bij de huisarts of praktijkondersteuner medische hulp is ontvangen.",
+  "CategoryGroupID": 6
+ },
+ {
+  "Key": "A053000",
+  "Title": "Hulp: (spoedeisende) 1e hulp ziekenhuis",
+  "Description": "Betreft arbeidsongevallen waarbij op de (spoedeisende) eerstehulpafdeling van het ziekenhuis medische hulp is ontvangen.",
+  "CategoryGroupID": 6
+ },
+ {
+  "Key": "A053001",
+  "Title": "Hulp: zieken. of klin. niet overnacht",
+  "Description": "Betreft arbeidsongevallen waarbij in een ziekenhuis of andere kliniek medische hulp is ontvangen, maar waarbij het slachtoffer geen nacht hoefde te blijven.",
+  "CategoryGroupID": 6
+ },
+ {
+  "Key": "A053002",
+  "Title": "Hulp: zkh of kl., min. 1 overnachting",
+  "Description": "Betreft arbeidsongevallen waarbij in een ziekenhuis of andere kliniek medische hulp is ontvangen, maar waarbij het slachtoffer minstens 1 nacht moest blijven.",
+  "CategoryGroupID": 6
+ },
+ {
+  "Key": "A053003",
+  "Title": "Hulp: fysiotherapeut",
+  "Description": "Betreft arbeidsongevallen waarbij bij de fysiotherapeut medische hulp is ontvangen.",
+  "CategoryGroupID": 6
+ },
+ {
+  "Key": "A053004",
+  "Title": "Hulp: coach, psycholoog of ggz-hulpverl.",
+  "Description": "Betreft arbeidsongevallen waarbij bij een coach, psycholoog of ggz-hulpverlener hulp is ontvangen.",
+  "CategoryGroupID": 6
+ },
+ {
+  "Key": "A053005",
+  "Title": "Hulp: ergens anders",
+  "Description": "Betreft arbeidsongevallen op een andere plek medische hulp is ontvangen.",
+  "CategoryGroupID": 6
+ },
+ {
+  "Key": "A053006",
+  "Title": "Hulp: geen hulp gehad",
+  "Description": "Betreft arbeidsongevallen geen medische hulp is ontvangen.",
+  "CategoryGroupID": 6
+ },
+ {
+  "Key": "A044349",
+  "Title": "Verzuimduur: 4, 5 of 6 dagen",
+  "Description": "Betreft arbeidsongevallen waarbij het slachtoffer 4, 5 of 6 dagen heeft verzuimd.",
+  "CategoryGroupID": 7
+ },
+ {
+  "Key": "A044350",
+  "Title": "Verzuimduur: 1 tot 2 weken",
+  "Description": "Betreft arbeidsongevallen waarbij het slachtoffer 7 tot en met 13 dagen heeft verzuimd.",
+  "CategoryGroupID": 7
+ },
+ {
+  "Key": "A044351",
+  "Title": "Verzuimduur: 2 tot 3 weken",
+  "Description": "Betreft arbeidsongevallen waarbij het slachtoffer 14 tot en met 20 dagen heeft verzuimd.",
+  "CategoryGroupID": 7
+ },
+ {
+  "Key": "A044352",
+  "Title": "Verzuimduur: 3 weken tot 1 maand",
+  "Description": "Betreft arbeidsongevallen waarbij het slachtoffer 21 dagen tot 1 maand heeft verzuimd.",
+  "CategoryGroupID": 7
+ },
+ {
+  "Key": "A044353",
+  "Title": "Verzuimduur: 1 tot 3 maanden",
+  "Description": "Betreft arbeidsongevallen waarbij het slachtoffer 1 tot 3 maanden heeft verzuimd.",
+  "CategoryGroupID": 7
+ },
+ {
+  "Key": "A044354",
+  "Title": "Verzuimduur: 3 tot 6 maanden",
+  "Description": "Betreft arbeidsongevallen waarbij het slachtoffer 3 tot 6 maanden heeft verzuimd.",
+  "CategoryGroupID": 7
+ },
+ {
+  "Key": "A044355",
+  "Title": "Verzuimduur: 6 maanden of langer",
+  "Description": "Betreft arbeidsongevallen waarbij het slachtoffer 6 maanden of langer heeft verzuimd of blijvend arbeidsongeschikt is geworden.",
+  "CategoryGroupID": 7
+ },
+ {
+  "Key": "A044356",
+  "Title": "Verzuimduur: onbekend",
+  "Description": "Betreft arbeidsongevallen waarbij het onbekend is hoelang het slachtoffer heeft verzuimd.",
+  "CategoryGroupID": 7
+ }
+]

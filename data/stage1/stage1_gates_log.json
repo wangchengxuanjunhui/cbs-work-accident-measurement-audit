@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-27T23:09:51",
+  "documents": {
+    "目标刊与自引核对_AWEH.md": {
+      "bytes": 12001,
+      "sha256": "d72db7e93cbd2ab113cbcdbb45f987354e30df79073a6943f70cce80995ddcd8"
+    },
+    "创新性评估.md": {
+      "bytes": 13198,
+      "sha256": "baf8f2360b72ce62b521c9099f325b13a0ba883315b3a24ec55c2576b0129f75"
+    },
+    "2026-12-27-工作事故调查测量审计-阶段1正式查新与可行性简报.md": {
+      "bytes": 34600,
+      "sha256": "1133fea0a81fee6301191c48158729fe74cf9ec1a31f622d8157e713787dcdd6"
+    }
+  },
+  "writing_check": {
+    "目标刊与自引核对_AWEH.md": {
+      "rc": 0,
+      "dash": 0,
+      "semi": 0,
+      "ellipsis": 0,
+      "ai": "无",
+      "conclusion": "通过",
+      "raw_tail": [
+        "省略号: 0 (上限 5)",
+        "AI腔词: 无",
+        "结论: 通过"
+      ]
+    },
+    "创新性评估.md": {
+      "rc": 0,
+      "dash": 0,
+      "semi": 0,
+      "ellipsis": 0,
+      "ai": "无",
+      "conclusion": "通过",
+      "raw_tail": [
+        "省略号: 0 (上限 5)",
+        "AI腔词: 无",
+        "结论: 通过"
+      ]
+    },
+    "2026-12-27-工作事故调查测量审计-阶段1正式查新与可行性简报.md": {
+      "rc": 0,
+      "dash": 0,
+      "semi": 0,
+      "ellipsis": 0,
+      "ai": "无",
+      "conclusion": "通过",
+      "raw_tail": [
+        "省略号: 0 (上限 5)",
+        "AI腔词: 无",
+        "结论: 通过"
+      ]
+    }
+  },
+  "gate_text": {
+    "目标刊与自引核对_AWEH.md": {
+      "rc": 0,
+      "fail": 0,
+      "warn": 0,
+      "tail": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    "创新性评估.md": {
+      "rc": 0,
+      "fail": 0,
+      "warn": 0,
+      "tail": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    "2026-12-27-工作事故调查测量审计-阶段1正式查新与可行性简报.md": {
+      "rc": 0,
+      "fail": 0,
+      "warn": 0,
+      "tail": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    }
+  },
+  "writing_gate": {
+    "目标刊与自引核对_AWEH.md": {
+      "rc": 0,
+      "ai_rate": 54.2,
+      "band": "low",
+      "verdict": "PASS",
+      "blocking": 0,
+      "warnings": [
+        "# Writing Gate 报告",
+        "",
+        "- 文件: C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段1-B-工作事故调查测量审计\\目标刊与自引核对_AWEH.md",
+        "- 字数: 7958（段 23）",
+        "- AI 率: 54.2（low）",
+        "- 防御性命中: 0    AI 腔命中: 0",
+        "- 判定: **PASS** —— 无阻断项、无警告项",
+        ""
+      ]
+    },
+    "创新性评估.md": {
+      "rc": 0,
+      "ai_rate": 45.4,
+      "band": "low",
+      "verdict": "PASS",
+      "blocking": 0,
+      "warnings": [
+        "# Writing Gate 报告",
+        "",
+        "- 文件: C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段1-B-工作事故调查测量审计\\创新性评估.md",
+        "- 字数: 6324（段 22）",
+        "- AI 率: 45.4（low）",
+        "- 防御性命中: 0    AI 腔命中: 0",
+        "- 判定: **PASS** —— 无阻断项、无警告项",
+        ""
+      ]
+    },
+    "2026-12-27-工作事故调查测量审计-阶段1正式查新与可行性简报.md": {
+      "rc": 0,
+      "ai_rate": 42.0,
+      "band": "low",
+      "verdict": "PASS",
+      "blocking": 0,
+      "warnings": [
+        "# Writing Gate 报告",
+        "",
+        "- 文件: C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段1-B-工作事故调查测量审计\\2026-12-27-工作事故调查测量审计-阶段1正式查新与可行性简报.md",
+        "- 字数: 20220（段 71）",
+        "- AI 率: 42.0（low）",
+        "- 防御性命中: 0    AI 腔命中: 0",
+        "- 判定: **PASS** —— 无阻断项、无警告项",
+        ""
+      ]
+    }
+  },
+  "summary": {
+    "writing_check_pass": true,
+    "gate_text_pass": true,
+    "writing_gate_pass": true
+  }
+}

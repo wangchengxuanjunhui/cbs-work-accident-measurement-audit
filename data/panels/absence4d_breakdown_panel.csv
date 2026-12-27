@@ -1,0 +1,584 @@
+group_id,group_title,key,title,year,value,lo,hi,missing
+1,Totaal,T001380,Totaal,2014,88.0,80.0,96.0,False
+1,Totaal,T001380,Totaal,2015,73.0,66.0,80.0,False
+1,Totaal,T001380,Totaal,2016,81.0,74.0,89.0,False
+1,Totaal,T001380,Totaal,2017,93.0,86.0,102.0,False
+1,Totaal,T001380,Totaal,2018,91.0,85.0,98.0,False
+1,Totaal,T001380,Totaal,2019,93.0,86.0,100.0,False
+1,Totaal,T001380,Totaal,2020,77.0,71.0,83.0,False
+1,Totaal,T001380,Totaal,2021,82.0,76.0,90.0,False
+1,Totaal,T001380,Totaal,2022,85.0,78.0,92.0,False
+1,Totaal,T001380,Totaal,2023,85.0,78.0,92.0,False
+1,Totaal,T001380,Totaal,2024,85.0,79.0,92.0,False
+2,Arbeidsongeval: oorzaak letsel,A044310,Oorzaak: ergens aan gesneden of gestoten,2014,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044310,Oorzaak: ergens aan gesneden of gestoten,2015,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044310,Oorzaak: ergens aan gesneden of gestoten,2016,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044310,Oorzaak: ergens aan gesneden of gestoten,2017,8.0,6.0,10.0,False
+2,Arbeidsongeval: oorzaak letsel,A044310,Oorzaak: ergens aan gesneden of gestoten,2018,7.0,6.0,9.0,False
+2,Arbeidsongeval: oorzaak letsel,A044310,Oorzaak: ergens aan gesneden of gestoten,2019,6.0,5.0,8.0,False
+2,Arbeidsongeval: oorzaak letsel,A044310,Oorzaak: ergens aan gesneden of gestoten,2020,6.0,4.0,8.0,False
+2,Arbeidsongeval: oorzaak letsel,A044310,Oorzaak: ergens aan gesneden of gestoten,2021,5.0,4.0,7.0,False
+2,Arbeidsongeval: oorzaak letsel,A044310,Oorzaak: ergens aan gesneden of gestoten,2022,5.0,4.0,7.0,False
+2,Arbeidsongeval: oorzaak letsel,A044310,Oorzaak: ergens aan gesneden of gestoten,2023,7.0,5.0,9.0,False
+2,Arbeidsongeval: oorzaak letsel,A044310,Oorzaak: ergens aan gesneden of gestoten,2024,6.0,4.0,8.0,False
+2,Arbeidsongeval: oorzaak letsel,A044311,Oorzaak: door een voorwerp geraakt,2014,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044311,Oorzaak: door een voorwerp geraakt,2015,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044311,Oorzaak: door een voorwerp geraakt,2016,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044311,Oorzaak: door een voorwerp geraakt,2017,7.0,5.0,9.0,False
+2,Arbeidsongeval: oorzaak letsel,A044311,Oorzaak: door een voorwerp geraakt,2018,7.0,6.0,10.0,False
+2,Arbeidsongeval: oorzaak letsel,A044311,Oorzaak: door een voorwerp geraakt,2019,7.0,5.0,9.0,False
+2,Arbeidsongeval: oorzaak letsel,A044311,Oorzaak: door een voorwerp geraakt,2020,5.0,4.0,7.0,False
+2,Arbeidsongeval: oorzaak letsel,A044311,Oorzaak: door een voorwerp geraakt,2021,3.0,2.0,5.0,False
+2,Arbeidsongeval: oorzaak letsel,A044311,Oorzaak: door een voorwerp geraakt,2022,5.0,4.0,7.0,False
+2,Arbeidsongeval: oorzaak letsel,A044311,Oorzaak: door een voorwerp geraakt,2023,4.0,3.0,6.0,False
+2,Arbeidsongeval: oorzaak letsel,A044311,Oorzaak: door een voorwerp geraakt,2024,6.0,5.0,8.0,False
+2,Arbeidsongeval: oorzaak letsel,A044312,Oorzaak: een beknelling,2014,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044312,Oorzaak: een beknelling,2015,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044312,Oorzaak: een beknelling,2016,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044312,Oorzaak: een beknelling,2017,4.0,3.0,7.0,False
+2,Arbeidsongeval: oorzaak letsel,A044312,Oorzaak: een beknelling,2018,6.0,4.0,8.0,False
+2,Arbeidsongeval: oorzaak letsel,A044312,Oorzaak: een beknelling,2019,5.0,4.0,7.0,False
+2,Arbeidsongeval: oorzaak letsel,A044312,Oorzaak: een beknelling,2020,6.0,4.0,8.0,False
+2,Arbeidsongeval: oorzaak letsel,A044312,Oorzaak: een beknelling,2021,4.0,2.0,5.0,False
+2,Arbeidsongeval: oorzaak letsel,A044312,Oorzaak: een beknelling,2022,5.0,4.0,7.0,False
+2,Arbeidsongeval: oorzaak letsel,A044312,Oorzaak: een beknelling,2023,5.0,3.0,6.0,False
+2,Arbeidsongeval: oorzaak letsel,A044312,Oorzaak: een beknelling,2024,4.0,3.0,6.0,False
+2,Arbeidsongeval: oorzaak letsel,A044313,Oorzaak: val van hoogte,2014,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044313,Oorzaak: val van hoogte,2015,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044313,Oorzaak: val van hoogte,2016,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044313,Oorzaak: val van hoogte,2017,5.0,3.0,7.0,False
+2,Arbeidsongeval: oorzaak letsel,A044313,Oorzaak: val van hoogte,2018,3.0,2.0,5.0,False
+2,Arbeidsongeval: oorzaak letsel,A044313,Oorzaak: val van hoogte,2019,4.0,3.0,6.0,False
+2,Arbeidsongeval: oorzaak letsel,A044313,Oorzaak: val van hoogte,2020,5.0,4.0,7.0,False
+2,Arbeidsongeval: oorzaak letsel,A044313,Oorzaak: val van hoogte,2021,5.0,4.0,7.0,False
+2,Arbeidsongeval: oorzaak letsel,A044313,Oorzaak: val van hoogte,2022,2.0,1.0,4.0,False
+2,Arbeidsongeval: oorzaak letsel,A044313,Oorzaak: val van hoogte,2023,5.0,4.0,7.0,False
+2,Arbeidsongeval: oorzaak letsel,A044313,Oorzaak: val van hoogte,2024,5.0,4.0,7.0,False
+2,Arbeidsongeval: oorzaak letsel,A044314,"Oorzaak: uitglijden, struikelen of  val",2014,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044314,"Oorzaak: uitglijden, struikelen of  val",2015,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044314,"Oorzaak: uitglijden, struikelen of  val",2016,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044314,"Oorzaak: uitglijden, struikelen of  val",2017,12.0,10.0,15.0,False
+2,Arbeidsongeval: oorzaak letsel,A044314,"Oorzaak: uitglijden, struikelen of  val",2018,14.0,11.0,16.0,False
+2,Arbeidsongeval: oorzaak letsel,A044314,"Oorzaak: uitglijden, struikelen of  val",2019,13.0,11.0,16.0,False
+2,Arbeidsongeval: oorzaak letsel,A044314,"Oorzaak: uitglijden, struikelen of  val",2020,12.0,10.0,15.0,False
+2,Arbeidsongeval: oorzaak letsel,A044314,"Oorzaak: uitglijden, struikelen of  val",2021,13.0,10.0,16.0,False
+2,Arbeidsongeval: oorzaak letsel,A044314,"Oorzaak: uitglijden, struikelen of  val",2022,13.0,11.0,16.0,False
+2,Arbeidsongeval: oorzaak letsel,A044314,"Oorzaak: uitglijden, struikelen of  val",2023,10.0,8.0,13.0,False
+2,Arbeidsongeval: oorzaak letsel,A044314,"Oorzaak: uitglijden, struikelen of  val",2024,12.0,10.0,15.0,False
+2,Arbeidsongeval: oorzaak letsel,A044315,"Oorzaak: bedreigd, gebeten, geschopt",2014,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044315,"Oorzaak: bedreigd, gebeten, geschopt",2015,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044315,"Oorzaak: bedreigd, gebeten, geschopt",2016,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044315,"Oorzaak: bedreigd, gebeten, geschopt",2017,3.0,2.0,4.0,False
+2,Arbeidsongeval: oorzaak letsel,A044315,"Oorzaak: bedreigd, gebeten, geschopt",2018,3.0,2.0,5.0,False
+2,Arbeidsongeval: oorzaak letsel,A044315,"Oorzaak: bedreigd, gebeten, geschopt",2019,3.0,2.0,4.0,False
+2,Arbeidsongeval: oorzaak letsel,A044315,"Oorzaak: bedreigd, gebeten, geschopt",2020,3.0,2.0,5.0,False
+2,Arbeidsongeval: oorzaak letsel,A044315,"Oorzaak: bedreigd, gebeten, geschopt",2021,4.0,3.0,6.0,False
+2,Arbeidsongeval: oorzaak letsel,A044315,"Oorzaak: bedreigd, gebeten, geschopt",2022,3.0,2.0,4.0,False
+2,Arbeidsongeval: oorzaak letsel,A044315,"Oorzaak: bedreigd, gebeten, geschopt",2023,4.0,2.0,5.0,False
+2,Arbeidsongeval: oorzaak letsel,A044315,"Oorzaak: bedreigd, gebeten, geschopt",2024,3.0,2.0,4.0,False
+2,Arbeidsongeval: oorzaak letsel,A044316,"Oorzaak: stroom, hitte, kou, lawaai...",2014,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044316,"Oorzaak: stroom, hitte, kou, lawaai...",2015,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044316,"Oorzaak: stroom, hitte, kou, lawaai...",2016,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044316,"Oorzaak: stroom, hitte, kou, lawaai...",2017,0.0,0.0,2.0,False
+2,Arbeidsongeval: oorzaak letsel,A044316,"Oorzaak: stroom, hitte, kou, lawaai...",2018,1.0,1.0,2.0,False
+2,Arbeidsongeval: oorzaak letsel,A044316,"Oorzaak: stroom, hitte, kou, lawaai...",2019,3.0,2.0,4.0,False
+2,Arbeidsongeval: oorzaak letsel,A044316,"Oorzaak: stroom, hitte, kou, lawaai...",2020,0.0,0.0,1.0,False
+2,Arbeidsongeval: oorzaak letsel,A044316,"Oorzaak: stroom, hitte, kou, lawaai...",2021,1.0,1.0,3.0,False
+2,Arbeidsongeval: oorzaak letsel,A044316,"Oorzaak: stroom, hitte, kou, lawaai...",2022,1.0,1.0,3.0,False
+2,Arbeidsongeval: oorzaak letsel,A044316,"Oorzaak: stroom, hitte, kou, lawaai...",2023,1.0,1.0,3.0,False
+2,Arbeidsongeval: oorzaak letsel,A044316,"Oorzaak: stroom, hitte, kou, lawaai...",2024,1.0,0.0,2.0,False
+2,Arbeidsongeval: oorzaak letsel,A044317,Oorzaak: fysieke overbelasting,2014,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044317,Oorzaak: fysieke overbelasting,2015,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044317,Oorzaak: fysieke overbelasting,2016,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044317,Oorzaak: fysieke overbelasting,2017,15.0,12.0,18.0,False
+2,Arbeidsongeval: oorzaak letsel,A044317,Oorzaak: fysieke overbelasting,2018,13.0,11.0,16.0,False
+2,Arbeidsongeval: oorzaak letsel,A044317,Oorzaak: fysieke overbelasting,2019,11.0,9.0,14.0,False
+2,Arbeidsongeval: oorzaak letsel,A044317,Oorzaak: fysieke overbelasting,2020,11.0,9.0,14.0,False
+2,Arbeidsongeval: oorzaak letsel,A044317,Oorzaak: fysieke overbelasting,2021,13.0,10.0,16.0,False
+2,Arbeidsongeval: oorzaak letsel,A044317,Oorzaak: fysieke overbelasting,2022,13.0,11.0,16.0,False
+2,Arbeidsongeval: oorzaak letsel,A044317,Oorzaak: fysieke overbelasting,2023,10.0,8.0,12.0,False
+2,Arbeidsongeval: oorzaak letsel,A044317,Oorzaak: fysieke overbelasting,2024,12.0,10.0,15.0,False
+2,Arbeidsongeval: oorzaak letsel,A044318,Oorzaak: psychische overbelasting,2014,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044318,Oorzaak: psychische overbelasting,2015,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044318,Oorzaak: psychische overbelasting,2016,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044318,Oorzaak: psychische overbelasting,2017,24.0,20.0,29.0,False
+2,Arbeidsongeval: oorzaak letsel,A044318,Oorzaak: psychische overbelasting,2018,22.0,19.0,25.0,False
+2,Arbeidsongeval: oorzaak letsel,A044318,Oorzaak: psychische overbelasting,2019,23.0,20.0,27.0,False
+2,Arbeidsongeval: oorzaak letsel,A044318,Oorzaak: psychische overbelasting,2020,13.0,11.0,16.0,False
+2,Arbeidsongeval: oorzaak letsel,A044318,Oorzaak: psychische overbelasting,2021,18.0,15.0,22.0,False
+2,Arbeidsongeval: oorzaak letsel,A044318,Oorzaak: psychische overbelasting,2022,22.0,19.0,25.0,False
+2,Arbeidsongeval: oorzaak letsel,A044318,Oorzaak: psychische overbelasting,2023,20.0,17.0,23.0,False
+2,Arbeidsongeval: oorzaak letsel,A044318,Oorzaak: psychische overbelasting,2024,22.0,19.0,26.0,False
+2,Arbeidsongeval: oorzaak letsel,A044319,Oorzaak: verkeersongeval op openbare weg,2014,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044319,Oorzaak: verkeersongeval op openbare weg,2015,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044319,Oorzaak: verkeersongeval op openbare weg,2016,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044319,Oorzaak: verkeersongeval op openbare weg,2017,3.0,2.0,5.0,False
+2,Arbeidsongeval: oorzaak letsel,A044319,Oorzaak: verkeersongeval op openbare weg,2018,3.0,2.0,4.0,False
+2,Arbeidsongeval: oorzaak letsel,A044319,Oorzaak: verkeersongeval op openbare weg,2019,3.0,2.0,5.0,False
+2,Arbeidsongeval: oorzaak letsel,A044319,Oorzaak: verkeersongeval op openbare weg,2020,4.0,2.0,5.0,False
+2,Arbeidsongeval: oorzaak letsel,A044319,Oorzaak: verkeersongeval op openbare weg,2021,4.0,2.0,6.0,False
+2,Arbeidsongeval: oorzaak letsel,A044319,Oorzaak: verkeersongeval op openbare weg,2022,3.0,2.0,5.0,False
+2,Arbeidsongeval: oorzaak letsel,A044319,Oorzaak: verkeersongeval op openbare weg,2023,5.0,3.0,7.0,False
+2,Arbeidsongeval: oorzaak letsel,A044319,Oorzaak: verkeersongeval op openbare weg,2024,4.0,2.0,5.0,False
+2,Arbeidsongeval: oorzaak letsel,A044320,Oorzaak: anders,2014,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044320,Oorzaak: anders,2015,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044320,Oorzaak: anders,2016,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044320,Oorzaak: anders,2017,9.0,7.0,12.0,False
+2,Arbeidsongeval: oorzaak letsel,A044320,Oorzaak: anders,2018,9.0,7.0,12.0,False
+2,Arbeidsongeval: oorzaak letsel,A044320,Oorzaak: anders,2019,12.0,10.0,15.0,False
+2,Arbeidsongeval: oorzaak letsel,A044320,Oorzaak: anders,2020,10.0,8.0,13.0,False
+2,Arbeidsongeval: oorzaak letsel,A044320,Oorzaak: anders,2021,11.0,9.0,14.0,False
+2,Arbeidsongeval: oorzaak letsel,A044320,Oorzaak: anders,2022,9.0,7.0,12.0,False
+2,Arbeidsongeval: oorzaak letsel,A044320,Oorzaak: anders,2023,11.0,9.0,14.0,False
+2,Arbeidsongeval: oorzaak letsel,A044320,Oorzaak: anders,2024,9.0,7.0,11.0,False
+2,Arbeidsongeval: oorzaak letsel,A044321,Oorzaak: onbekend,2014,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044321,Oorzaak: onbekend,2015,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044321,Oorzaak: onbekend,2016,,,,True
+2,Arbeidsongeval: oorzaak letsel,A044321,Oorzaak: onbekend,2017,3.0,2.0,5.0,False
+2,Arbeidsongeval: oorzaak letsel,A044321,Oorzaak: onbekend,2018,3.0,2.0,5.0,False
+2,Arbeidsongeval: oorzaak letsel,A044321,Oorzaak: onbekend,2019,2.0,1.0,3.0,False
+2,Arbeidsongeval: oorzaak letsel,A044321,Oorzaak: onbekend,2020,1.0,1.0,2.0,False
+2,Arbeidsongeval: oorzaak letsel,A044321,Oorzaak: onbekend,2021,2.0,1.0,4.0,False
+2,Arbeidsongeval: oorzaak letsel,A044321,Oorzaak: onbekend,2022,2.0,1.0,3.0,False
+2,Arbeidsongeval: oorzaak letsel,A044321,Oorzaak: onbekend,2023,3.0,2.0,5.0,False
+2,Arbeidsongeval: oorzaak letsel,A044321,Oorzaak: onbekend,2024,1.0,1.0,2.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044323,Verwonding: hoofd,2014,6.0,4.0,8.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044323,Verwonding: hoofd,2015,7.0,5.0,9.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044323,Verwonding: hoofd,2016,5.0,3.0,7.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044323,Verwonding: hoofd,2017,4.0,2.0,6.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044323,Verwonding: hoofd,2018,5.0,3.0,6.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044323,Verwonding: hoofd,2019,5.0,4.0,7.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044323,Verwonding: hoofd,2020,4.0,3.0,6.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044323,Verwonding: hoofd,2021,5.0,4.0,8.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044323,Verwonding: hoofd,2022,5.0,4.0,7.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044323,Verwonding: hoofd,2023,6.0,5.0,8.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044323,Verwonding: hoofd,2024,8.0,6.0,10.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044324,Verwonding: hals en nekwervels,2014,2.0,1.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044324,Verwonding: hals en nekwervels,2015,1.0,0.0,2.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044324,Verwonding: hals en nekwervels,2016,2.0,1.0,3.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044324,Verwonding: hals en nekwervels,2017,3.0,2.0,5.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044324,Verwonding: hals en nekwervels,2018,1.0,0.0,1.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044324,Verwonding: hals en nekwervels,2019,1.0,1.0,2.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044324,Verwonding: hals en nekwervels,2020,1.0,1.0,2.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044324,Verwonding: hals en nekwervels,2021,2.0,1.0,3.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044324,Verwonding: hals en nekwervels,2022,1.0,0.0,1.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044324,Verwonding: hals en nekwervels,2023,1.0,1.0,2.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044324,Verwonding: hals en nekwervels,2024,1.0,1.0,2.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044325,Verwonding: rug en rugwervels,2014,12.0,9.0,15.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044325,Verwonding: rug en rugwervels,2015,10.0,8.0,13.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044325,Verwonding: rug en rugwervels,2016,8.0,6.0,11.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044325,Verwonding: rug en rugwervels,2017,9.0,7.0,12.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044325,Verwonding: rug en rugwervels,2018,9.0,7.0,11.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044325,Verwonding: rug en rugwervels,2019,8.0,6.0,10.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044325,Verwonding: rug en rugwervels,2020,8.0,6.0,10.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044325,Verwonding: rug en rugwervels,2021,9.0,7.0,12.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044325,Verwonding: rug en rugwervels,2022,7.0,5.0,9.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044325,Verwonding: rug en rugwervels,2023,8.0,6.0,11.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044325,Verwonding: rug en rugwervels,2024,8.0,6.0,10.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044326,Verwonding: romp en organen,2014,2.0,1.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044326,Verwonding: romp en organen,2015,2.0,1.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044326,Verwonding: romp en organen,2016,4.0,2.0,6.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044326,Verwonding: romp en organen,2017,3.0,2.0,5.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044326,Verwonding: romp en organen,2018,3.0,2.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044326,Verwonding: romp en organen,2019,3.0,2.0,5.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044326,Verwonding: romp en organen,2020,3.0,2.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044326,Verwonding: romp en organen,2021,3.0,2.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044326,Verwonding: romp en organen,2022,5.0,3.0,7.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044326,Verwonding: romp en organen,2023,2.0,1.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044326,Verwonding: romp en organen,2024,3.0,2.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044327,Verwonding: bovenste ledematen,2014,22.0,18.0,26.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044327,Verwonding: bovenste ledematen,2015,16.0,13.0,20.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044327,Verwonding: bovenste ledematen,2016,23.0,19.0,27.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044327,Verwonding: bovenste ledematen,2017,24.0,20.0,29.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044327,Verwonding: bovenste ledematen,2018,24.0,21.0,28.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044327,Verwonding: bovenste ledematen,2019,23.0,20.0,27.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044327,Verwonding: bovenste ledematen,2020,20.0,17.0,24.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044327,Verwonding: bovenste ledematen,2021,20.0,17.0,24.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044327,Verwonding: bovenste ledematen,2022,16.0,14.0,19.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044327,Verwonding: bovenste ledematen,2023,22.0,19.0,26.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044327,Verwonding: bovenste ledematen,2024,19.0,17.0,23.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044328,Verwonding: onderste ledematen,2014,18.0,14.0,22.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044328,Verwonding: onderste ledematen,2015,19.0,16.0,23.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044328,Verwonding: onderste ledematen,2016,17.0,14.0,21.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044328,Verwonding: onderste ledematen,2017,16.0,13.0,20.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044328,Verwonding: onderste ledematen,2018,18.0,15.0,21.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044328,Verwonding: onderste ledematen,2019,19.0,16.0,23.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044328,Verwonding: onderste ledematen,2020,17.0,15.0,21.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044328,Verwonding: onderste ledematen,2021,17.0,14.0,20.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044328,Verwonding: onderste ledematen,2022,23.0,20.0,27.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044328,Verwonding: onderste ledematen,2023,15.0,12.0,18.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044328,Verwonding: onderste ledematen,2024,17.0,14.0,20.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044329,"Verwonding: gehele lichaam, div. plekken",2014,2.0,1.0,3.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044329,"Verwonding: gehele lichaam, div. plekken",2015,1.0,0.0,2.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044329,"Verwonding: gehele lichaam, div. plekken",2016,3.0,2.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044329,"Verwonding: gehele lichaam, div. plekken",2017,3.0,2.0,5.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044329,"Verwonding: gehele lichaam, div. plekken",2018,2.0,2.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044329,"Verwonding: gehele lichaam, div. plekken",2019,3.0,2.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044329,"Verwonding: gehele lichaam, div. plekken",2020,2.0,1.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044329,"Verwonding: gehele lichaam, div. plekken",2021,3.0,2.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044329,"Verwonding: gehele lichaam, div. plekken",2022,2.0,1.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044329,"Verwonding: gehele lichaam, div. plekken",2023,3.0,2.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044329,"Verwonding: gehele lichaam, div. plekken",2024,3.0,2.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044330,Verwonding: anders,2014,3.0,2.0,5.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044330,Verwonding: anders,2015,2.0,1.0,4.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044330,Verwonding: anders,2016,4.0,3.0,6.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044330,Verwonding: anders,2017,6.0,4.0,8.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044330,Verwonding: anders,2018,4.0,3.0,6.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044330,Verwonding: anders,2019,5.0,4.0,7.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044330,Verwonding: anders,2020,4.0,3.0,6.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044330,Verwonding: anders,2021,4.0,3.0,6.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044330,Verwonding: anders,2022,4.0,3.0,6.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044330,Verwonding: anders,2023,4.0,3.0,6.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044330,Verwonding: anders,2024,3.0,2.0,5.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044331,Verwonding: onbekend,2014,23.0,19.0,27.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044331,Verwonding: onbekend,2015,14.0,12.0,18.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044331,Verwonding: onbekend,2016,16.0,13.0,20.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044331,Verwonding: onbekend,2017,26.0,22.0,30.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044331,Verwonding: onbekend,2018,26.0,23.0,30.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044331,Verwonding: onbekend,2019,25.0,21.0,29.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044331,Verwonding: onbekend,2020,17.0,14.0,20.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044331,Verwonding: onbekend,2021,20.0,16.0,23.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044331,Verwonding: onbekend,2022,21.0,18.0,25.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044331,Verwonding: onbekend,2023,23.0,20.0,27.0,False
+3,Arbeidsongeval: verwond deel lichaam,A044331,Verwonding: onbekend,2024,23.0,20.0,26.0,False
+4,Arbeidsongeval: soort letsel,A044333,Soort letsel: wonden en opp. Letsels,2014,10.0,7.0,13.0,False
+4,Arbeidsongeval: soort letsel,A044333,Soort letsel: wonden en opp. Letsels,2015,7.0,5.0,10.0,False
+4,Arbeidsongeval: soort letsel,A044333,Soort letsel: wonden en opp. Letsels,2016,10.0,8.0,13.0,False
+4,Arbeidsongeval: soort letsel,A044333,Soort letsel: wonden en opp. Letsels,2017,11.0,8.0,14.0,False
+4,Arbeidsongeval: soort letsel,A044333,Soort letsel: wonden en opp. Letsels,2018,11.0,9.0,13.0,False
+4,Arbeidsongeval: soort letsel,A044333,Soort letsel: wonden en opp. Letsels,2019,9.0,7.0,11.0,False
+4,Arbeidsongeval: soort letsel,A044333,Soort letsel: wonden en opp. Letsels,2020,9.0,7.0,12.0,False
+4,Arbeidsongeval: soort letsel,A044333,Soort letsel: wonden en opp. Letsels,2021,8.0,6.0,10.0,False
+4,Arbeidsongeval: soort letsel,A044333,Soort letsel: wonden en opp. Letsels,2022,7.0,5.0,9.0,False
+4,Arbeidsongeval: soort letsel,A044333,Soort letsel: wonden en opp. Letsels,2023,9.0,7.0,11.0,False
+4,Arbeidsongeval: soort letsel,A044333,Soort letsel: wonden en opp. Letsels,2024,8.0,7.0,11.0,False
+4,Arbeidsongeval: soort letsel,A044334,Soort letsel: botbreuken,2014,9.0,6.0,12.0,False
+4,Arbeidsongeval: soort letsel,A044334,Soort letsel: botbreuken,2015,10.0,8.0,13.0,False
+4,Arbeidsongeval: soort letsel,A044334,Soort letsel: botbreuken,2016,7.0,5.0,10.0,False
+4,Arbeidsongeval: soort letsel,A044334,Soort letsel: botbreuken,2017,8.0,6.0,11.0,False
+4,Arbeidsongeval: soort letsel,A044334,Soort letsel: botbreuken,2018,10.0,8.0,12.0,False
+4,Arbeidsongeval: soort letsel,A044334,Soort letsel: botbreuken,2019,8.0,7.0,11.0,False
+4,Arbeidsongeval: soort letsel,A044334,Soort letsel: botbreuken,2020,9.0,7.0,11.0,False
+4,Arbeidsongeval: soort letsel,A044334,Soort letsel: botbreuken,2021,11.0,9.0,14.0,False
+4,Arbeidsongeval: soort letsel,A044334,Soort letsel: botbreuken,2022,7.0,5.0,9.0,False
+4,Arbeidsongeval: soort letsel,A044334,Soort letsel: botbreuken,2023,9.0,7.0,12.0,False
+4,Arbeidsongeval: soort letsel,A044334,Soort letsel: botbreuken,2024,8.0,7.0,11.0,False
+4,Arbeidsongeval: soort letsel,A044335,"Soort letsel: ontwrichting, verstuiking",2014,24.0,20.0,29.0,False
+4,Arbeidsongeval: soort letsel,A044335,"Soort letsel: ontwrichting, verstuiking",2015,22.0,18.0,26.0,False
+4,Arbeidsongeval: soort letsel,A044335,"Soort letsel: ontwrichting, verstuiking",2016,23.0,20.0,28.0,False
+4,Arbeidsongeval: soort letsel,A044335,"Soort letsel: ontwrichting, verstuiking",2017,26.0,22.0,30.0,False
+4,Arbeidsongeval: soort letsel,A044335,"Soort letsel: ontwrichting, verstuiking",2018,26.0,23.0,30.0,False
+4,Arbeidsongeval: soort letsel,A044335,"Soort letsel: ontwrichting, verstuiking",2019,31.0,28.0,36.0,False
+4,Arbeidsongeval: soort letsel,A044335,"Soort letsel: ontwrichting, verstuiking",2020,25.0,22.0,29.0,False
+4,Arbeidsongeval: soort letsel,A044335,"Soort letsel: ontwrichting, verstuiking",2021,26.0,23.0,31.0,False
+4,Arbeidsongeval: soort letsel,A044335,"Soort letsel: ontwrichting, verstuiking",2022,30.0,26.0,34.0,False
+4,Arbeidsongeval: soort letsel,A044335,"Soort letsel: ontwrichting, verstuiking",2023,23.0,20.0,27.0,False
+4,Arbeidsongeval: soort letsel,A044335,"Soort letsel: ontwrichting, verstuiking",2024,25.0,21.0,29.0,False
+4,Arbeidsongeval: soort letsel,A044336,"Soort letsel: hersenschudding, inwendig",2014,4.0,3.0,6.0,False
+4,Arbeidsongeval: soort letsel,A044336,"Soort letsel: hersenschudding, inwendig",2015,3.0,2.0,5.0,False
+4,Arbeidsongeval: soort letsel,A044336,"Soort letsel: hersenschudding, inwendig",2016,4.0,2.0,6.0,False
+4,Arbeidsongeval: soort letsel,A044336,"Soort letsel: hersenschudding, inwendig",2017,3.0,2.0,5.0,False
+4,Arbeidsongeval: soort letsel,A044336,"Soort letsel: hersenschudding, inwendig",2018,3.0,2.0,4.0,False
+4,Arbeidsongeval: soort letsel,A044336,"Soort letsel: hersenschudding, inwendig",2019,4.0,3.0,5.0,False
+4,Arbeidsongeval: soort letsel,A044336,"Soort letsel: hersenschudding, inwendig",2020,3.0,2.0,4.0,False
+4,Arbeidsongeval: soort letsel,A044336,"Soort letsel: hersenschudding, inwendig",2021,3.0,2.0,4.0,False
+4,Arbeidsongeval: soort letsel,A044336,"Soort letsel: hersenschudding, inwendig",2022,3.0,2.0,5.0,False
+4,Arbeidsongeval: soort letsel,A044336,"Soort letsel: hersenschudding, inwendig",2023,3.0,2.0,5.0,False
+4,Arbeidsongeval: soort letsel,A044336,"Soort letsel: hersenschudding, inwendig",2024,4.0,2.0,5.0,False
+4,Arbeidsongeval: soort letsel,A044337,Soort letsel: ander lichamelijk letsel,2014,4.0,3.0,7.0,False
+4,Arbeidsongeval: soort letsel,A044337,Soort letsel: ander lichamelijk letsel,2015,4.0,3.0,6.0,False
+4,Arbeidsongeval: soort letsel,A044337,Soort letsel: ander lichamelijk letsel,2016,4.0,3.0,6.0,False
+4,Arbeidsongeval: soort letsel,A044337,Soort letsel: ander lichamelijk letsel,2017,5.0,3.0,7.0,False
+4,Arbeidsongeval: soort letsel,A044337,Soort letsel: ander lichamelijk letsel,2018,5.0,4.0,7.0,False
+4,Arbeidsongeval: soort letsel,A044337,Soort letsel: ander lichamelijk letsel,2019,5.0,4.0,7.0,False
+4,Arbeidsongeval: soort letsel,A044337,Soort letsel: ander lichamelijk letsel,2020,3.0,2.0,5.0,False
+4,Arbeidsongeval: soort letsel,A044337,Soort letsel: ander lichamelijk letsel,2021,3.0,2.0,4.0,False
+4,Arbeidsongeval: soort letsel,A044337,Soort letsel: ander lichamelijk letsel,2022,3.0,2.0,4.0,False
+4,Arbeidsongeval: soort letsel,A044337,Soort letsel: ander lichamelijk letsel,2023,4.0,3.0,5.0,False
+4,Arbeidsongeval: soort letsel,A044337,Soort letsel: ander lichamelijk letsel,2024,3.0,2.0,4.0,False
+4,Arbeidsongeval: soort letsel,A044338,Soort letsel: psychische schade,2014,21.0,18.0,25.0,False
+4,Arbeidsongeval: soort letsel,A044338,Soort letsel: psychische schade,2015,14.0,12.0,18.0,False
+4,Arbeidsongeval: soort letsel,A044338,Soort letsel: psychische schade,2016,18.0,15.0,22.0,False
+4,Arbeidsongeval: soort letsel,A044338,Soort letsel: psychische schade,2017,25.0,21.0,30.0,False
+4,Arbeidsongeval: soort letsel,A044338,Soort letsel: psychische schade,2018,24.0,21.0,28.0,False
+4,Arbeidsongeval: soort letsel,A044338,Soort letsel: psychische schade,2019,24.0,21.0,28.0,False
+4,Arbeidsongeval: soort letsel,A044338,Soort letsel: psychische schade,2020,16.0,13.0,19.0,False
+4,Arbeidsongeval: soort letsel,A044338,Soort letsel: psychische schade,2021,19.0,16.0,22.0,False
+4,Arbeidsongeval: soort letsel,A044338,Soort letsel: psychische schade,2022,22.0,19.0,26.0,False
+4,Arbeidsongeval: soort letsel,A044338,Soort letsel: psychische schade,2023,23.0,20.0,27.0,False
+4,Arbeidsongeval: soort letsel,A044338,Soort letsel: psychische schade,2024,26.0,22.0,30.0,False
+4,Arbeidsongeval: soort letsel,A044339,Soort letsel: onderscheid niet te maken,2014,14.0,11.0,17.0,False
+4,Arbeidsongeval: soort letsel,A044339,Soort letsel: onderscheid niet te maken,2015,10.0,8.0,13.0,False
+4,Arbeidsongeval: soort letsel,A044339,Soort letsel: onderscheid niet te maken,2016,14.0,11.0,17.0,False
+4,Arbeidsongeval: soort letsel,A044339,Soort letsel: onderscheid niet te maken,2017,14.0,12.0,18.0,False
+4,Arbeidsongeval: soort letsel,A044339,Soort letsel: onderscheid niet te maken,2018,12.0,9.0,14.0,False
+4,Arbeidsongeval: soort letsel,A044339,Soort letsel: onderscheid niet te maken,2019,9.0,7.0,12.0,False
+4,Arbeidsongeval: soort letsel,A044339,Soort letsel: onderscheid niet te maken,2020,11.0,9.0,14.0,False
+4,Arbeidsongeval: soort letsel,A044339,Soort letsel: onderscheid niet te maken,2021,11.0,9.0,14.0,False
+4,Arbeidsongeval: soort letsel,A044339,Soort letsel: onderscheid niet te maken,2022,11.0,9.0,14.0,False
+4,Arbeidsongeval: soort letsel,A044339,Soort letsel: onderscheid niet te maken,2023,11.0,9.0,14.0,False
+4,Arbeidsongeval: soort letsel,A044339,Soort letsel: onderscheid niet te maken,2024,10.0,8.0,12.0,False
+4,Arbeidsongeval: soort letsel,A044340,Soort letsel: onbekend,2014,2.0,1.0,4.0,False
+4,Arbeidsongeval: soort letsel,A044340,Soort letsel: onbekend,2015,2.0,1.0,4.0,False
+4,Arbeidsongeval: soort letsel,A044340,Soort letsel: onbekend,2016,1.0,0.0,2.0,False
+4,Arbeidsongeval: soort letsel,A044340,Soort letsel: onbekend,2017,2.0,1.0,4.0,False
+4,Arbeidsongeval: soort letsel,A044340,Soort letsel: onbekend,2018,1.0,1.0,2.0,False
+4,Arbeidsongeval: soort letsel,A044340,Soort letsel: onbekend,2019,2.0,1.0,3.0,False
+4,Arbeidsongeval: soort letsel,A044340,Soort letsel: onbekend,2020,1.0,0.0,2.0,False
+4,Arbeidsongeval: soort letsel,A044340,Soort letsel: onbekend,2021,2.0,1.0,4.0,False
+4,Arbeidsongeval: soort letsel,A044340,Soort letsel: onbekend,2022,2.0,1.0,4.0,False
+4,Arbeidsongeval: soort letsel,A044340,Soort letsel: onbekend,2023,3.0,2.0,4.0,False
+4,Arbeidsongeval: soort letsel,A044340,Soort letsel: onbekend,2024,2.0,1.0,3.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044342,"Hulp: ja, op het werk",2014,18.0,15.0,22.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044342,"Hulp: ja, op het werk",2015,10.0,8.0,13.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044342,"Hulp: ja, op het werk",2016,10.0,7.0,13.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044342,"Hulp: ja, op het werk",2017,14.0,11.0,17.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044342,"Hulp: ja, op het werk",2018,14.0,12.0,17.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044342,"Hulp: ja, op het werk",2019,13.0,11.0,16.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044342,"Hulp: ja, op het werk",2020,11.0,9.0,13.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044342,"Hulp: ja, op het werk",2021,14.0,11.0,17.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044342,"Hulp: ja, op het werk",2022,13.0,10.0,16.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044342,"Hulp: ja, op het werk",2023,,,,True
+5,Arbeidsongeval: hulp (tot 2023),A044342,"Hulp: ja, op het werk",2024,,,,True
+5,Arbeidsongeval: hulp (tot 2023),A044343,"Hulp: ja, eerste hulp ziekenhuis",2014,21.0,18.0,26.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044343,"Hulp: ja, eerste hulp ziekenhuis",2015,19.0,16.0,23.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044343,"Hulp: ja, eerste hulp ziekenhuis",2016,19.0,16.0,23.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044343,"Hulp: ja, eerste hulp ziekenhuis",2017,19.0,16.0,23.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044343,"Hulp: ja, eerste hulp ziekenhuis",2018,21.0,18.0,24.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044343,"Hulp: ja, eerste hulp ziekenhuis",2019,20.0,17.0,23.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044343,"Hulp: ja, eerste hulp ziekenhuis",2020,16.0,13.0,19.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044343,"Hulp: ja, eerste hulp ziekenhuis",2021,20.0,16.0,23.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044343,"Hulp: ja, eerste hulp ziekenhuis",2022,15.0,12.0,18.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044343,"Hulp: ja, eerste hulp ziekenhuis",2023,,,,True
+5,Arbeidsongeval: hulp (tot 2023),A044343,"Hulp: ja, eerste hulp ziekenhuis",2024,,,,True
+5,Arbeidsongeval: hulp (tot 2023),A044344,"Hulp: ja, ziekenhuis , niet overnacht",2014,14.0,11.0,17.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044344,"Hulp: ja, ziekenhuis , niet overnacht",2015,16.0,13.0,20.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044344,"Hulp: ja, ziekenhuis , niet overnacht",2016,14.0,12.0,18.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044344,"Hulp: ja, ziekenhuis , niet overnacht",2017,15.0,12.0,19.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044344,"Hulp: ja, ziekenhuis , niet overnacht",2018,19.0,16.0,23.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044344,"Hulp: ja, ziekenhuis , niet overnacht",2019,18.0,15.0,21.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044344,"Hulp: ja, ziekenhuis , niet overnacht",2020,17.0,14.0,20.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044344,"Hulp: ja, ziekenhuis , niet overnacht",2021,14.0,12.0,18.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044344,"Hulp: ja, ziekenhuis , niet overnacht",2022,17.0,14.0,20.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044344,"Hulp: ja, ziekenhuis , niet overnacht",2023,,,,True
+5,Arbeidsongeval: hulp (tot 2023),A044344,"Hulp: ja, ziekenhuis , niet overnacht",2024,,,,True
+5,Arbeidsongeval: hulp (tot 2023),A044345,"Hulp: ja, ziekenhuis, => 1 overnachting",2014,7.0,5.0,10.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044345,"Hulp: ja, ziekenhuis, => 1 overnachting",2015,5.0,3.0,7.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044345,"Hulp: ja, ziekenhuis, => 1 overnachting",2016,4.0,3.0,6.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044345,"Hulp: ja, ziekenhuis, => 1 overnachting",2017,4.0,3.0,6.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044345,"Hulp: ja, ziekenhuis, => 1 overnachting",2018,5.0,3.0,6.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044345,"Hulp: ja, ziekenhuis, => 1 overnachting",2019,4.0,3.0,5.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044345,"Hulp: ja, ziekenhuis, => 1 overnachting",2020,2.0,1.0,4.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044345,"Hulp: ja, ziekenhuis, => 1 overnachting",2021,3.0,2.0,5.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044345,"Hulp: ja, ziekenhuis, => 1 overnachting",2022,3.0,2.0,4.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044345,"Hulp: ja, ziekenhuis, => 1 overnachting",2023,,,,True
+5,Arbeidsongeval: hulp (tot 2023),A044345,"Hulp: ja, ziekenhuis, => 1 overnachting",2024,,,,True
+5,Arbeidsongeval: hulp (tot 2023),A044346,"Hulp: ja, ergens anders",2014,31.0,26.0,36.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044346,"Hulp: ja, ergens anders",2015,20.0,17.0,25.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044346,"Hulp: ja, ergens anders",2016,28.0,24.0,32.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044346,"Hulp: ja, ergens anders",2017,33.0,28.0,38.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044346,"Hulp: ja, ergens anders",2018,26.0,23.0,30.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044346,"Hulp: ja, ergens anders",2019,33.0,29.0,37.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044346,"Hulp: ja, ergens anders",2020,24.0,21.0,28.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044346,"Hulp: ja, ergens anders",2021,25.0,22.0,30.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044346,"Hulp: ja, ergens anders",2022,28.0,24.0,32.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044346,"Hulp: ja, ergens anders",2023,,,,True
+5,Arbeidsongeval: hulp (tot 2023),A044346,"Hulp: ja, ergens anders",2024,,,,True
+5,Arbeidsongeval: hulp (tot 2023),A044347,"Hulp: nee, geen medische hulp gehad",2014,11.0,9.0,14.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044347,"Hulp: nee, geen medische hulp gehad",2015,12.0,9.0,15.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044347,"Hulp: nee, geen medische hulp gehad",2016,15.0,12.0,18.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044347,"Hulp: nee, geen medische hulp gehad",2017,18.0,14.0,21.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044347,"Hulp: nee, geen medische hulp gehad",2018,15.0,13.0,18.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044347,"Hulp: nee, geen medische hulp gehad",2019,14.0,12.0,17.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044347,"Hulp: nee, geen medische hulp gehad",2020,16.0,13.0,19.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044347,"Hulp: nee, geen medische hulp gehad",2021,16.0,13.0,19.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044347,"Hulp: nee, geen medische hulp gehad",2022,20.0,17.0,23.0,False
+5,Arbeidsongeval: hulp (tot 2023),A044347,"Hulp: nee, geen medische hulp gehad",2023,,,,True
+5,Arbeidsongeval: hulp (tot 2023),A044347,"Hulp: nee, geen medische hulp gehad",2024,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052998,Hulp: op het werk,2014,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052998,Hulp: op het werk,2015,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052998,Hulp: op het werk,2016,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052998,Hulp: op het werk,2017,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052998,Hulp: op het werk,2018,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052998,Hulp: op het werk,2019,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052998,Hulp: op het werk,2020,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052998,Hulp: op het werk,2021,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052998,Hulp: op het werk,2022,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052998,Hulp: op het werk,2023,14.0,11.0,17.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A052998,Hulp: op het werk,2024,13.0,11.0,16.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A052999,Hulp: huisarts of praktijkondersteuner,2014,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052999,Hulp: huisarts of praktijkondersteuner,2015,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052999,Hulp: huisarts of praktijkondersteuner,2016,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052999,Hulp: huisarts of praktijkondersteuner,2017,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052999,Hulp: huisarts of praktijkondersteuner,2018,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052999,Hulp: huisarts of praktijkondersteuner,2019,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052999,Hulp: huisarts of praktijkondersteuner,2020,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052999,Hulp: huisarts of praktijkondersteuner,2021,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052999,Hulp: huisarts of praktijkondersteuner,2022,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A052999,Hulp: huisarts of praktijkondersteuner,2023,40.0,35.0,44.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A052999,Hulp: huisarts of praktijkondersteuner,2024,37.0,33.0,42.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A053000,Hulp: (spoedeisende) 1e hulp ziekenhuis,2014,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053000,Hulp: (spoedeisende) 1e hulp ziekenhuis,2015,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053000,Hulp: (spoedeisende) 1e hulp ziekenhuis,2016,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053000,Hulp: (spoedeisende) 1e hulp ziekenhuis,2017,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053000,Hulp: (spoedeisende) 1e hulp ziekenhuis,2018,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053000,Hulp: (spoedeisende) 1e hulp ziekenhuis,2019,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053000,Hulp: (spoedeisende) 1e hulp ziekenhuis,2020,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053000,Hulp: (spoedeisende) 1e hulp ziekenhuis,2021,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053000,Hulp: (spoedeisende) 1e hulp ziekenhuis,2022,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053000,Hulp: (spoedeisende) 1e hulp ziekenhuis,2023,16.0,13.0,19.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A053000,Hulp: (spoedeisende) 1e hulp ziekenhuis,2024,16.0,13.0,19.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A053001,Hulp: zieken. of klin. niet overnacht,2014,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053001,Hulp: zieken. of klin. niet overnacht,2015,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053001,Hulp: zieken. of klin. niet overnacht,2016,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053001,Hulp: zieken. of klin. niet overnacht,2017,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053001,Hulp: zieken. of klin. niet overnacht,2018,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053001,Hulp: zieken. of klin. niet overnacht,2019,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053001,Hulp: zieken. of klin. niet overnacht,2020,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053001,Hulp: zieken. of klin. niet overnacht,2021,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053001,Hulp: zieken. of klin. niet overnacht,2022,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053001,Hulp: zieken. of klin. niet overnacht,2023,13.0,11.0,16.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A053001,Hulp: zieken. of klin. niet overnacht,2024,10.0,8.0,13.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A053002,"Hulp: zkh of kl., min. 1 overnachting",2014,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053002,"Hulp: zkh of kl., min. 1 overnachting",2015,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053002,"Hulp: zkh of kl., min. 1 overnachting",2016,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053002,"Hulp: zkh of kl., min. 1 overnachting",2017,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053002,"Hulp: zkh of kl., min. 1 overnachting",2018,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053002,"Hulp: zkh of kl., min. 1 overnachting",2019,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053002,"Hulp: zkh of kl., min. 1 overnachting",2020,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053002,"Hulp: zkh of kl., min. 1 overnachting",2021,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053002,"Hulp: zkh of kl., min. 1 overnachting",2022,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053002,"Hulp: zkh of kl., min. 1 overnachting",2023,2.0,1.0,4.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A053002,"Hulp: zkh of kl., min. 1 overnachting",2024,4.0,2.0,5.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A053003,Hulp: fysiotherapeut,2014,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053003,Hulp: fysiotherapeut,2015,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053003,Hulp: fysiotherapeut,2016,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053003,Hulp: fysiotherapeut,2017,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053003,Hulp: fysiotherapeut,2018,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053003,Hulp: fysiotherapeut,2019,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053003,Hulp: fysiotherapeut,2020,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053003,Hulp: fysiotherapeut,2021,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053003,Hulp: fysiotherapeut,2022,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053003,Hulp: fysiotherapeut,2023,16.0,13.0,19.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A053003,Hulp: fysiotherapeut,2024,15.0,12.0,18.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A053004,"Hulp: coach, psycholoog of ggz-hulpverl.",2014,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053004,"Hulp: coach, psycholoog of ggz-hulpverl.",2015,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053004,"Hulp: coach, psycholoog of ggz-hulpverl.",2016,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053004,"Hulp: coach, psycholoog of ggz-hulpverl.",2017,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053004,"Hulp: coach, psycholoog of ggz-hulpverl.",2018,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053004,"Hulp: coach, psycholoog of ggz-hulpverl.",2019,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053004,"Hulp: coach, psycholoog of ggz-hulpverl.",2020,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053004,"Hulp: coach, psycholoog of ggz-hulpverl.",2021,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053004,"Hulp: coach, psycholoog of ggz-hulpverl.",2022,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053004,"Hulp: coach, psycholoog of ggz-hulpverl.",2023,16.0,14.0,19.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A053004,"Hulp: coach, psycholoog of ggz-hulpverl.",2024,15.0,12.0,18.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A053005,Hulp: ergens anders,2014,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053005,Hulp: ergens anders,2015,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053005,Hulp: ergens anders,2016,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053005,Hulp: ergens anders,2017,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053005,Hulp: ergens anders,2018,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053005,Hulp: ergens anders,2019,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053005,Hulp: ergens anders,2020,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053005,Hulp: ergens anders,2021,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053005,Hulp: ergens anders,2022,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053005,Hulp: ergens anders,2023,4.0,3.0,6.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A053005,Hulp: ergens anders,2024,4.0,3.0,6.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A053006,Hulp: geen hulp gehad,2014,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053006,Hulp: geen hulp gehad,2015,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053006,Hulp: geen hulp gehad,2016,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053006,Hulp: geen hulp gehad,2017,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053006,Hulp: geen hulp gehad,2018,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053006,Hulp: geen hulp gehad,2019,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053006,Hulp: geen hulp gehad,2020,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053006,Hulp: geen hulp gehad,2021,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053006,Hulp: geen hulp gehad,2022,,,,True
+6,Arbeidsongeval: hulp (vanaf 2023),A053006,Hulp: geen hulp gehad,2023,10.0,8.0,12.0,False
+6,Arbeidsongeval: hulp (vanaf 2023),A053006,Hulp: geen hulp gehad,2024,11.0,9.0,14.0,False
+7,Arbeidsongeval: verzuimduur,A044349,"Verzuimduur: 4, 5 of 6 dagen",2014,18.0,15.0,22.0,False
+7,Arbeidsongeval: verzuimduur,A044349,"Verzuimduur: 4, 5 of 6 dagen",2015,14.0,12.0,18.0,False
+7,Arbeidsongeval: verzuimduur,A044349,"Verzuimduur: 4, 5 of 6 dagen",2016,14.0,11.0,17.0,False
+7,Arbeidsongeval: verzuimduur,A044349,"Verzuimduur: 4, 5 of 6 dagen",2017,17.0,14.0,21.0,False
+7,Arbeidsongeval: verzuimduur,A044349,"Verzuimduur: 4, 5 of 6 dagen",2018,16.0,14.0,19.0,False
+7,Arbeidsongeval: verzuimduur,A044349,"Verzuimduur: 4, 5 of 6 dagen",2019,17.0,15.0,21.0,False
+7,Arbeidsongeval: verzuimduur,A044349,"Verzuimduur: 4, 5 of 6 dagen",2020,13.0,10.0,15.0,False
+7,Arbeidsongeval: verzuimduur,A044349,"Verzuimduur: 4, 5 of 6 dagen",2021,14.0,12.0,18.0,False
+7,Arbeidsongeval: verzuimduur,A044349,"Verzuimduur: 4, 5 of 6 dagen",2022,18.0,15.0,21.0,False
+7,Arbeidsongeval: verzuimduur,A044349,"Verzuimduur: 4, 5 of 6 dagen",2023,15.0,12.0,18.0,False
+7,Arbeidsongeval: verzuimduur,A044349,"Verzuimduur: 4, 5 of 6 dagen",2024,16.0,14.0,19.0,False
+7,Arbeidsongeval: verzuimduur,A044350,Verzuimduur: 1 tot 2 weken,2014,15.0,12.0,19.0,False
+7,Arbeidsongeval: verzuimduur,A044350,Verzuimduur: 1 tot 2 weken,2015,13.0,10.0,16.0,False
+7,Arbeidsongeval: verzuimduur,A044350,Verzuimduur: 1 tot 2 weken,2016,17.0,14.0,20.0,False
+7,Arbeidsongeval: verzuimduur,A044350,Verzuimduur: 1 tot 2 weken,2017,19.0,16.0,23.0,False
+7,Arbeidsongeval: verzuimduur,A044350,Verzuimduur: 1 tot 2 weken,2018,19.0,16.0,22.0,False
+7,Arbeidsongeval: verzuimduur,A044350,Verzuimduur: 1 tot 2 weken,2019,17.0,14.0,20.0,False
+7,Arbeidsongeval: verzuimduur,A044350,Verzuimduur: 1 tot 2 weken,2020,17.0,14.0,21.0,False
+7,Arbeidsongeval: verzuimduur,A044350,Verzuimduur: 1 tot 2 weken,2021,16.0,13.0,20.0,False
+7,Arbeidsongeval: verzuimduur,A044350,Verzuimduur: 1 tot 2 weken,2022,13.0,11.0,16.0,False
+7,Arbeidsongeval: verzuimduur,A044350,Verzuimduur: 1 tot 2 weken,2023,15.0,12.0,18.0,False
+7,Arbeidsongeval: verzuimduur,A044350,Verzuimduur: 1 tot 2 weken,2024,12.0,10.0,15.0,False
+7,Arbeidsongeval: verzuimduur,A044351,Verzuimduur: 2 tot 3 weken,2014,12.0,9.0,15.0,False
+7,Arbeidsongeval: verzuimduur,A044351,Verzuimduur: 2 tot 3 weken,2015,13.0,10.0,16.0,False
+7,Arbeidsongeval: verzuimduur,A044351,Verzuimduur: 2 tot 3 weken,2016,13.0,10.0,16.0,False
+7,Arbeidsongeval: verzuimduur,A044351,Verzuimduur: 2 tot 3 weken,2017,13.0,11.0,17.0,False
+7,Arbeidsongeval: verzuimduur,A044351,Verzuimduur: 2 tot 3 weken,2018,13.0,11.0,16.0,False
+7,Arbeidsongeval: verzuimduur,A044351,Verzuimduur: 2 tot 3 weken,2019,15.0,13.0,18.0,False
+7,Arbeidsongeval: verzuimduur,A044351,Verzuimduur: 2 tot 3 weken,2020,11.0,8.0,13.0,False
+7,Arbeidsongeval: verzuimduur,A044351,Verzuimduur: 2 tot 3 weken,2021,7.0,5.0,9.0,False
+7,Arbeidsongeval: verzuimduur,A044351,Verzuimduur: 2 tot 3 weken,2022,12.0,10.0,15.0,False
+7,Arbeidsongeval: verzuimduur,A044351,Verzuimduur: 2 tot 3 weken,2023,9.0,7.0,12.0,False
+7,Arbeidsongeval: verzuimduur,A044351,Verzuimduur: 2 tot 3 weken,2024,12.0,10.0,15.0,False
+7,Arbeidsongeval: verzuimduur,A044352,Verzuimduur: 3 weken tot 1 maand,2014,11.0,8.0,14.0,False
+7,Arbeidsongeval: verzuimduur,A044352,Verzuimduur: 3 weken tot 1 maand,2015,9.0,7.0,12.0,False
+7,Arbeidsongeval: verzuimduur,A044352,Verzuimduur: 3 weken tot 1 maand,2016,9.0,7.0,12.0,False
+7,Arbeidsongeval: verzuimduur,A044352,Verzuimduur: 3 weken tot 1 maand,2017,10.0,8.0,13.0,False
+7,Arbeidsongeval: verzuimduur,A044352,Verzuimduur: 3 weken tot 1 maand,2018,8.0,6.0,10.0,False
+7,Arbeidsongeval: verzuimduur,A044352,Verzuimduur: 3 weken tot 1 maand,2019,10.0,8.0,13.0,False
+7,Arbeidsongeval: verzuimduur,A044352,Verzuimduur: 3 weken tot 1 maand,2020,8.0,6.0,10.0,False
+7,Arbeidsongeval: verzuimduur,A044352,Verzuimduur: 3 weken tot 1 maand,2021,13.0,10.0,16.0,False
+7,Arbeidsongeval: verzuimduur,A044352,Verzuimduur: 3 weken tot 1 maand,2022,8.0,6.0,11.0,False
+7,Arbeidsongeval: verzuimduur,A044352,Verzuimduur: 3 weken tot 1 maand,2023,11.0,9.0,14.0,False
+7,Arbeidsongeval: verzuimduur,A044352,Verzuimduur: 3 weken tot 1 maand,2024,7.0,6.0,10.0,False
+7,Arbeidsongeval: verzuimduur,A044353,Verzuimduur: 1 tot 3 maanden,2014,15.0,12.0,18.0,False
+7,Arbeidsongeval: verzuimduur,A044353,Verzuimduur: 1 tot 3 maanden,2015,11.0,8.0,14.0,False
+7,Arbeidsongeval: verzuimduur,A044353,Verzuimduur: 1 tot 3 maanden,2016,14.0,11.0,17.0,False
+7,Arbeidsongeval: verzuimduur,A044353,Verzuimduur: 1 tot 3 maanden,2017,17.0,14.0,21.0,False
+7,Arbeidsongeval: verzuimduur,A044353,Verzuimduur: 1 tot 3 maanden,2018,17.0,15.0,21.0,False
+7,Arbeidsongeval: verzuimduur,A044353,Verzuimduur: 1 tot 3 maanden,2019,15.0,12.0,18.0,False
+7,Arbeidsongeval: verzuimduur,A044353,Verzuimduur: 1 tot 3 maanden,2020,15.0,13.0,18.0,False
+7,Arbeidsongeval: verzuimduur,A044353,Verzuimduur: 1 tot 3 maanden,2021,15.0,12.0,19.0,False
+7,Arbeidsongeval: verzuimduur,A044353,Verzuimduur: 1 tot 3 maanden,2022,17.0,14.0,20.0,False
+7,Arbeidsongeval: verzuimduur,A044353,Verzuimduur: 1 tot 3 maanden,2023,18.0,15.0,21.0,False
+7,Arbeidsongeval: verzuimduur,A044353,Verzuimduur: 1 tot 3 maanden,2024,17.0,14.0,20.0,False
+7,Arbeidsongeval: verzuimduur,A044354,Verzuimduur: 3 tot 6 maanden,2014,11.0,8.0,14.0,False
+7,Arbeidsongeval: verzuimduur,A044354,Verzuimduur: 3 tot 6 maanden,2015,7.0,5.0,9.0,False
+7,Arbeidsongeval: verzuimduur,A044354,Verzuimduur: 3 tot 6 maanden,2016,9.0,7.0,12.0,False
+7,Arbeidsongeval: verzuimduur,A044354,Verzuimduur: 3 tot 6 maanden,2017,10.0,8.0,13.0,False
+7,Arbeidsongeval: verzuimduur,A044354,Verzuimduur: 3 tot 6 maanden,2018,10.0,8.0,12.0,False
+7,Arbeidsongeval: verzuimduur,A044354,Verzuimduur: 3 tot 6 maanden,2019,12.0,9.0,14.0,False
+7,Arbeidsongeval: verzuimduur,A044354,Verzuimduur: 3 tot 6 maanden,2020,8.0,6.0,10.0,False
+7,Arbeidsongeval: verzuimduur,A044354,Verzuimduur: 3 tot 6 maanden,2021,9.0,7.0,11.0,False
+7,Arbeidsongeval: verzuimduur,A044354,Verzuimduur: 3 tot 6 maanden,2022,10.0,8.0,13.0,False
+7,Arbeidsongeval: verzuimduur,A044354,Verzuimduur: 3 tot 6 maanden,2023,10.0,8.0,12.0,False
+7,Arbeidsongeval: verzuimduur,A044354,Verzuimduur: 3 tot 6 maanden,2024,11.0,9.0,13.0,False
+7,Arbeidsongeval: verzuimduur,A044355,Verzuimduur: 6 maanden of langer,2014,6.0,4.0,8.0,False
+7,Arbeidsongeval: verzuimduur,A044355,Verzuimduur: 6 maanden of langer,2015,5.0,4.0,7.0,False
+7,Arbeidsongeval: verzuimduur,A044355,Verzuimduur: 6 maanden of langer,2016,5.0,3.0,7.0,False
+7,Arbeidsongeval: verzuimduur,A044355,Verzuimduur: 6 maanden of langer,2017,6.0,4.0,8.0,False
+7,Arbeidsongeval: verzuimduur,A044355,Verzuimduur: 6 maanden of langer,2018,7.0,6.0,10.0,False
+7,Arbeidsongeval: verzuimduur,A044355,Verzuimduur: 6 maanden of langer,2019,7.0,5.0,9.0,False
+7,Arbeidsongeval: verzuimduur,A044355,Verzuimduur: 6 maanden of langer,2020,5.0,3.0,7.0,False
+7,Arbeidsongeval: verzuimduur,A044355,Verzuimduur: 6 maanden of langer,2021,8.0,6.0,11.0,False
+7,Arbeidsongeval: verzuimduur,A044355,Verzuimduur: 6 maanden of langer,2022,5.0,4.0,7.0,False
+7,Arbeidsongeval: verzuimduur,A044355,Verzuimduur: 6 maanden of langer,2023,7.0,5.0,9.0,False
+7,Arbeidsongeval: verzuimduur,A044355,Verzuimduur: 6 maanden of langer,2024,9.0,7.0,11.0,False
+7,Arbeidsongeval: verzuimduur,A044356,Verzuimduur: onbekend,2014,1.0,0.0,2.0,False
+7,Arbeidsongeval: verzuimduur,A044356,Verzuimduur: onbekend,2015,0.0,0.0,1.0,False
+7,Arbeidsongeval: verzuimduur,A044356,Verzuimduur: onbekend,2016,1.0,1.0,2.0,False
+7,Arbeidsongeval: verzuimduur,A044356,Verzuimduur: onbekend,2017,1.0,0.0,2.0,False
+7,Arbeidsongeval: verzuimduur,A044356,Verzuimduur: onbekend,2018,0.0,0.0,1.0,False
+7,Arbeidsongeval: verzuimduur,A044356,Verzuimduur: onbekend,2019,0.0,0.0,1.0,False
+7,Arbeidsongeval: verzuimduur,A044356,Verzuimduur: onbekend,2020,0.0,0.0,1.0,False
+7,Arbeidsongeval: verzuimduur,A044356,Verzuimduur: onbekend,2021,0.0,0.0,1.0,False
+7,Arbeidsongeval: verzuimduur,A044356,Verzuimduur: onbekend,2022,1.0,0.0,1.0,False
+7,Arbeidsongeval: verzuimduur,A044356,Verzuimduur: onbekend,2023,0.0,0.0,1.0,False
+7,Arbeidsongeval: verzuimduur,A044356,Verzuimduur: onbekend,2024,1.0,0.0,2.0,False

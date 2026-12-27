@@ -1,0 +1,397 @@
+group_id,group_title,key,title,year,value,lo,hi,missing
+1,Totaal,T001380,Totaal,2014,88.0,80.0,96.0,False
+1,Totaal,T001380,Totaal,2015,73.0,66.0,80.0,False
+1,Totaal,T001380,Totaal,2016,81.0,74.0,89.0,False
+1,Totaal,T001380,Totaal,2017,93.0,86.0,102.0,False
+1,Totaal,T001380,Totaal,2018,91.0,85.0,98.0,False
+1,Totaal,T001380,Totaal,2019,93.0,86.0,100.0,False
+1,Totaal,T001380,Totaal,2020,77.0,71.0,83.0,False
+1,Totaal,T001380,Totaal,2021,82.0,76.0,90.0,False
+1,Totaal,T001380,Totaal,2022,85.0,78.0,92.0,False
+1,Totaal,T001380,Totaal,2023,85.0,78.0,92.0,False
+1,Totaal,T001380,Totaal,2024,85.0,79.0,92.0,False
+2,Bedrijfstakken 1e digit,301000,"A Landbouw, bosbouw en visserij",2014,2.0,1.0,4.0,False
+2,Bedrijfstakken 1e digit,301000,"A Landbouw, bosbouw en visserij",2015,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,301000,"A Landbouw, bosbouw en visserij",2016,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,301000,"A Landbouw, bosbouw en visserij",2017,1.0,1.0,3.0,False
+2,Bedrijfstakken 1e digit,301000,"A Landbouw, bosbouw en visserij",2018,2.0,1.0,3.0,False
+2,Bedrijfstakken 1e digit,301000,"A Landbouw, bosbouw en visserij",2019,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,301000,"A Landbouw, bosbouw en visserij",2020,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,301000,"A Landbouw, bosbouw en visserij",2021,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,301000,"A Landbouw, bosbouw en visserij",2022,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,301000,"A Landbouw, bosbouw en visserij",2023,1.0,1.0,2.0,False
+2,Bedrijfstakken 1e digit,301000,"A Landbouw, bosbouw en visserij",2024,2.0,1.0,4.0,False
+2,Bedrijfstakken 1e digit,305700,B Delfstoffenwinning,2014,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,305700,B Delfstoffenwinning,2015,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,305700,B Delfstoffenwinning,2016,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,305700,B Delfstoffenwinning,2017,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,305700,B Delfstoffenwinning,2018,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,305700,B Delfstoffenwinning,2019,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,305700,B Delfstoffenwinning,2020,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,305700,B Delfstoffenwinning,2021,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,305700,B Delfstoffenwinning,2022,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,305700,B Delfstoffenwinning,2023,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,305700,B Delfstoffenwinning,2024,0.0,0.0,1.0,False
+3,Samentellingen bedrijfstakken 1e digit,300002,B-E Nijverheid (geen bouw) en energie,2014,13.0,11.0,17.0,False
+3,Samentellingen bedrijfstakken 1e digit,300002,B-E Nijverheid (geen bouw) en energie,2015,15.0,12.0,18.0,False
+3,Samentellingen bedrijfstakken 1e digit,300002,B-E Nijverheid (geen bouw) en energie,2016,17.0,14.0,21.0,False
+3,Samentellingen bedrijfstakken 1e digit,300002,B-E Nijverheid (geen bouw) en energie,2017,19.0,15.0,23.0,False
+3,Samentellingen bedrijfstakken 1e digit,300002,B-E Nijverheid (geen bouw) en energie,2018,18.0,15.0,21.0,False
+3,Samentellingen bedrijfstakken 1e digit,300002,B-E Nijverheid (geen bouw) en energie,2019,14.0,11.0,17.0,False
+3,Samentellingen bedrijfstakken 1e digit,300002,B-E Nijverheid (geen bouw) en energie,2020,9.0,7.0,11.0,False
+3,Samentellingen bedrijfstakken 1e digit,300002,B-E Nijverheid (geen bouw) en energie,2021,13.0,11.0,16.0,False
+3,Samentellingen bedrijfstakken 1e digit,300002,B-E Nijverheid (geen bouw) en energie,2022,13.0,11.0,16.0,False
+3,Samentellingen bedrijfstakken 1e digit,300002,B-E Nijverheid (geen bouw) en energie,2023,12.0,10.0,15.0,False
+3,Samentellingen bedrijfstakken 1e digit,300002,B-E Nijverheid (geen bouw) en energie,2024,10.0,8.0,12.0,False
+3,Samentellingen bedrijfstakken 1e digit,300003,B-F Nijverheid en energie,2014,21.0,17.0,25.0,False
+3,Samentellingen bedrijfstakken 1e digit,300003,B-F Nijverheid en energie,2015,21.0,18.0,26.0,False
+3,Samentellingen bedrijfstakken 1e digit,300003,B-F Nijverheid en energie,2016,23.0,20.0,27.0,False
+3,Samentellingen bedrijfstakken 1e digit,300003,B-F Nijverheid en energie,2017,23.0,20.0,28.0,False
+3,Samentellingen bedrijfstakken 1e digit,300003,B-F Nijverheid en energie,2018,24.0,20.0,27.0,False
+3,Samentellingen bedrijfstakken 1e digit,300003,B-F Nijverheid en energie,2019,20.0,17.0,24.0,False
+3,Samentellingen bedrijfstakken 1e digit,300003,B-F Nijverheid en energie,2020,15.0,13.0,19.0,False
+3,Samentellingen bedrijfstakken 1e digit,300003,B-F Nijverheid en energie,2021,17.0,14.0,21.0,False
+3,Samentellingen bedrijfstakken 1e digit,300003,B-F Nijverheid en energie,2022,17.0,15.0,21.0,False
+3,Samentellingen bedrijfstakken 1e digit,300003,B-F Nijverheid en energie,2023,18.0,15.0,21.0,False
+3,Samentellingen bedrijfstakken 1e digit,300003,B-F Nijverheid en energie,2024,15.0,12.0,18.0,False
+2,Bedrijfstakken 1e digit,307500,C Industrie,2014,13.0,10.0,16.0,False
+2,Bedrijfstakken 1e digit,307500,C Industrie,2015,14.0,11.0,18.0,False
+2,Bedrijfstakken 1e digit,307500,C Industrie,2016,17.0,14.0,20.0,False
+2,Bedrijfstakken 1e digit,307500,C Industrie,2017,17.0,14.0,21.0,False
+2,Bedrijfstakken 1e digit,307500,C Industrie,2018,17.0,14.0,20.0,False
+2,Bedrijfstakken 1e digit,307500,C Industrie,2019,12.0,10.0,15.0,False
+2,Bedrijfstakken 1e digit,307500,C Industrie,2020,8.0,7.0,11.0,False
+2,Bedrijfstakken 1e digit,307500,C Industrie,2021,12.0,10.0,15.0,False
+2,Bedrijfstakken 1e digit,307500,C Industrie,2022,11.0,9.0,14.0,False
+2,Bedrijfstakken 1e digit,307500,C Industrie,2023,11.0,9.0,14.0,False
+2,Bedrijfstakken 1e digit,307500,C Industrie,2024,9.0,7.0,11.0,False
+2,Bedrijfstakken 1e digit,346600,D Energievoorziening,2014,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,346600,D Energievoorziening,2015,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,346600,D Energievoorziening,2016,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,346600,D Energievoorziening,2017,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,346600,D Energievoorziening,2018,0.0,0.0,0.0,False
+2,Bedrijfstakken 1e digit,346600,D Energievoorziening,2019,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,346600,D Energievoorziening,2020,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,346600,D Energievoorziening,2021,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,346600,D Energievoorziening,2022,1.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,346600,D Energievoorziening,2023,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,346600,D Energievoorziening,2024,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,348000,E Waterbedrijven en afvalbeheer,2014,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,348000,E Waterbedrijven en afvalbeheer,2015,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,348000,E Waterbedrijven en afvalbeheer,2016,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,348000,E Waterbedrijven en afvalbeheer,2017,1.0,1.0,3.0,False
+2,Bedrijfstakken 1e digit,348000,E Waterbedrijven en afvalbeheer,2018,1.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,348000,E Waterbedrijven en afvalbeheer,2019,1.0,1.0,2.0,False
+2,Bedrijfstakken 1e digit,348000,E Waterbedrijven en afvalbeheer,2020,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,348000,E Waterbedrijven en afvalbeheer,2021,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,348000,E Waterbedrijven en afvalbeheer,2022,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,348000,E Waterbedrijven en afvalbeheer,2023,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,348000,E Waterbedrijven en afvalbeheer,2024,1.0,1.0,2.0,False
+2,Bedrijfstakken 1e digit,350000,F Bouwnijverheid,2014,7.0,5.0,10.0,False
+2,Bedrijfstakken 1e digit,350000,F Bouwnijverheid,2015,6.0,5.0,9.0,False
+2,Bedrijfstakken 1e digit,350000,F Bouwnijverheid,2016,6.0,4.0,8.0,False
+2,Bedrijfstakken 1e digit,350000,F Bouwnijverheid,2017,4.0,3.0,7.0,False
+2,Bedrijfstakken 1e digit,350000,F Bouwnijverheid,2018,6.0,4.0,8.0,False
+2,Bedrijfstakken 1e digit,350000,F Bouwnijverheid,2019,7.0,5.0,9.0,False
+2,Bedrijfstakken 1e digit,350000,F Bouwnijverheid,2020,7.0,5.0,9.0,False
+2,Bedrijfstakken 1e digit,350000,F Bouwnijverheid,2021,4.0,3.0,6.0,False
+2,Bedrijfstakken 1e digit,350000,F Bouwnijverheid,2022,5.0,3.0,6.0,False
+2,Bedrijfstakken 1e digit,350000,F Bouwnijverheid,2023,6.0,4.0,8.0,False
+2,Bedrijfstakken 1e digit,350000,F Bouwnijverheid,2024,5.0,3.0,7.0,False
+3,Samentellingen bedrijfstakken 1e digit,300006,"G-I Handel, vervoer en horeca",2014,24.0,21.0,29.0,False
+3,Samentellingen bedrijfstakken 1e digit,300006,"G-I Handel, vervoer en horeca",2015,23.0,19.0,27.0,False
+3,Samentellingen bedrijfstakken 1e digit,300006,"G-I Handel, vervoer en horeca",2016,23.0,19.0,27.0,False
+3,Samentellingen bedrijfstakken 1e digit,300006,"G-I Handel, vervoer en horeca",2017,28.0,24.0,32.0,False
+3,Samentellingen bedrijfstakken 1e digit,300006,"G-I Handel, vervoer en horeca",2018,28.0,25.0,32.0,False
+3,Samentellingen bedrijfstakken 1e digit,300006,"G-I Handel, vervoer en horeca",2019,31.0,27.0,35.0,False
+3,Samentellingen bedrijfstakken 1e digit,300006,"G-I Handel, vervoer en horeca",2020,27.0,23.0,31.0,False
+3,Samentellingen bedrijfstakken 1e digit,300006,"G-I Handel, vervoer en horeca",2021,28.0,24.0,32.0,False
+3,Samentellingen bedrijfstakken 1e digit,300006,"G-I Handel, vervoer en horeca",2022,31.0,27.0,36.0,False
+3,Samentellingen bedrijfstakken 1e digit,300006,"G-I Handel, vervoer en horeca",2023,30.0,27.0,35.0,False
+3,Samentellingen bedrijfstakken 1e digit,300006,"G-I Handel, vervoer en horeca",2024,28.0,25.0,32.0,False
+3,Samentellingen bedrijfstakken 1e digit,300007,G-N Commerciële dienstverlening,2014,33.0,29.0,39.0,False
+3,Samentellingen bedrijfstakken 1e digit,300007,G-N Commerciële dienstverlening,2015,32.0,28.0,37.0,False
+3,Samentellingen bedrijfstakken 1e digit,300007,G-N Commerciële dienstverlening,2016,35.0,30.0,40.0,False
+3,Samentellingen bedrijfstakken 1e digit,300007,G-N Commerciële dienstverlening,2017,40.0,35.0,46.0,False
+3,Samentellingen bedrijfstakken 1e digit,300007,G-N Commerciële dienstverlening,2018,38.0,34.0,43.0,False
+3,Samentellingen bedrijfstakken 1e digit,300007,G-N Commerciële dienstverlening,2019,43.0,39.0,48.0,False
+3,Samentellingen bedrijfstakken 1e digit,300007,G-N Commerciële dienstverlening,2020,40.0,36.0,45.0,False
+3,Samentellingen bedrijfstakken 1e digit,300007,G-N Commerciële dienstverlening,2021,39.0,34.0,44.0,False
+3,Samentellingen bedrijfstakken 1e digit,300007,G-N Commerciële dienstverlening,2022,41.0,37.0,46.0,False
+3,Samentellingen bedrijfstakken 1e digit,300007,G-N Commerciële dienstverlening,2023,41.0,37.0,46.0,False
+3,Samentellingen bedrijfstakken 1e digit,300007,G-N Commerciële dienstverlening,2024,41.0,36.0,45.0,False
+2,Bedrijfstakken 1e digit,354200,G Handel,2014,13.0,10.0,16.0,False
+2,Bedrijfstakken 1e digit,354200,G Handel,2015,11.0,9.0,14.0,False
+2,Bedrijfstakken 1e digit,354200,G Handel,2016,13.0,10.0,16.0,False
+2,Bedrijfstakken 1e digit,354200,G Handel,2017,14.0,11.0,18.0,False
+2,Bedrijfstakken 1e digit,354200,G Handel,2018,10.0,8.0,13.0,False
+2,Bedrijfstakken 1e digit,354200,G Handel,2019,15.0,13.0,18.0,False
+2,Bedrijfstakken 1e digit,354200,G Handel,2020,14.0,12.0,18.0,False
+2,Bedrijfstakken 1e digit,354200,G Handel,2021,14.0,11.0,17.0,False
+2,Bedrijfstakken 1e digit,354200,G Handel,2022,14.0,12.0,17.0,False
+2,Bedrijfstakken 1e digit,354200,G Handel,2023,11.0,9.0,14.0,False
+2,Bedrijfstakken 1e digit,354200,G Handel,2024,16.0,13.0,19.0,False
+2,Bedrijfstakken 1e digit,383100,H Vervoer en opslag,2014,9.0,7.0,12.0,False
+2,Bedrijfstakken 1e digit,383100,H Vervoer en opslag,2015,7.0,6.0,10.0,False
+2,Bedrijfstakken 1e digit,383100,H Vervoer en opslag,2016,5.0,4.0,8.0,False
+2,Bedrijfstakken 1e digit,383100,H Vervoer en opslag,2017,8.0,6.0,11.0,False
+2,Bedrijfstakken 1e digit,383100,H Vervoer en opslag,2018,10.0,8.0,12.0,False
+2,Bedrijfstakken 1e digit,383100,H Vervoer en opslag,2019,11.0,9.0,14.0,False
+2,Bedrijfstakken 1e digit,383100,H Vervoer en opslag,2020,7.0,5.0,9.0,False
+2,Bedrijfstakken 1e digit,383100,H Vervoer en opslag,2021,10.0,8.0,13.0,False
+2,Bedrijfstakken 1e digit,383100,H Vervoer en opslag,2022,10.0,8.0,13.0,False
+2,Bedrijfstakken 1e digit,383100,H Vervoer en opslag,2023,12.0,10.0,15.0,False
+2,Bedrijfstakken 1e digit,383100,H Vervoer en opslag,2024,8.0,6.0,10.0,False
+2,Bedrijfstakken 1e digit,389100,I Horeca,2014,3.0,2.0,5.0,False
+2,Bedrijfstakken 1e digit,389100,I Horeca,2015,4.0,3.0,6.0,False
+2,Bedrijfstakken 1e digit,389100,I Horeca,2016,5.0,3.0,7.0,False
+2,Bedrijfstakken 1e digit,389100,I Horeca,2017,6.0,4.0,8.0,False
+2,Bedrijfstakken 1e digit,389100,I Horeca,2018,8.0,6.0,10.0,False
+2,Bedrijfstakken 1e digit,389100,I Horeca,2019,5.0,4.0,7.0,False
+2,Bedrijfstakken 1e digit,389100,I Horeca,2020,5.0,4.0,7.0,False
+2,Bedrijfstakken 1e digit,389100,I Horeca,2021,4.0,3.0,6.0,False
+2,Bedrijfstakken 1e digit,389100,I Horeca,2022,7.0,5.0,9.0,False
+2,Bedrijfstakken 1e digit,389100,I Horeca,2023,7.0,5.0,9.0,False
+2,Bedrijfstakken 1e digit,389100,I Horeca,2024,5.0,3.0,6.0,False
+2,Bedrijfstakken 1e digit,391600,J Informatie en communicatie,2014,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,391600,J Informatie en communicatie,2015,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,391600,J Informatie en communicatie,2016,1.0,1.0,2.0,False
+2,Bedrijfstakken 1e digit,391600,J Informatie en communicatie,2017,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,391600,J Informatie en communicatie,2018,1.0,1.0,2.0,False
+2,Bedrijfstakken 1e digit,391600,J Informatie en communicatie,2019,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,391600,J Informatie en communicatie,2020,1.0,1.0,2.0,False
+2,Bedrijfstakken 1e digit,391600,J Informatie en communicatie,2021,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,391600,J Informatie en communicatie,2022,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,391600,J Informatie en communicatie,2023,2.0,1.0,3.0,False
+2,Bedrijfstakken 1e digit,391600,J Informatie en communicatie,2024,2.0,1.0,3.0,False
+2,Bedrijfstakken 1e digit,396300,K Financiële dienstverlening,2014,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,396300,K Financiële dienstverlening,2015,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,396300,K Financiële dienstverlening,2016,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,396300,K Financiële dienstverlening,2017,2.0,1.0,4.0,False
+2,Bedrijfstakken 1e digit,396300,K Financiële dienstverlening,2018,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,396300,K Financiële dienstverlening,2019,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,396300,K Financiële dienstverlening,2020,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,396300,K Financiële dienstverlening,2021,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,396300,K Financiële dienstverlening,2022,1.0,1.0,2.0,False
+2,Bedrijfstakken 1e digit,396300,K Financiële dienstverlening,2023,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,396300,K Financiële dienstverlening,2024,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,402000,L Verhuur en handel van onroerend goed,2014,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,402000,L Verhuur en handel van onroerend goed,2015,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,402000,L Verhuur en handel van onroerend goed,2016,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,402000,L Verhuur en handel van onroerend goed,2017,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,402000,L Verhuur en handel van onroerend goed,2018,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,402000,L Verhuur en handel van onroerend goed,2019,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,402000,L Verhuur en handel van onroerend goed,2020,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,402000,L Verhuur en handel van onroerend goed,2021,1.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,402000,L Verhuur en handel van onroerend goed,2022,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,402000,L Verhuur en handel van onroerend goed,2023,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,402000,L Verhuur en handel van onroerend goed,2024,0.0,0.0,1.0,False
+3,Samentellingen bedrijfstakken 1e digit,300010,M-N Zakelijke dienstverlening,2014,8.0,6.0,10.0,False
+3,Samentellingen bedrijfstakken 1e digit,300010,M-N Zakelijke dienstverlening,2015,7.0,5.0,9.0,False
+3,Samentellingen bedrijfstakken 1e digit,300010,M-N Zakelijke dienstverlening,2016,10.0,8.0,13.0,False
+3,Samentellingen bedrijfstakken 1e digit,300010,M-N Zakelijke dienstverlening,2017,9.0,7.0,12.0,False
+3,Samentellingen bedrijfstakken 1e digit,300010,M-N Zakelijke dienstverlening,2018,8.0,6.0,10.0,False
+3,Samentellingen bedrijfstakken 1e digit,300010,M-N Zakelijke dienstverlening,2019,10.0,8.0,13.0,False
+3,Samentellingen bedrijfstakken 1e digit,300010,M-N Zakelijke dienstverlening,2020,11.0,9.0,14.0,False
+3,Samentellingen bedrijfstakken 1e digit,300010,M-N Zakelijke dienstverlening,2021,10.0,7.0,12.0,False
+3,Samentellingen bedrijfstakken 1e digit,300010,M-N Zakelijke dienstverlening,2022,8.0,6.0,10.0,False
+3,Samentellingen bedrijfstakken 1e digit,300010,M-N Zakelijke dienstverlening,2023,8.0,6.0,10.0,False
+3,Samentellingen bedrijfstakken 1e digit,300010,M-N Zakelijke dienstverlening,2024,10.0,8.0,12.0,False
+2,Bedrijfstakken 1e digit,403300,M Specialistische zakelijke diensten,2014,3.0,1.0,4.0,False
+2,Bedrijfstakken 1e digit,403300,M Specialistische zakelijke diensten,2015,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,403300,M Specialistische zakelijke diensten,2016,2.0,1.0,3.0,False
+2,Bedrijfstakken 1e digit,403300,M Specialistische zakelijke diensten,2017,2.0,1.0,4.0,False
+2,Bedrijfstakken 1e digit,403300,M Specialistische zakelijke diensten,2018,3.0,2.0,4.0,False
+2,Bedrijfstakken 1e digit,403300,M Specialistische zakelijke diensten,2019,3.0,2.0,4.0,False
+2,Bedrijfstakken 1e digit,403300,M Specialistische zakelijke diensten,2020,2.0,1.0,4.0,False
+2,Bedrijfstakken 1e digit,403300,M Specialistische zakelijke diensten,2021,3.0,2.0,4.0,False
+2,Bedrijfstakken 1e digit,403300,M Specialistische zakelijke diensten,2022,2.0,1.0,4.0,False
+2,Bedrijfstakken 1e digit,403300,M Specialistische zakelijke diensten,2023,2.0,1.0,3.0,False
+2,Bedrijfstakken 1e digit,403300,M Specialistische zakelijke diensten,2024,2.0,2.0,4.0,False
+2,Bedrijfstakken 1e digit,410200,N Verhuur en overige zakelijke diensten,2014,5.0,3.0,7.0,False
+2,Bedrijfstakken 1e digit,410200,N Verhuur en overige zakelijke diensten,2015,6.0,4.0,8.0,False
+2,Bedrijfstakken 1e digit,410200,N Verhuur en overige zakelijke diensten,2016,9.0,6.0,11.0,False
+2,Bedrijfstakken 1e digit,410200,N Verhuur en overige zakelijke diensten,2017,6.0,5.0,9.0,False
+2,Bedrijfstakken 1e digit,410200,N Verhuur en overige zakelijke diensten,2018,5.0,4.0,7.0,False
+2,Bedrijfstakken 1e digit,410200,N Verhuur en overige zakelijke diensten,2019,8.0,6.0,10.0,False
+2,Bedrijfstakken 1e digit,410200,N Verhuur en overige zakelijke diensten,2020,9.0,7.0,11.0,False
+2,Bedrijfstakken 1e digit,410200,N Verhuur en overige zakelijke diensten,2021,7.0,5.0,9.0,False
+2,Bedrijfstakken 1e digit,410200,N Verhuur en overige zakelijke diensten,2022,5.0,4.0,7.0,False
+2,Bedrijfstakken 1e digit,410200,N Verhuur en overige zakelijke diensten,2023,6.0,4.0,8.0,False
+2,Bedrijfstakken 1e digit,410200,N Verhuur en overige zakelijke diensten,2024,7.0,6.0,10.0,False
+3,Samentellingen bedrijfstakken 1e digit,300012,O-Q Overheid en zorg,2014,28.0,24.0,33.0,False
+3,Samentellingen bedrijfstakken 1e digit,300012,O-Q Overheid en zorg,2015,17.0,14.0,21.0,False
+3,Samentellingen bedrijfstakken 1e digit,300012,O-Q Overheid en zorg,2016,21.0,18.0,25.0,False
+3,Samentellingen bedrijfstakken 1e digit,300012,O-Q Overheid en zorg,2017,26.0,22.0,31.0,False
+3,Samentellingen bedrijfstakken 1e digit,300012,O-Q Overheid en zorg,2018,25.0,22.0,29.0,False
+3,Samentellingen bedrijfstakken 1e digit,300012,O-Q Overheid en zorg,2019,25.0,22.0,29.0,False
+3,Samentellingen bedrijfstakken 1e digit,300012,O-Q Overheid en zorg,2020,19.0,16.0,22.0,False
+3,Samentellingen bedrijfstakken 1e digit,300012,O-Q Overheid en zorg,2021,24.0,21.0,29.0,False
+3,Samentellingen bedrijfstakken 1e digit,300012,O-Q Overheid en zorg,2022,24.0,21.0,28.0,False
+3,Samentellingen bedrijfstakken 1e digit,300012,O-Q Overheid en zorg,2023,21.0,18.0,25.0,False
+3,Samentellingen bedrijfstakken 1e digit,300012,O-Q Overheid en zorg,2024,25.0,21.0,28.0,False
+3,Samentellingen bedrijfstakken 1e digit,300013,O-U Niet-commerciële dienstverlening,2014,32.0,27.0,37.0,False
+3,Samentellingen bedrijfstakken 1e digit,300013,O-U Niet-commerciële dienstverlening,2015,19.0,16.0,23.0,False
+3,Samentellingen bedrijfstakken 1e digit,300013,O-U Niet-commerciële dienstverlening,2016,23.0,19.0,27.0,False
+3,Samentellingen bedrijfstakken 1e digit,300013,O-U Niet-commerciële dienstverlening,2017,28.0,24.0,33.0,False
+3,Samentellingen bedrijfstakken 1e digit,300013,O-U Niet-commerciële dienstverlening,2018,27.0,24.0,31.0,False
+3,Samentellingen bedrijfstakken 1e digit,300013,O-U Niet-commerciële dienstverlening,2019,29.0,25.0,33.0,False
+3,Samentellingen bedrijfstakken 1e digit,300013,O-U Niet-commerciële dienstverlening,2020,20.0,17.0,24.0,False
+3,Samentellingen bedrijfstakken 1e digit,300013,O-U Niet-commerciële dienstverlening,2021,26.0,22.0,30.0,False
+3,Samentellingen bedrijfstakken 1e digit,300013,O-U Niet-commerciële dienstverlening,2022,25.0,22.0,29.0,False
+3,Samentellingen bedrijfstakken 1e digit,300013,O-U Niet-commerciële dienstverlening,2023,24.0,21.0,28.0,False
+3,Samentellingen bedrijfstakken 1e digit,300013,O-U Niet-commerciële dienstverlening,2024,28.0,24.0,32.0,False
+2,Bedrijfstakken 1e digit,417400,O Openbaar bestuur en overheidsdiensten,2014,7.0,5.0,9.0,False
+2,Bedrijfstakken 1e digit,417400,O Openbaar bestuur en overheidsdiensten,2015,3.0,2.0,5.0,False
+2,Bedrijfstakken 1e digit,417400,O Openbaar bestuur en overheidsdiensten,2016,4.0,3.0,7.0,False
+2,Bedrijfstakken 1e digit,417400,O Openbaar bestuur en overheidsdiensten,2017,5.0,4.0,8.0,False
+2,Bedrijfstakken 1e digit,417400,O Openbaar bestuur en overheidsdiensten,2018,8.0,6.0,10.0,False
+2,Bedrijfstakken 1e digit,417400,O Openbaar bestuur en overheidsdiensten,2019,5.0,4.0,7.0,False
+2,Bedrijfstakken 1e digit,417400,O Openbaar bestuur en overheidsdiensten,2020,4.0,3.0,5.0,False
+2,Bedrijfstakken 1e digit,417400,O Openbaar bestuur en overheidsdiensten,2021,5.0,3.0,7.0,False
+2,Bedrijfstakken 1e digit,417400,O Openbaar bestuur en overheidsdiensten,2022,6.0,5.0,8.0,False
+2,Bedrijfstakken 1e digit,417400,O Openbaar bestuur en overheidsdiensten,2023,5.0,4.0,7.0,False
+2,Bedrijfstakken 1e digit,417400,O Openbaar bestuur en overheidsdiensten,2024,5.0,4.0,7.0,False
+2,Bedrijfstakken 1e digit,419000,P Onderwijs,2014,3.0,2.0,5.0,False
+2,Bedrijfstakken 1e digit,419000,P Onderwijs,2015,3.0,2.0,5.0,False
+2,Bedrijfstakken 1e digit,419000,P Onderwijs,2016,3.0,2.0,4.0,False
+2,Bedrijfstakken 1e digit,419000,P Onderwijs,2017,4.0,3.0,6.0,False
+2,Bedrijfstakken 1e digit,419000,P Onderwijs,2018,3.0,2.0,5.0,False
+2,Bedrijfstakken 1e digit,419000,P Onderwijs,2019,4.0,3.0,6.0,False
+2,Bedrijfstakken 1e digit,419000,P Onderwijs,2020,2.0,1.0,3.0,False
+2,Bedrijfstakken 1e digit,419000,P Onderwijs,2021,2.0,1.0,4.0,False
+2,Bedrijfstakken 1e digit,419000,P Onderwijs,2022,3.0,2.0,5.0,False
+2,Bedrijfstakken 1e digit,419000,P Onderwijs,2023,4.0,2.0,5.0,False
+2,Bedrijfstakken 1e digit,419000,P Onderwijs,2024,3.0,2.0,4.0,False
+2,Bedrijfstakken 1e digit,422400,Q Gezondheids- en welzijnszorg,2014,19.0,16.0,23.0,False
+2,Bedrijfstakken 1e digit,422400,Q Gezondheids- en welzijnszorg,2015,12.0,9.0,15.0,False
+2,Bedrijfstakken 1e digit,422400,Q Gezondheids- en welzijnszorg,2016,14.0,11.0,17.0,False
+2,Bedrijfstakken 1e digit,422400,Q Gezondheids- en welzijnszorg,2017,17.0,14.0,21.0,False
+2,Bedrijfstakken 1e digit,422400,Q Gezondheids- en welzijnszorg,2018,14.0,11.0,17.0,False
+2,Bedrijfstakken 1e digit,422400,Q Gezondheids- en welzijnszorg,2019,16.0,13.0,19.0,False
+2,Bedrijfstakken 1e digit,422400,Q Gezondheids- en welzijnszorg,2020,13.0,11.0,16.0,False
+2,Bedrijfstakken 1e digit,422400,Q Gezondheids- en welzijnszorg,2021,17.0,14.0,21.0,False
+2,Bedrijfstakken 1e digit,422400,Q Gezondheids- en welzijnszorg,2022,14.0,12.0,17.0,False
+2,Bedrijfstakken 1e digit,422400,Q Gezondheids- en welzijnszorg,2023,13.0,10.0,16.0,False
+2,Bedrijfstakken 1e digit,422400,Q Gezondheids- en welzijnszorg,2024,16.0,14.0,20.0,False
+3,Samentellingen bedrijfstakken 1e digit,300014,"R-U Cultuur, recreatie, overige diensten",2014,3.0,2.0,5.0,False
+3,Samentellingen bedrijfstakken 1e digit,300014,"R-U Cultuur, recreatie, overige diensten",2015,2.0,1.0,3.0,False
+3,Samentellingen bedrijfstakken 1e digit,300014,"R-U Cultuur, recreatie, overige diensten",2016,2.0,1.0,3.0,False
+3,Samentellingen bedrijfstakken 1e digit,300014,"R-U Cultuur, recreatie, overige diensten",2017,2.0,1.0,4.0,False
+3,Samentellingen bedrijfstakken 1e digit,300014,"R-U Cultuur, recreatie, overige diensten",2018,2.0,2.0,4.0,False
+3,Samentellingen bedrijfstakken 1e digit,300014,"R-U Cultuur, recreatie, overige diensten",2019,3.0,2.0,5.0,False
+3,Samentellingen bedrijfstakken 1e digit,300014,"R-U Cultuur, recreatie, overige diensten",2020,2.0,1.0,3.0,False
+3,Samentellingen bedrijfstakken 1e digit,300014,"R-U Cultuur, recreatie, overige diensten",2021,2.0,1.0,3.0,False
+3,Samentellingen bedrijfstakken 1e digit,300014,"R-U Cultuur, recreatie, overige diensten",2022,1.0,1.0,3.0,False
+3,Samentellingen bedrijfstakken 1e digit,300014,"R-U Cultuur, recreatie, overige diensten",2023,3.0,2.0,4.0,False
+3,Samentellingen bedrijfstakken 1e digit,300014,"R-U Cultuur, recreatie, overige diensten",2024,3.0,2.0,5.0,False
+2,Bedrijfstakken 1e digit,428100,"R Cultuur, sport en recreatie",2014,2.0,1.0,4.0,False
+2,Bedrijfstakken 1e digit,428100,"R Cultuur, sport en recreatie",2015,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,428100,"R Cultuur, sport en recreatie",2016,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,428100,"R Cultuur, sport en recreatie",2017,1.0,1.0,2.0,False
+2,Bedrijfstakken 1e digit,428100,"R Cultuur, sport en recreatie",2018,2.0,1.0,3.0,False
+2,Bedrijfstakken 1e digit,428100,"R Cultuur, sport en recreatie",2019,1.0,1.0,2.0,False
+2,Bedrijfstakken 1e digit,428100,"R Cultuur, sport en recreatie",2020,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,428100,"R Cultuur, sport en recreatie",2021,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,428100,"R Cultuur, sport en recreatie",2022,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,428100,"R Cultuur, sport en recreatie",2023,1.0,1.0,3.0,False
+2,Bedrijfstakken 1e digit,428100,"R Cultuur, sport en recreatie",2024,1.0,1.0,3.0,False
+2,Bedrijfstakken 1e digit,435500,S Overige dienstverlening,2014,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,435500,S Overige dienstverlening,2015,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,435500,S Overige dienstverlening,2016,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,435500,S Overige dienstverlening,2017,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,435500,S Overige dienstverlening,2018,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,435500,S Overige dienstverlening,2019,2.0,1.0,3.0,False
+2,Bedrijfstakken 1e digit,435500,S Overige dienstverlening,2020,1.0,0.0,2.0,False
+2,Bedrijfstakken 1e digit,435500,S Overige dienstverlening,2021,1.0,1.0,3.0,False
+2,Bedrijfstakken 1e digit,435500,S Overige dienstverlening,2022,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,435500,S Overige dienstverlening,2023,1.0,1.0,3.0,False
+2,Bedrijfstakken 1e digit,435500,S Overige dienstverlening,2024,1.0,1.0,2.0,False
+2,Bedrijfstakken 1e digit,440000,T Huishoudens,2014,,,,True
+2,Bedrijfstakken 1e digit,440000,T Huishoudens,2015,,,,True
+2,Bedrijfstakken 1e digit,440000,T Huishoudens,2016,,,,True
+2,Bedrijfstakken 1e digit,440000,T Huishoudens,2017,,,,True
+2,Bedrijfstakken 1e digit,440000,T Huishoudens,2018,,,,True
+2,Bedrijfstakken 1e digit,440000,T Huishoudens,2019,,,,True
+2,Bedrijfstakken 1e digit,440000,T Huishoudens,2020,,,,True
+2,Bedrijfstakken 1e digit,440000,T Huishoudens,2021,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,440000,T Huishoudens,2022,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,440000,T Huishoudens,2023,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,440000,T Huishoudens,2024,0.0,0.0,1.0,False
+2,Bedrijfstakken 1e digit,440900,U Extraterritoriale organisaties,2014,,,,True
+2,Bedrijfstakken 1e digit,440900,U Extraterritoriale organisaties,2015,,,,True
+2,Bedrijfstakken 1e digit,440900,U Extraterritoriale organisaties,2016,,,,True
+2,Bedrijfstakken 1e digit,440900,U Extraterritoriale organisaties,2017,,,,True
+2,Bedrijfstakken 1e digit,440900,U Extraterritoriale organisaties,2018,,,,True
+2,Bedrijfstakken 1e digit,440900,U Extraterritoriale organisaties,2019,,,,True
+2,Bedrijfstakken 1e digit,440900,U Extraterritoriale organisaties,2020,,,,True
+2,Bedrijfstakken 1e digit,440900,U Extraterritoriale organisaties,2021,,,,True
+2,Bedrijfstakken 1e digit,440900,U Extraterritoriale organisaties,2022,,,,True
+2,Bedrijfstakken 1e digit,440900,U Extraterritoriale organisaties,2023,,,,True
+2,Bedrijfstakken 1e digit,440900,U Extraterritoriale organisaties,2024,,,,True
+4,Bedrijfsgrootte,WN19044,Bedrijfsgrootte: 1 tot 10 werknemers,2014,10.0,7.0,13.0,False
+4,Bedrijfsgrootte,WN19044,Bedrijfsgrootte: 1 tot 10 werknemers,2015,9.0,7.0,12.0,False
+4,Bedrijfsgrootte,WN19044,Bedrijfsgrootte: 1 tot 10 werknemers,2016,10.0,8.0,13.0,False
+4,Bedrijfsgrootte,WN19044,Bedrijfsgrootte: 1 tot 10 werknemers,2017,9.0,7.0,12.0,False
+4,Bedrijfsgrootte,WN19044,Bedrijfsgrootte: 1 tot 10 werknemers,2018,11.0,9.0,13.0,False
+4,Bedrijfsgrootte,WN19044,Bedrijfsgrootte: 1 tot 10 werknemers,2019,10.0,8.0,13.0,False
+4,Bedrijfsgrootte,WN19044,Bedrijfsgrootte: 1 tot 10 werknemers,2020,10.0,8.0,12.0,False
+4,Bedrijfsgrootte,WN19044,Bedrijfsgrootte: 1 tot 10 werknemers,2021,9.0,7.0,12.0,False
+4,Bedrijfsgrootte,WN19044,Bedrijfsgrootte: 1 tot 10 werknemers,2022,9.0,7.0,12.0,False
+4,Bedrijfsgrootte,WN19044,Bedrijfsgrootte: 1 tot 10 werknemers,2023,8.0,6.0,11.0,False
+4,Bedrijfsgrootte,WN19044,Bedrijfsgrootte: 1 tot 10 werknemers,2024,8.0,6.0,10.0,False
+4,Bedrijfsgrootte,WN19052,Bedrijfsgrootte: 10 tot 50 werknemers,2014,29.0,24.0,34.0,False
+4,Bedrijfsgrootte,WN19052,Bedrijfsgrootte: 10 tot 50 werknemers,2015,22.0,19.0,27.0,False
+4,Bedrijfsgrootte,WN19052,Bedrijfsgrootte: 10 tot 50 werknemers,2016,23.0,19.0,27.0,False
+4,Bedrijfsgrootte,WN19052,Bedrijfsgrootte: 10 tot 50 werknemers,2017,28.0,24.0,33.0,False
+4,Bedrijfsgrootte,WN19052,Bedrijfsgrootte: 10 tot 50 werknemers,2018,25.0,22.0,29.0,False
+4,Bedrijfsgrootte,WN19052,Bedrijfsgrootte: 10 tot 50 werknemers,2019,25.0,22.0,29.0,False
+4,Bedrijfsgrootte,WN19052,Bedrijfsgrootte: 10 tot 50 werknemers,2020,25.0,22.0,29.0,False
+4,Bedrijfsgrootte,WN19052,Bedrijfsgrootte: 10 tot 50 werknemers,2021,21.0,18.0,25.0,False
+4,Bedrijfsgrootte,WN19052,Bedrijfsgrootte: 10 tot 50 werknemers,2022,27.0,23.0,31.0,False
+4,Bedrijfsgrootte,WN19052,Bedrijfsgrootte: 10 tot 50 werknemers,2023,27.0,23.0,31.0,False
+4,Bedrijfsgrootte,WN19052,Bedrijfsgrootte: 10 tot 50 werknemers,2024,27.0,24.0,31.0,False
+4,Bedrijfsgrootte,WN19057,Bedrijfsgrootte: 50 tot 250 werknemers,2014,26.0,22.0,31.0,False
+4,Bedrijfsgrootte,WN19057,Bedrijfsgrootte: 50 tot 250 werknemers,2015,23.0,20.0,28.0,False
+4,Bedrijfsgrootte,WN19057,Bedrijfsgrootte: 50 tot 250 werknemers,2016,26.0,22.0,30.0,False
+4,Bedrijfsgrootte,WN19057,Bedrijfsgrootte: 50 tot 250 werknemers,2017,30.0,26.0,35.0,False
+4,Bedrijfsgrootte,WN19057,Bedrijfsgrootte: 50 tot 250 werknemers,2018,22.0,19.0,26.0,False
+4,Bedrijfsgrootte,WN19057,Bedrijfsgrootte: 50 tot 250 werknemers,2019,29.0,26.0,34.0,False
+4,Bedrijfsgrootte,WN19057,Bedrijfsgrootte: 50 tot 250 werknemers,2020,20.0,17.0,24.0,False
+4,Bedrijfsgrootte,WN19057,Bedrijfsgrootte: 50 tot 250 werknemers,2021,24.0,20.0,28.0,False
+4,Bedrijfsgrootte,WN19057,Bedrijfsgrootte: 50 tot 250 werknemers,2022,25.0,22.0,29.0,False
+4,Bedrijfsgrootte,WN19057,Bedrijfsgrootte: 50 tot 250 werknemers,2023,24.0,20.0,27.0,False
+4,Bedrijfsgrootte,WN19057,Bedrijfsgrootte: 50 tot 250 werknemers,2024,21.0,18.0,24.0,False
+4,Bedrijfsgrootte,WN19067,Bedrijfsgrootte: 250 tot 500 werknemers,2014,7.0,5.0,10.0,False
+4,Bedrijfsgrootte,WN19067,Bedrijfsgrootte: 250 tot 500 werknemers,2015,5.0,4.0,7.0,False
+4,Bedrijfsgrootte,WN19067,Bedrijfsgrootte: 250 tot 500 werknemers,2016,8.0,6.0,10.0,False
+4,Bedrijfsgrootte,WN19067,Bedrijfsgrootte: 250 tot 500 werknemers,2017,6.0,5.0,9.0,False
+4,Bedrijfsgrootte,WN19067,Bedrijfsgrootte: 250 tot 500 werknemers,2018,9.0,7.0,12.0,False
+4,Bedrijfsgrootte,WN19067,Bedrijfsgrootte: 250 tot 500 werknemers,2019,8.0,6.0,10.0,False
+4,Bedrijfsgrootte,WN19067,Bedrijfsgrootte: 250 tot 500 werknemers,2020,6.0,5.0,9.0,False
+4,Bedrijfsgrootte,WN19067,Bedrijfsgrootte: 250 tot 500 werknemers,2021,8.0,6.0,11.0,False
+4,Bedrijfsgrootte,WN19067,Bedrijfsgrootte: 250 tot 500 werknemers,2022,7.0,5.0,9.0,False
+4,Bedrijfsgrootte,WN19067,Bedrijfsgrootte: 250 tot 500 werknemers,2023,6.0,4.0,8.0,False
+4,Bedrijfsgrootte,WN19067,Bedrijfsgrootte: 250 tot 500 werknemers,2024,8.0,6.0,11.0,False
+4,Bedrijfsgrootte,WN19069,Bedrijfsgrootte: 500 werknemers of meer,2014,16.0,13.0,20.0,False
+4,Bedrijfsgrootte,WN19069,Bedrijfsgrootte: 500 werknemers of meer,2015,13.0,10.0,16.0,False
+4,Bedrijfsgrootte,WN19069,Bedrijfsgrootte: 500 werknemers of meer,2016,14.0,11.0,17.0,False
+4,Bedrijfsgrootte,WN19069,Bedrijfsgrootte: 500 werknemers of meer,2017,19.0,16.0,23.0,False
+4,Bedrijfsgrootte,WN19069,Bedrijfsgrootte: 500 werknemers of meer,2018,24.0,20.0,27.0,False
+4,Bedrijfsgrootte,WN19069,Bedrijfsgrootte: 500 werknemers of meer,2019,20.0,17.0,23.0,False
+4,Bedrijfsgrootte,WN19069,Bedrijfsgrootte: 500 werknemers of meer,2020,15.0,13.0,18.0,False
+4,Bedrijfsgrootte,WN19069,Bedrijfsgrootte: 500 werknemers of meer,2021,20.0,16.0,23.0,False
+4,Bedrijfsgrootte,WN19069,Bedrijfsgrootte: 500 werknemers of meer,2022,17.0,14.0,20.0,False
+4,Bedrijfsgrootte,WN19069,Bedrijfsgrootte: 500 werknemers of meer,2023,20.0,17.0,24.0,False
+4,Bedrijfsgrootte,WN19069,Bedrijfsgrootte: 500 werknemers of meer,2024,21.0,18.0,24.0,False
+4,Bedrijfsgrootte,WN99999,Bedrijfsgrootte: aantal onbekend,2014,1.0,0.0,2.0,False
+4,Bedrijfsgrootte,WN99999,Bedrijfsgrootte: aantal onbekend,2015,0.0,0.0,1.0,False
+4,Bedrijfsgrootte,WN99999,Bedrijfsgrootte: aantal onbekend,2016,0.0,0.0,1.0,False
+4,Bedrijfsgrootte,WN99999,Bedrijfsgrootte: aantal onbekend,2017,1.0,0.0,2.0,False
+4,Bedrijfsgrootte,WN99999,Bedrijfsgrootte: aantal onbekend,2018,0.0,0.0,1.0,False
+4,Bedrijfsgrootte,WN99999,Bedrijfsgrootte: aantal onbekend,2019,0.0,0.0,1.0,False
+4,Bedrijfsgrootte,WN99999,Bedrijfsgrootte: aantal onbekend,2020,0.0,0.0,1.0,False
+4,Bedrijfsgrootte,WN99999,Bedrijfsgrootte: aantal onbekend,2021,0.0,0.0,1.0,False
+4,Bedrijfsgrootte,WN99999,Bedrijfsgrootte: aantal onbekend,2022,0.0,0.0,1.0,False
+4,Bedrijfsgrootte,WN99999,Bedrijfsgrootte: aantal onbekend,2023,0.0,0.0,1.0,False
+4,Bedrijfsgrootte,WN99999,Bedrijfsgrootte: aantal onbekend,2024,0.0,0.0,1.0,False

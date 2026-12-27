@@ -1,0 +1,137 @@
+{
+  "task": "B-42",
+  "date": "2026-12-27",
+  "journal": "Annals of Work Exposures and Health",
+  "issn": "2398-7308",
+  "selection_rule": "at least 3 target-journal articles, directly relevant, DOI verified, cited substantively in text; 6 selected (refs 12-17)",
+  "n_selected": 6,
+  "all_verified": true,
+  "retraction_watch_result": "15 manuscript DOIs checked 2026-12-27: 0 retracted/concern/corrected; 10.1093/annweh/wxx094 changed unknown->clear; clear is absence of a registered notice, not proof of validity.",
+  "records": [
+    {
+      "doi": "10.1093/annweh/wxy009",
+      "first_author": "Schenk",
+      "authors": [
+        "Schenk Linda",
+        "Öberg Mattias"
+      ],
+      "year": 2018,
+      "title": "Comparing Data from the Poisons Information Centre with Employers’ Accident Reports Reveal Under-Recognized Hazards at the Workplace",
+      "journal": "Annals of Work Exposures and Health",
+      "volume": "62",
+      "issue": "5",
+      "pages": "517-529",
+      "reference_verify": "VERIFIED (Crossref DOI resolves; title and year match)",
+      "retraction_status": "clear",
+      "retraction_note": "Crossref has no registered retraction/concern/correction notice; clear is absence of a registered notice, not proof of validity."
+    },
+    {
+      "doi": "10.1093/annweh/wxy023",
+      "first_author": "Fouquet",
+      "authors": [
+        "Fouquet Natacha",
+        "Bodin Julie",
+        "Chazelle Emilie",
+        "Descatha Alexis",
+        "Roquelaure Yves"
+      ],
+      "year": 2018,
+      "title": "Use of Multiple Data Sources for Surveillance of Work-Related Chronic Low-Back Pain and Disc-Related Sciatica in a French Region",
+      "journal": "Annals of Work Exposures and Health",
+      "volume": "62",
+      "issue": "5",
+      "pages": "530-546",
+      "reference_verify": "VERIFIED (Crossref DOI resolves; title and year match)",
+      "retraction_status": "clear",
+      "retraction_note": "Crossref has no registered retraction/concern/correction notice; clear is absence of a registered notice, not proof of validity."
+    },
+    {
+      "doi": "10.1093/annweh/wxx094",
+      "first_author": "Pulido",
+      "authors": [
+        "Pulido Jean A",
+        "Barrero Lope H",
+        "Mathiassen Svend Erik",
+        "Dennerlein Jack T"
+      ],
+      "year": 2018,
+      "title": "Correctness of Self-Reported Task Durations: A Systematic Review",
+      "journal": "Annals of Work Exposures and Health",
+      "volume": "62",
+      "issue": "1",
+      "pages": "1-16",
+      "reference_verify": "VERIFIED (Crossref DOI resolves; title and year match)",
+      "retraction_status": "clear",
+      "retraction_note": "Crossref has no registered retraction/concern/correction notice; clear is absence of a registered notice, not proof of validity."
+    },
+    {
+      "doi": "10.1093/annweh/wxac002",
+      "first_author": "Mueller",
+      "authors": [
+        "Mueller William",
+        "Jones Kate",
+        "Mohamed Hani",
+        "Bennett Neil",
+        "Harding Anne-Helen",
+        "Frost Gillian",
+        "Povey Andrew",
+        "Basinas Ioannis",
+        "Kromhout Hans",
+        "van Tongeren Martie",
+        "Fuhrimann Samuel",
+        "Galea Karen S"
+      ],
+      "year": 2022,
+      "title": "Recall of exposure in UK farmers and pesticide applicators: trends with follow-up time",
+      "journal": "Annals of Work Exposures and Health",
+      "volume": "66",
+      "issue": "6",
+      "pages": "754-767",
+      "reference_verify": "VERIFIED (Crossref DOI resolves; title and year match)",
+      "retraction_status": "clear",
+      "retraction_note": "Crossref has no registered retraction/concern/correction notice; clear is absence of a registered notice, not proof of validity."
+    },
+    {
+      "doi": "10.1093/annweh/wxaa060",
+      "first_author": "Hurtado",
+      "authors": [
+        "Hurtado David",
+        "Greenspan Leah",
+        "Vogt Michael",
+        "Mansfield Layla",
+        "Olson Ryan"
+      ],
+      "year": 2020,
+      "title": "Does Experiencing an Injury Claim Impact Small Construction Company Leaders’ Participation in a Fall Protection Survey?",
+      "journal": "Annals of Work Exposures and Health",
+      "volume": "64",
+      "issue": "8",
+      "pages": "897-902",
+      "reference_verify": "VERIFIED (Crossref DOI resolves; title and year match)",
+      "retraction_status": "clear",
+      "retraction_note": "Crossref has no registered retraction/concern/correction notice; clear is absence of a registered notice, not proof of validity."
+    },
+    {
+      "doi": "10.1093/annweh/wxaa015",
+      "first_author": "Ngabirano",
+      "authors": [
+        "Ngabirano Laure",
+        "Fadel Marc",
+        "Leclerc Annette",
+        "Evanoff Bradley A",
+        "Dale Ann Marie",
+        "Roquelaure Yves",
+        "Descatha Alexis"
+      ],
+      "year": 2020,
+      "title": "Comparison Between a Job-Exposure Matrix (JEM) Score and Self-Reported Exposures for Carrying Heavy Loads Over the Working Lifetime in the CONSTANCES Cohort",
+      "journal": "Annals of Work Exposures and Health",
+      "volume": "64",
+      "issue": "4",
+      "pages": "455-460",
+      "reference_verify": "VERIFIED (Crossref DOI resolves; title and year match)",
+      "retraction_status": "clear",
+      "retraction_note": "Crossref has no registered retraction/concern/correction notice; clear is absence of a registered notice, not proof of validity."
+    }
+  ]
+}

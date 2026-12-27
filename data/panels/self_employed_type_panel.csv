@@ -1,0 +1,31 @@
+key,title,year,value,lo,hi,missing
+2021390,Zelfstandig ondernemer (totaal),2015,2.1,1.7,2.6,False
+2021390,Zelfstandig ondernemer (totaal),2017,2.1,1.7,2.6,False
+2021390,Zelfstandig ondernemer (totaal),2019,2.1,1.7,2.5,False
+2021390,Zelfstandig ondernemer (totaal),2021,1.8,1.5,2.2,False
+2021390,Zelfstandig ondernemer (totaal),2023,1.9,1.6,2.4,False
+2021390,Zelfstandig ondernemer (totaal),2025,2.2,1.8,2.7,False
+2021391,Zelfstandig ondernemer zonder personeel,2015,2.2,1.7,2.8,False
+2021391,Zelfstandig ondernemer zonder personeel,2017,2.2,1.7,2.7,False
+2021391,Zelfstandig ondernemer zonder personeel,2019,2.1,1.7,2.6,False
+2021391,Zelfstandig ondernemer zonder personeel,2021,1.9,1.6,2.4,False
+2021391,Zelfstandig ondernemer zonder personeel,2023,2.0,1.6,2.4,False
+2021391,Zelfstandig ondernemer zonder personeel,2025,2.3,1.8,2.8,False
+2000001,Zelfstandig ondernemer z.p.-eigen arbeid,2015,1.9,1.4,2.6,False
+2000001,Zelfstandig ondernemer z.p.-eigen arbeid,2017,2.0,1.5,2.6,False
+2000001,Zelfstandig ondernemer z.p.-eigen arbeid,2019,2.0,1.5,2.6,False
+2000001,Zelfstandig ondernemer z.p.-eigen arbeid,2021,1.9,1.5,2.4,False
+2000001,Zelfstandig ondernemer z.p.-eigen arbeid,2023,1.8,1.4,2.3,False
+2000001,Zelfstandig ondernemer z.p.-eigen arbeid,2025,2.3,1.8,2.9,False
+2000002,Zelfstandig ondernemer z.p.-producten,2015,3.0,2.0,4.4,False
+2000002,Zelfstandig ondernemer z.p.-producten,2017,2.7,1.8,4.1,False
+2000002,Zelfstandig ondernemer z.p.-producten,2019,2.5,1.6,3.7,False
+2000002,Zelfstandig ondernemer z.p.-producten,2021,2.1,1.5,3.1,False
+2000002,Zelfstandig ondernemer z.p.-producten,2023,2.7,1.9,3.9,False
+2000002,Zelfstandig ondernemer z.p.-producten,2025,2.2,1.4,3.6,False
+2021392,Zelfstandig ondernemer met personeel,2015,1.7,1.0,2.9,False
+2021392,Zelfstandig ondernemer met personeel,2017,1.6,1.0,2.4,False
+2021392,Zelfstandig ondernemer met personeel,2019,1.9,1.2,3.0,False
+2021392,Zelfstandig ondernemer met personeel,2021,1.3,0.8,2.1,False
+2021392,Zelfstandig ondernemer met personeel,2023,1.8,1.2,2.9,False
+2021392,Zelfstandig ondernemer met personeel,2025,2.0,1.2,3.4,False

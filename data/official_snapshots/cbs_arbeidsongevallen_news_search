@@ -1,0 +1,1193 @@
+<!doctype html>
+<html lang="nl-NL" class="no-js">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Zoeken | CBS</title>
+    <meta name="DCTERMS:identifier" title="XSD.anyURI" content="https://www.cbs.nl/nl-nl/zoeken?q=arbeidsongevallen" />
+    <meta name="DCTERMS.title" content="Zoeken" />
+    <meta name="DCTERMS.type" title="OVERHEID.Informatietype" content="webpagina" />
+    <meta name="DCTERMS.language" title="XSD.language" content="nl-NL" />
+    <meta name="DCTERMS.authority" title="OVERHEID.Organisatie" content="Centraal Bureau voor de Statistiek" />
+    <meta name="DCTERMS.creator" title="OVERHEID.Organisatie" content="Centraal Bureau voor de Statistiek" />
+    <meta name="DCTERMS.modified" title="XSD.dateTime" content="2026-04-16T16:10:53+02:00" />
+    <meta name="DCTERMS.temporal" content="" />
+    <meta name="DCTERMS.spatial" title="OVERHEID.Koninkrijksdeel" content="Nederland" />
+    <meta name="description" />
+    <meta name="generator" content="CBS Website, Versie 1.2.0.0" />
+    <meta name="keywords" content="" />
+    <meta name="robots" content="" />
+
+    <link rel="canonical" href="https://www.cbs.nl/nl-nl/zoeken" />
+    <!-- prefetch dns lookups -->
+    <link rel="dns-prefetch" href="//cdn.cbs.nl" />
+    <link rel="dns-prefetch" href="//cdnjs.cloudflare.com" />
+    <link rel="dns-prefetch" href="//code.highcharts.com" />
+    <link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+
+    <!-- preload fonts -->
+    <link rel="preload" href="//cdn.cbs.nl/cdn/fonts/soho-medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="//cdn.cbs.nl/cdn/fonts/akko-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="//cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/fonts/fontawesome-webfont.woff2?v=4.7.0" as="font" type="font/woff2" crossorigin>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="https://cdn.cbs.nl/cdn/images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://cdn.cbs.nl/cdn/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://cdn.cbs.nl/cdn/images/favicon-16x16.png">
+    <link rel="manifest" href="https://cdn.cbs.nl/cdn/images/site.webmanifest">
+    <link rel="mask-icon" href="https://cdn.cbs.nl/cdn/images/safari-pinned-tab.svg" color="#00a1cd">
+    <link rel="shortcut icon prefetch" href="https://cdn.cbs.nl/cdn/images/favicon.ico">
+    <link rel="me" href="https://social.overheid.nl/@CBSstatistiek">
+    <meta name="msapplication-TileColor" content="#271d6c">
+    <meta name="msapplication-config" content="https://cdn.cbs.nl/cdn/images/browserconfig.xml">
+    <meta name="theme-color" content="#00A1CD" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="cbs.nl" />
+    <meta name="twitter:site:id" content="statistiekcbs" />
+    <meta property="og:image" content="https://cdn.cbs.nl/cdn/images/cbs-ingang-heerlen.jpg" />
+    <meta property="og:title" content="Zoeken" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.cbs.nl/nl-nl/zoeken?q=arbeidsongevallen" />
+    <meta property="og:locale" content="nl_NL">
+    <meta property="og:site_name" content="Centraal Bureau voor de Statistiek" />
+    <meta property="og:description" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://www.cbs.nl/content/css-v5/cbs.min.css" />
+    <link rel="stylesheet" href="https://www.cbs.nl/content/css-v5/cbs-print.min.css" media="print" />
+    <script nonce="r8zHxsq3ipGxDQLbKAeO/xs1DNxWWrd3W5tzCPxqLSU=">
+        document.documentElement.classList.remove("no-js");
+    </script>
+    <script nonce="r8zHxsq3ipGxDQLbKAeO/xs1DNxWWrd3W5tzCPxqLSU=" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg==" crossorigin="anonymous"></script>
+    <noscript>
+        <style nonce="r8zHxsq3ipGxDQLbKAeO/xs1DNxWWrd3W5tzCPxqLSU=">
+            .collapse {
+                display: block;
+            }
+
+            .highchartContainerClass, .if-collapsed {
+                display: none;
+            }
+        </style>
+    </noscript>
+<script nonce="r8zHxsq3ipGxDQLbKAeO/xs1DNxWWrd3W5tzCPxqLSU=" type="text/javascript">
+window.dataLayer = window.dataLayer || [];
+window.dataLayer.push({
+nonce: "r8zHxsq3ipGxDQLbKAeO/xs1DNxWWrd3W5tzCPxqLSU=",
+"ftg_type": "navigator",
+"section": "search",
+"language": "nl-NL",
+"sitecore_id": "",
+"template_name": "Serp",
+"search_term": "arbeidsongevallen",
+"search_exact": "False",
+"search_result": "108",
+"search_filter_type": "",
+"search_filter_date_range": "all periods",
+"search_filter_date_start": "01-01-0001",
+"search_filter_date_end": "31-12-9999",
+"search_sortorder": "relevance",
+"search_page_index": "1"
+});  </script>
+</head>
+<body class="">
+    <!--PIWIK-->
+<script nonce="r8zHxsq3ipGxDQLbKAeO/xs1DNxWWrd3W5tzCPxqLSU=" type="text/javascript">
+(function(window, document, dataLayerName, id) {
+window[dataLayerName]=window[dataLayerName]||[],window[dataLayerName].push({start:(new Date).getTime(),event:"stg.start"});var scripts=document.getElementsByTagName('script')[0],tags=document.createElement('script');
+function stgCreateCookie(a,b,c){var d="";if(c){var e=new Date;e.setTime(e.getTime()+24*c*60*60*1e3),d="; expires="+e.toUTCString();f="; SameSite=Strict"}document.cookie=a+"="+b+d+"; path=/"}
+var isStgDebug=(window.location.href.match("stg_debug")||document.cookie.match("stg_debug"))&&!window.location.href.match("stg_disable_debug");stgCreateCookie("stg_debug",isStgDebug?1:"",isStgDebug?14:-1);
+var qP=[];dataLayerName!=="dataLayer"&&qP.push("data_layer_name="+dataLayerName),qP.push("use_secure_cookies"),isStgDebug&&qP.push("stg_debug");var qPString=qP.length>0?("?"+qP.join("&")):"";
+tags.async=!0,tags.src="//cbs.containers.piwik.pro/"+id+".js"+qPString,scripts.parentNode.insertBefore(tags,scripts);
+!function(a,n,i){a[n]=a[n]||{};for(var c=0;c<i.length;c++)!function(i){a[n][i]=a[n][i]||{},a[n][i].api=a[n][i].api||function(){var a=[].slice.call(arguments,0);"string"==typeof a[0]&&window[dataLayerName].push({event:n+"."+i+":"+a[0],parameters:[].slice.call(arguments,1)})}}(i[c])}(window,"ppms",["tm","cm"]);
+})(window, document, 'dataLayer', '7cd61318-6d21-4775-b1b2-64ec78d416e1');
+</script>
+
+    <a class="visually-hidden-focusable" href="#main">Ga naar hoofdinhoud</a>
+
+    
+<div id="nav-header" class="container px-3">
+    <nav class="navbar navbar-expand-lg flex-wrap pt-3">
+        <div class="container-fluid px-0">
+            <div>
+                <a href="/nl-nl" title="CBS home" class="navbar-brand ms-auto pb-0">
+                    <img class="d-inline-block navbar-brand-logo"  src="https://cdn.cbs.nl/icons/navigation/cbs-logo-brand-nl.svg" alt="Centraal Bureau voor de Statistiek" />
+                </a>
+            </div>
+            <div>
+                <button id="hamburger-button" type="button" class="navbar-toggler navbar-right collapsed mt-2" data-bs-toggle="collapse" data-bs-target="#nav-mainmenu" aria-expanded="false" aria-controls="nav-mainmenu">
+                    <span id="hamburger-open-icon" class="ci ci-hamburger"><span class="visually-hidden">Toon navigatie menu</span></span>
+                    <span id="hamburger-close-icon" class="ci ci-close d-none"><span class="visually-hidden">Sluit navigatie menu</span></span>
+                </button>
+            </div>
+            <div id="search-bar" class="d-flex justify-content-center col-12 col-lg-8 px-0 px-lg-4 pt-3">
+                <form id="navigation-search" action="/nl-nl/zoeken" class="col-12 px-0 pb-2 pt-lg-2 pb-lg-0">
+                    <div class="input-group flex-fill">
+                        <span id="close-search-icon" class="d-none">
+                            <i class="ci ci-back mt-2" title="terug"></i>
+                        </span>
+                        <label for="searchfield-input" class="d-none">Waar ben je naar op zoek? </label>
+                        <input id="searchfield-input" name="q" class="form-control mb-lg-0" type="search" placeholder="Waar ben je naar op zoek? " aria-label="Waar ben je naar op zoek? " value="arbeidsongevallen">
+                        <button type="submit" class="search-input-icon" id="search-icon" title="Zoeken">
+                            <span class="fa fa-search" aria-hidden="true"></span>
+                            <span class="visually-hidden">Waar ben je naar op zoek? </span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+            <div class="navbar-right d-none d-lg-block ms-auto mt-lg-4">
+                <a href="/en-gb/search" lang="en" hreflang="en">English</a>
+            </div>
+            <div class="d-block col-12 px-0 ps-lg-0">
+                <div id="nav-mainmenu" class="collapse navbar-collapse fake-modal-body ps-0 pt-3 pt-lg-4">
+                    <ul id="collapsible-menu" class="navbar-nav me-auto col-12">
+                                <li aria-haspopup="true" class="nav-item has-submenu pe-lg-4 collapsed" data-bs-toggle="collapse" data-bs-target="#dropdown-submenu-0" aria-expanded="false">
+                                    <a href="/nl-nl/cijfers">Cijfers</a>
+                                            <button type="button" aria-label="submenu Cijfers" class="d-lg-none float-end">
+                                                <i class="fa fa-chevron-down pt-1"></i>
+                                            </button>
+                                            <ul id="dropdown-submenu-0" class="submenu dropdown-menu collapse mt-1" aria-expanded="false" data-bs-parent="#collapsible-menu">
+                                                    <li class="dropdown-item">
+                                                        <a href="https://opendata.cbs.nl/StatLine/">StatLine</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/cijfers/statline/vernieuwing-statline">Vernieuwing StatLine</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/cijfers/statline/info-over-statline">Info over StatLine</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/cijfers/statline/statline-voor-samenwerkingspartners">StatLine voor samenwerkingspartners</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/onze-diensten/open-data/statline-als-open-data">Open data</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/onze-diensten/maatwerk-en-microdata/publicaties/recent">Aanvullend statistisch onderzoek</a>
+                                                    </li>
+                                            </ul>
+                                </li>
+                                <li aria-haspopup="true" class="nav-item has-submenu pe-lg-4 collapsed" data-bs-toggle="collapse" data-bs-target="#dropdown-submenu-1" aria-expanded="false">
+                                    <a href="/nl-nl/arbeid-en-inkomen">Arbeid en inkomen</a>
+                                            <button type="button" aria-label="submenu Arbeid en inkomen" class="d-lg-none float-end">
+                                                <i class="fa fa-chevron-down pt-1"></i>
+                                            </button>
+                                            <ul id="dropdown-submenu-1" class="submenu dropdown-menu collapse mt-1" aria-expanded="false" data-bs-parent="#collapsible-menu">
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/arbeid-en-inkomen/arbeid-en-sociale-zekerheid">Arbeid en sociale zekerheid</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/arbeid-en-inkomen/inkomen-en-bestedingen">Inkomen en bestedingen</a>
+                                                    </li>
+                                            </ul>
+                                </li>
+                                <li aria-haspopup="true" class="nav-item has-submenu pe-lg-4 collapsed" data-bs-toggle="collapse" data-bs-target="#dropdown-submenu-2" aria-expanded="false">
+                                    <a href="/nl-nl/economie">Economie</a>
+                                            <button type="button" aria-label="submenu Economie" class="d-lg-none float-end">
+                                                <i class="fa fa-chevron-down pt-1"></i>
+                                            </button>
+                                            <ul id="dropdown-submenu-2" class="submenu dropdown-menu collapse mt-1" aria-expanded="false" data-bs-parent="#collapsible-menu">
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/economie/bedrijven">Bedrijven</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/economie/bouwen-en-wonen">Bouwen en wonen</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/economie/financiele-en-zakelijke-diensten">Financiële en zakelijke diensten</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/economie/handel-en-horeca">Handel en horeca</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/economie/industrie-en-energie">Industrie en energie</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/economie/internationale-handel">Internationale handel</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/economie/landbouw">Landbouw</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/economie/macro-economie">Macro-economie</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/economie/overheid-en-politiek">Overheid en politiek</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/economie/prijzen">Prijzen</a>
+                                                    </li>
+                                            </ul>
+                                </li>
+                                <li aria-haspopup="true" class="nav-item has-submenu pe-lg-4 collapsed" data-bs-toggle="collapse" data-bs-target="#dropdown-submenu-3" aria-expanded="false">
+                                    <a href="/nl-nl/maatschappij">Maatschappij</a>
+                                            <button type="button" aria-label="submenu Maatschappij" class="d-lg-none float-end">
+                                                <i class="fa fa-chevron-down pt-1"></i>
+                                            </button>
+                                            <ul id="dropdown-submenu-3" class="submenu dropdown-menu collapse mt-1" aria-expanded="false" data-bs-parent="#collapsible-menu">
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/maatschappij/bevolking">Bevolking</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/maatschappij/gezondheid-en-welzijn">Gezondheid en welzijn</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/maatschappij/natuur-en-milieu">Natuur en milieu</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/maatschappij/onderwijs">Onderwijs</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/maatschappij/veiligheid-en-recht">Veiligheid en recht</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/maatschappij/verkeer-en-vervoer">Verkeer en vervoer</a>
+                                                    </li>
+                                                    <li class="dropdown-item">
+                                                        <a href="/nl-nl/maatschappij/vrije-tijd-en-cultuur">Vrije tijd en cultuur</a>
+                                                    </li>
+                                            </ul>
+                                </li>
+                                <li aria-haspopup="false" class="nav-item  pe-lg-4 collapsed" data-bs-toggle="collapse" data-bs-target="#dropdown-submenu-4" aria-expanded="false">
+                                    <a href="/nl-nl/dossier/nederland-regionaal">Regio</a>
+                                </li>
+                                <li aria-haspopup="false" class="nav-item  pe-lg-4 collapsed" data-bs-toggle="collapse" data-bs-target="#dropdown-submenu-5" aria-expanded="false">
+                                    <a href="/nl-nl/over-ons">Over ons</a>
+                                </li>
+                        <li class="d-lg-none nav-item">
+                            <a href="/en-gb/search" lang="en" hreflang="en">Taal: English (EN)</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <nav aria-label="breadcrumb">
+        <div class="container-fluid breadcrumb-div px-0 pt-lg-3">
+            <ol class="breadcrumb d-none d-lg-flex" id="breadcrumb-desktop">
+                        <li class="breadcrumb-item d-flex">
+                            <a href="https://www.cbs.nl/nl-nl">Home</a>
+                        </li>
+            </ol>
+            <div class="d-lg-none pb-2">
+                <ol class="list-unstyled mb-0" id="breadcrumb-mobile">
+                    <li class="breadcrumb-item d-flex">
+                        <i class="ci-chevron-left pe-2"></i>
+                        <a href="https://www.cbs.nl/nl-nl">Home</a>
+                    </li>
+                </ol>
+            </div>
+        </div>
+    </nav>
+<script nonce="r8zHxsq3ipGxDQLbKAeO/xs1DNxWWrd3W5tzCPxqLSU=" type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "BreadcrumbList",
+	"itemListElement": [
+		{"@type": "ListItem", "position":1, "name":"Home", "item":"https://www.cbs.nl/nl-nl"}
+	]
+}
+</script>
+</div>
+    <div class="container container-content container- no-js search-layout">
+    <div class="row">
+        <main id="main" role="main" class="col-12 px-3 pb-5" tabindex="-1">
+            
+<!-- Cerberus API v2_0 -->
+
+<h1 class="visually-hidden header-searchresults">Zoekresultaten</h1>
+    <div class="row">
+        <div class="col-12 d-lg-none search-result-info">
+            <strong>108 resultaten</strong> voor arbeidsongevallen
+        </div>
+        <div class="col-12 col-lg-3">
+                <div class="d-block d-lg-none mt-4">
+    <button id="filterbox-button" data-bs-toggle="collapse" data-bs-target="#filterbox" aria-expanded="false" aria-controls="filterbox" class="collapsed btn btn-primary me-0 mb-0">
+        <i class="fa fa-sliders" aria-hidden="true"></i>Filteren
+    </button>
+</div>
+<div id="filterbox" class="fake-modal collapse dont-collapse-lg">
+    <div class="filter item-search">
+        <div class="fake-modal-content">
+            <div class="fake-modal-header text-center d-lg-none py-3">
+                <h2 class="fake-modal-title w-100 py-1" id="labelFilterModal">Filteren en sorteren</h2>
+                <button type="button" class="btn-close close-fake-modal" data-bs-dismiss="fake-modal" aria-label="sluiten">
+                    <span class="ci ci-close"></span>
+                </button>
+            </div>
+            <form id="filterform" method="get">
+                <div class="fake-modal-body ps-lg-0">
+                    <input type="hidden" name="q" value="arbeidsongevallen" />
+                    <div class="filter-buttons">
+                            <div class="row">
+                                <div class="col">
+                                    <span class="filterheader mb-lg-2">Type</span><a class="ms-3" tabindex="0" href="#" data-bs-toggle="modal" data-bs-target="#typeExplanation" role="button" aria-expanded="false" aria-controls="typeExplanation">Uitleg</a>
+                                    <div class="modal" id="typeExplanation" data-bs-backdrop="false" data-keyboard="true" tabindex="-1" aria-labelledby="title-label" aria-hidden="true">
+                                        <div class="modal-dialog">
+                                        <div class="modal-content">
+                                            <div class="modal-header border-bottom-0">
+                                                <h5 class="modal-title" id="title-label">Type</h5>
+                                                    <button type="button" class="btn-close close-modal" data-bs-dismiss="modal" aria-label="sluiten">
+                                                    <span aria-hidden="true" class="ci ci-close"></span>
+                                                </button>
+                                            </div>
+                                            <div class="modal-body pt-2">
+                                                <div class="py-2">
+                                                    <div class="font-weight-bold">Cijfers</div>
+                                                    <div>Cijfers in tabellen op StatLine, de databank van het CBS, en resultaten van aanvullend statistisch onderzoek.</div>
+                                                </div>
+                                                <div class="py-2">
+                                                    <div class="font-weight-bold">Artikelen</div>
+                                                    <div>Korte nieuwsberichten over de onderzoeksresultaten en diverse achtergrondartikelen.</div>
+                                                </div>
+                                                <div class="py-2">
+                                                    <div class="font-weight-bold">Publicaties</div>
+                                                    <div>Langere publicaties, vaak met een jaarlijks terugkerend karakter, die een onderwerp uitgebreid beschrijven.</div>
+                                                </div>
+                                                <div class="py-2">
+                                                    <div class="font-weight-bold">Dashboards</div>
+                                                    <div>Dashboards met grafieken en andere visualisaties die in een oogopslag de stand van zaken weergeven.</div>
+                                                </div>
+                                                <div class="py-2">
+                                                    <div class="font-weight-bold">FAQ&#x27;s</div>
+                                                    <div>Meestal korte antwoorden op veel gestelde vragen.</div>
+                                                </div>
+                                                <div class="py-2">
+                                                    <div class="font-weight-bold">Video&#x27;s</div>
+                                                    <div>Persconferenties, bijvoorbeeld over economische groei, korte nieuwsvideo&#x2019;s en uitlegvideo&#x2019;s.</div>
+                                                </div>
+                                                <div class="py-2">
+                                                    <div class="font-weight-bold">Overig</div>
+                                                    <div>Overige pagina&#x2019;s op de CBS-website.</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        </div>
+                                    </div>
+                                        <div class="form-check pt-lg-2 position-relative">
+                                            <input id="cb[figures]" value="figures"  type="checkbox" name="selectedtypes" class="form-check-input"/>
+                                            <label class="form-check-label" for="cb[figures]">                                           
+                                                Cijfers (42)
+                                            </label>
+                                        </div>
+                                        <div class="form-check pt-lg-2 position-relative">
+                                            <input id="cb[articles]" value="articles"  type="checkbox" name="selectedtypes" class="form-check-input"/>
+                                            <label class="form-check-label" for="cb[articles]">                                           
+                                                Artikelen (14)
+                                            </label>
+                                        </div>
+                                        <div class="form-check pt-lg-2 position-relative">
+                                            <input id="cb[publications]" value="publications"  type="checkbox" name="selectedtypes" class="form-check-input"/>
+                                            <label class="form-check-label" for="cb[publications]">                                           
+                                                Publicaties (37)
+                                            </label>
+                                        </div>
+                                        <div class="form-check pt-lg-2 position-relative">
+                                            <input id="cb[dashboards]" value="dashboards"  type="checkbox" name="selectedtypes" class="form-check-input"/>
+                                            <label class="form-check-label" for="cb[dashboards]">                                           
+                                                Dashboards (2)
+                                            </label>
+                                        </div>
+                                        <div class="form-check pt-lg-2 position-relative">
+                                            <input id="cb[faqs]" value="faqs"  type="checkbox" name="selectedtypes" class="form-check-input"/>
+                                            <label class="form-check-label" for="cb[faqs]">                                           
+                                                FAQ&#x27;s (0)
+                                            </label>
+                                        </div>
+                                        <div class="form-check pt-lg-2 position-relative">
+                                            <input id="cb[videos]" value="videos"  type="checkbox" name="selectedtypes" class="form-check-input"/>
+                                            <label class="form-check-label" for="cb[videos]">                                           
+                                                Video&#x27;s (2)
+                                            </label>
+                                        </div>
+                                        <div class="form-check pt-lg-2 position-relative">
+                                            <input id="cb[other]" value="other"  type="checkbox" name="selectedtypes" class="form-check-input"/>
+                                            <label class="form-check-label" for="cb[other]">                                           
+                                                Overig (11)
+                                            </label>
+                                        </div>
+                                </div>
+                            </div>
+                        <div class="row mt-3 mt-lg-4">
+                            <div class="col">
+                                <span class="filterheader mb-lg-2">Laatst gewijzigd</span>
+                                    <div class="form-check pt-lg-2 position-relative">
+                                        <input id="cb[all-periods]" value="all-periods" checked type="radio" name="selectedperiod" class="form-check-input"/>
+                                        <label class="form-check-label" for="cb[all-periods]" id="cb[all-periods]-label">      
+                                            Alle perioden
+                                        </label>
+                                    </div>
+                                    <div class="form-check pt-lg-2 position-relative">
+                                        <input id="cb[past-day]" value="past-day"  type="radio" name="selectedperiod" class="form-check-input"/>
+                                        <label class="form-check-label" for="cb[past-day]" id="cb[past-day]-label">      
+                                            Gisteren
+                                        </label>
+                                    </div>
+                                    <div class="form-check pt-lg-2 position-relative">
+                                        <input id="cb[past-week]" value="past-week"  type="radio" name="selectedperiod" class="form-check-input"/>
+                                        <label class="form-check-label" for="cb[past-week]" id="cb[past-week]-label">      
+                                            Afgelopen week
+                                        </label>
+                                    </div>
+                                    <div class="form-check pt-lg-2 position-relative">
+                                        <input id="cb[past-month]" value="past-month"  type="radio" name="selectedperiod" class="form-check-input"/>
+                                        <label class="form-check-label" for="cb[past-month]" id="cb[past-month]-label">      
+                                            Afgelopen maand
+                                        </label>
+                                    </div>
+                                    <div class="form-check pt-lg-2 position-relative">
+                                        <input id="cb[past-year]" value="past-year"  type="radio" name="selectedperiod" class="form-check-input"/>
+                                        <label class="form-check-label" for="cb[past-year]" id="cb[past-year]-label">      
+                                            Afgelopen jaar
+                                        </label>
+                                    </div>
+                                    <div class="form-check pt-lg-2 position-relative">
+                                        <input id="cb[exact]" value="exact"  type="radio" name="selectedperiod" class="form-check-input"/>
+                                        <label class="form-check-label" for="cb[exact]" id="cb[exact]-label">      
+                                            Exacte periode
+                                        </label>
+                                    </div>
+                                <div id="exact-period" class="mt-lg-3 collapse hide">
+                                    <div class="form-group datepicker mb-4">
+                                        <label for="startdate" class="control-label">Vanaf</label>
+                                        <input type="date" id="startdate" name="startdate" class="form-control" value=""/>
+                                    </div>
+                                    <div class="form-group datepicker mb-0">
+                                        <label for="enddate" class="control-label">Tot en met</label>
+                                        <input type="date" id="enddate" name="enddate" class="form-control" value=""/>
+                                    </div>
+                                    <div class="field-validation-error d-none mt-2" id="date-error" role="alert">
+                                        De einddatum mag niet voor de startdatum liggen.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row mt-3 mt-lg-4">
+                            <div class="col">
+                                <span class="filterheader mb-lg-2">Sorteren op</span>
+                                <div class="form-check pt-lg-2 position-relative">
+                                    <input id="sort-relevance" value="0" checked type="radio" name="sortorder" class="form-check-input"/>
+                                    <label class="form-check-label" for="sort-relevance">
+                                        Relevantie
+                                    </label>
+                                </div>
+                                <div class="form-check pt-lg-2 position-relative">
+                                    <input id="sort-last-change" value="1"  type="radio" name="sortorder" class="form-check-input"/>
+                                    <label class="form-check-label" for="sort-last-change">
+                                        Laatst gewijzigd
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-none d-lg-block">
+                    <button class="btn btn-primary mt-3" type="submit" value="Filter">Filters toepassen</button>
+                </div>
+                <div class="fake-modal-footer justify-content-between px-3 d-lg-none">
+                    <button type="button" class="btn btn-secondary me-3">Filters wissen</button>
+                    <button type="submit" class="btn btn-primary me-0" value="Filter">Toon resultaten</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+        </div>
+        <div class="col-12 col-lg-9">
+            <div class="d-lg-block d-none pt-lg-3 search-result-info">
+                <strong>108 resultaten</strong> voor arbeidsongevallen
+            </div>
+                
+                <div class="container-searchresults">
+                        <div class="search-results-border-top mt-4"></div>
+
+                        <div class="pagination-count pt-4">
+                            <h2 class="num-results">Pagina 1 van 5</h2>
+                        </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/cijfers/detail/83158NED?q=arbeidsongevallen"><h3 class="d-lg-block">Arbeidsongevallen werknemers; bedrijfstak</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Werknemers met arbeidsongeval, verzuim na arbeidsongeval, letsel
+Bedrijfstakken, hoofdgroepen, secties en subsecties SBI 2008</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2026-04-15T06:30:00&#x2B;02:00">15-4-2026 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Cijfers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/cijfers/detail/84030NED?q=arbeidsongevallen"><h3 class="d-lg-block">Arbeidsongevallen 4 dagen verzuim of meer; werknemers, kenmerken ongeval</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Arbeidsongevallen met minstens vier dagen verzuim van werknemers 
+van 15 tot 75 jaar, oorzaak, soort letsel, verwonding</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2026-01-14T06:30:00&#x2B;01:00">14-1-2026 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Cijfers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/cijfers/detail/84031NED?q=arbeidsongevallen"><h3 class="d-lg-block">Arbeidsongevallen 4 dagen verzuim of meer; werknemers, bedrijfskenmerken</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Arbeidsongevallen met minstens vier dagen verzuim van werknemers
+van 15 tot 75 jaar, bedrijfstakken SBI2008, bedrijfsgrootte</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2026-01-14T06:30:00&#x2B;01:00">14-1-2026 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Cijfers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/cijfers/detail/85568NED?q=arbeidsongevallen"><h3 class="d-lg-block">Arbeidsongevallen werknemers; herkomst en arbeidsduur</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Werknemers met arbeidsongeval, verzuim na arbeidsongeval, letsel
+Herkomst en arbeidsduur</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2026-04-15T06:30:00&#x2B;02:00">15-4-2026 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Cijfers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/cijfers/detail/83052NED?q=arbeidsongevallen"><h3 class="d-lg-block">Arbeidsongevallen werknemers; geslacht en leeftijd</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Werknemers met arbeidsongeval, verzuim na arbeidsongeval, letsel
+geslacht en leeftijd</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2026-04-15T06:30:00&#x2B;02:00">15-4-2026 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Cijfers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/cijfers/detail/84433NED?q=arbeidsongevallen"><h3 class="d-lg-block">Arbeidsongevallen werknemers; beroep</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Arbeidsongevallen werknemers, verzuim na ongeval
+geslacht, leeftijd, lichamelijk en geestelijk letsel </p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2026-04-15T06:30:00&#x2B;02:00">15-4-2026 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Cijfers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/nieuws/2026/03/minder-werknemers-met-een-arbeidsongeval"><h3 class="d-lg-block">Minder werknemers met een arbeidsongeval</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">In 2024 had 2,4 procent van de werknemers een arbeidsongeval, tegen 2,7 procent in 2023. Er zijn vooral minder ongevallen zonder uitval of met minder dan vier dagen afwezigheid (verzuim). In de...</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2026-01-14T06:30:00&#x2B;01:00">14-1-2026 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Artikelen</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/cijfers/detail/83731NED?q=arbeidsongevallen"><h3 class="d-lg-block">Arbeidsongevallen zelfstandig ondernemers; geslacht en leeftijd</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Arbeidsongevallen zelfstandig ondernemers, verzuim na ongeval
+Geslacht, leeftijd</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2025-07-03T06:30:00&#x2B;02:00">3-7-2025 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Cijfers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/cijfers/detail/83732NED?q=arbeidsongevallen"><h3 class="d-lg-block">Arbeidsongevallen zelfstandig ondernemers; type ondernemer</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Arbeidsongevallen zelfstandig ondernemers, verzuim na ongeval
+Type zelfstandig ondernemer</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2025-07-03T06:30:00&#x2B;02:00">3-7-2025 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Cijfers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/maatwerk/2024/34/dodelijke-arbeidsongevallen-in-2005-t-m-2022"><h3 class="d-lg-block">Dodelijke arbeidsongevallen in 2005 t/m 2022</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Dodelijke arbeidsongevallen in 2005 t/m 2022 naar leeftijdscategorie, arbeidsrelatie en ingezetenen.</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2024-08-22T13:30:00&#x2B;02:00">22-8-2024 13:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Cijfers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/maatwerk/2024/41/werknemers-tussen-de-15-en-75-jaar-met-een-arbeidsongeval-in-2021-en-2022"><h3 class="d-lg-block">Werknemers tussen de 15 en 75 jaar met een arbeidsongeval in 2021 en 2022</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Aantallen en percentages arbeidsongevallen voor 2021-2022 gebaseerd op ziekenhuisopnames en doodsoorzakenverklaringen, uitgesplitst naar geboorteland en onder of gelijk aan versus boven 130% van het...</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2024-10-11T14:00:00&#x2B;02:00">11-10-2024 14:00</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Cijfers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/nieuws/2024/20/vaakst-arbeidsongeval-met-verzuim-bij-politie-en-brandweer"><h3 class="d-lg-block">Vaakst arbeidsongeval met verzuim bij politie en brandweer</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">In 2023 kreeg 1,3 procent van alle werknemers een arbeidsongeval dat leidde tot verzuim. Gemiddeld over de jaren 2021 tot en met 2023 kwam dit met 6,3 procent het meest voor bij politie en brandweer.</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2024-05-14T00:00:00&#x2B;02:00">14-5-2024 00:00</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Artikelen</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/visualisaties/dashboard-arbeidsmarkt/werkenden/arbeidsomstandigheden"><h3 class="d-lg-block">Arbeidsomstandigheden</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Enkele uitkomsten uit het onderzoek naar arbeidsomstandigheden: werkdruk, lichamelijk zwaar werk, arbeidsongevallen en duurzame inzetbaarheid.</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2026-07-10T06:30:00&#x2B;02:00">10-7-2026 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Dashboards</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/cijfers/detail/86010NED?q=arbeidsongevallen"><h3 class="d-lg-block">Ziekteverzuim volgens werknemers; beroep</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Ziekteverzuim volgens werknemers
+Werkdruk, zelfstandigheid, slachtofferschap en burn-outklachten   </p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2026-04-15T06:30:00&#x2B;02:00">15-4-2026 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Cijfers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/cijfers/detail/85998NED?q=arbeidsongevallen"><h3 class="d-lg-block">Ziekteverzuim volgens werknemers; geslacht en leeftijd</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Ziekteverzuimpercentage, verzuimduur, verzuimfrequentie, klachten
+Geslacht, leeftijd</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2026-04-15T06:30:00&#x2B;02:00">15-4-2026 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Cijfers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/cijfers/detail/86009NED?q=arbeidsongevallen"><h3 class="d-lg-block">Ziekteverzuim volgens werknemers; bedrijfstak en vestigingsgrootte</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Aandeel verzuimd, verzuimfrequentie, verzuimduur, werkgerelateerd
+Bedrijfstakken, hoofdgroepen, secties SBI 2008</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2026-04-15T06:30:00&#x2B;02:00">15-4-2026 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Cijfers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/cijfers/detail/86011NED?q=arbeidsongevallen"><h3 class="d-lg-block">Ziekteverzuim volgens werknemers; herkomst en onderwijsniveau</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Ziekteverzuimpercentage, verzuimduur, verzuimfrequentie, werkgerelateerd
+Herkomst, onderwijsniveau, arbeidsbelemmering</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2026-04-15T06:30:00&#x2B;02:00">15-4-2026 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Cijfers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/longread/rapportages/2026/nationale-enquete-arbeidsomstandigheden--nea---2025-onderzoeksbeschrijving"><h3 class="d-lg-block">Nationale Enqu&#xEA;te Arbeidsomstandigheden (NEA) 2025 - Onderzoeksbeschrijving</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Onderzoeksbeschrijving van de Nationale Enquête Arbeidsomstandigheden (NEA) 2025 die CBS en TNO onder werknemers in Nederland uitgevoerd hebben (voorheen: methodologische verantwoording). Met...</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2026-04-15T06:30:00&#x2B;02:00">15-4-2026 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Publicaties</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/publicatie/2026/18/de-arbeidsmarkt-in-cijfers-2025"><h3 class="d-lg-block">De arbeidsmarkt in cijfers 2025</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Een breed overzicht van de Nederlandse arbeidsmarkt in 2025. De elfde editie van een jaarlijks verschijnende publicatie, met de meest recente gegevens over beroepsbevolking, werkgelegenheid,...</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2026-04-29T06:30:00&#x2B;02:00">29-4-2026 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Publicaties</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/longread/rapportages/2025/nationale-enquete-arbeidsomstandigheden--nea---2024-onderzoeksbeschrijving"><h3 class="d-lg-block">Nationale Enqu&#xEA;te Arbeidsomstandigheden (NEA) 2024 - Onderzoeksbeschrijving</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Onderzoeksbeschrijving van de Nationale Enquête Arbeidsomstandigheden (NEA) 2024 die CBS en TNO onder werknemers in Nederland uitgevoerd hebben (voorheen: methodologische verantwoording). Met...</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2025-04-15T06:30:00&#x2B;02:00">15-4-2025 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Publicaties</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/over-ons/wij-maken-en-verspreiden-statistieken/publicatiebeleid/verstrekkingen-cbs-nieuwsberichten-aan--overheids--instellingen-2026"><h3 class="d-lg-block">Verstrekkingen CBS-nieuwsberichten aan (overheids)instellingen, 2026</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Verstrekkingen CBS-nieuwsberichten aan departementen, 2025</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2026-03-23T11:27:16&#x2B;01:00">23-3-2026 11:27</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Overig</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/publicatie/2025/18/de-arbeidsmarkt-in-cijfers-2024"><h3 class="d-lg-block">De arbeidsmarkt in cijfers 2024</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Deze publicatie geeft een breed overzicht van de Nederlandse arbeidsmarkt in 2024, aan de hand van de cijfers die het CBS hierover in huis heeft.</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2025-04-29T06:30:00&#x2B;02:00">29-4-2025 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Publicaties</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/visualisaties/dashboard-arbeidsomstandigheden"><h3 class="d-lg-block">Dashboard arbeidsomstandigheden</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">In dit dashboard worden cijfers getoond over de arbeidsomstandigheden van Nederlandse werknemers van 15 tot 75 jaar en zelfstandig ondernemers vanaf 15 jaar.</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2025-02-14T16:37:00&#x2B;01:00">14-2-2025 16:37</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Dashboards</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/cijfers/detail/81358ned?q=arbeidsongevallen"><h3 class="d-lg-block">Buitenlandse zeggenschap bedrijven in Nederland; 2008-2020</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">aantal bedrijven, werkgelegenheid,bedrijfsopbrengsten, bedrijfslasten
+Bedrijfstakken/branches (SBI 2008), land van uiteindelijke zeggenschap</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2025-05-08T02:00:00&#x2B;02:00">8-5-2025 02:00</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Cijfers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                            <div class="col-12 pb-3 pt-4 pt-lg-3 px-0 thumbnail-searchresult">
+        <div class="row">
+            <div class="col-12">
+                <div class="row">
+                    <div class="col-lg-10 order-lg-2">
+                        <a href="https://www.cbs.nl/nl-nl/cijfers/detail/86168NED?q=arbeidsongevallen"><h3 class="d-lg-block">Verzuimduur volgens werknemers; klacht</h3></a>
+                        <p class="mt-3 mb-3 mt-lg-0 d-lg-inline-block">Ziekteverzuim, verzuimduur, verzuimfrequentie, werkgerelateerd
+klachten, werkgerelateerd</p>
+                    </div>
+
+                    <div class="mb-2 col-lg-2 order-lg-1">
+                        <span class="date"><time datetime="2026-04-15T06:30:00&#x2B;02:00">15-4-2026 06:30</time></span>
+                        <span class="date ms-4 ms-lg-0 d-lg-block">Cijfers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+                </div>
+                
+    <div class="row d-none d-lg-block">
+        <div class="offset-lg-2 col-lg-10"><hr class="search-results-border-top mt-0 mb-3" /></div>
+    </div>
+    <nav class="search-navigation row mt-3 mb-0 pt-4 pt-lg-3 mx-0">
+        <h2 class="visually-hidden">Paginanavigatie</h2>
+        <ul class="navresults list-group list-group-horizontal justify-content-center justify-content-lg-end align-content-center pe-0">
+
+            <li><a href="/nl-nl/zoeken?q=arbeidsongevallen&amp;selectedperiod=all-periods&amp;pageindex=1" class="btn btn-outline-dark active me-0 mb-2 py-3 px-3"><span class="visually-hidden">Pagina</span>1</a></li>
+
+
+            <li><a href="/nl-nl/zoeken?q=arbeidsongevallen&selectedperiod=all-periods&pageindex=2" class="btn btn-outline-dark ms-1 me-0 mb-2 py-3 px-3"><span class="visually-hidden">Pagina </span>2</a></li><li><a href="/nl-nl/zoeken?q=arbeidsongevallen&selectedperiod=all-periods&pageindex=3" class="btn btn-outline-dark ms-1 me-0 mb-2 py-3 px-3"><span class="visually-hidden">Pagina </span>3</a></li>
+
+                <li class="d-flex pagination-dots ms-1 mt-2"><span class="py-1 px-2">...</span></li>
+
+            <li><a href="/nl-nl/zoeken?q=arbeidsongevallen&amp;selectedperiod=all-periods&amp;pageindex=5" class="btn btn-outline-dark ms-1 mb-2 me-0 py-3 px-3"><span class="visually-hidden">Pagina</span>5</a></li>
+
+                <li>
+                    <a href="/nl-nl/zoeken?q=arbeidsongevallen&amp;selectedperiod=all-periods&amp;pageindex=2" class="btn btn-outline-dark ms-1 me-0 mb-2 py-3 px-3">
+                        <span class="d-none d-lg-block" aria-hidden="true">Volgende</span>
+                        <span class="visually-hidden">Volgende Pagina</span>
+                        <span class="d-lg-none" aria-hidden="true">&gt;</span>
+                    </a>
+                </li>
+        </ul>
+    </nav>
+
+            
+        </div>
+    </div>
+           
+        </main>
+    </div>
+</div>
+    <footer>
+    <nav class="container">
+        <div class="row multi-rows">
+                    <div class="col-12 col-lg-3">
+                        <h2 class="title">Onze diensten</h2>
+                        <ul>
+                                    <li>
+                                        <a href="https://opendata.cbs.nl/#/CBS/nl/">Cijfers/StatLine</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/onze-diensten/bereken-een-huurverhoging">Bereken huurverhoging</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/onze-diensten/open-data">Open data</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/onze-diensten/maatwerk-en-microdata/microdata-zelf-onderzoek-doen">Microdata</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/onze-diensten/maatwerk-en-microdata/aanvullend-statistisch-onderzoek">Aanvullend statistisch onderzoek</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/dossier/nederland-regionaal/samenwerken-met-decentrale-overheden">Regionale data</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/onze-diensten/overzicht-publicaties">Publicaties</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/onze-diensten/methoden">Methoden</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/onze-diensten/blaise-software">Blaise</a>
+                                    </li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-lg-3">
+                        <h2 class="title">Voor deelnemers enqu&#xEA;tes</h2>
+                        <ul>
+                                    <li>
+                                        <a href="/nl-nl/deelnemers-enquetes/bedrijven">Bedrijven</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/deelnemers-enquetes/centrale-overheid">Centrale overheid</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/deelnemers-enquetes/decentrale-overheden">Decentrale overheden</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/deelnemers-enquetes/personen">Personen</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/over-ons/dit-zijn-wij/onze-organisatie/privacy">Privacy</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/deelnemers-enquetes/beloningen">Beloningen</a>
+                                    </li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-lg-3">
+                        <h2 class="title">Over ons</h2>
+                        <ul>
+                                    <li>
+                                        <a href="/nl-nl/over-ons/contact">Contact</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/over-ons/contact/pers">Pers</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/over-ons/dit-zijn-wij">Dit zijn wij</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/over-ons/onderzoek-en-innovatie">Onderzoek en innovatie</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://werkenbijhetcbs.nl">Werken bij</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/onze-diensten/leren-met-het-cbs">Leren met het CBS</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/reeksen/redactioneel/errata-en-correcties">Correcties</a>
+                                    </li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-lg-3">
+                        <h2 class="title">Over deze site</h2>
+                        <ul>
+                                    <li>
+                                        <a href="/nl-nl/over-ons/website">Website</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/over-ons/website/copyright">Copyright</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/over-ons/website/cookies">Cookies</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/over-ons/website/toegankelijkheid">Toegankelijkheid</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/over-ons/website/kwetsbaarheid-melden">Kwetsbaarheid melden</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/onze-diensten/archief">Archief</a>
+                                    </li>
+                                    <li>
+                                        <a href="/nl-nl/cbs-publicatie-abonnementen">Abonnementen</a>
+                                    </li>
+                        </ul>
+                    </div>
+        </div>
+        <div class="row mt-3 pt-2 justify-content-between">
+            <div id="socials" class="col-12 col-lg-6">
+                <h2 class="visually-hidden">Volg het CBS</h2>
+                <div role="list" class="mb-3">
+                        <a href="https://www.linkedin.com/company/centraal-bureau-voor-de-statistiek" title="LinkedIn" class="social" role="listitem">
+                            <i class="ci ci-linkedin" aria-hidden="true"></i>
+                            <span class="visually-hidden">LinkedIn</span>
+                        </a>
+                        <a href="https://www.facebook.com/statistiekcbs" title="Facebook" class="social" role="listitem">
+                            <i class="ci ci-facebook" aria-hidden="true"></i>
+                            <span class="visually-hidden">Facebook</span>
+                        </a>
+                        <a href="https://www.instagram.com/statistiekcbs/" title="Instagram" class="social" role="listitem">
+                            <i class="ci ci-instagram" aria-hidden="true"></i>
+                            <span class="visually-hidden">Instagram</span>
+                        </a>
+                        <a href="https://www.youtube.com/user/statistiekcbs" title="YouTube" class="social" role="listitem">
+                            <i class="ci ci-youtube" aria-hidden="true"></i>
+                            <span class="visually-hidden">YouTube</span>
+                        </a>
+                        <a href="https://www.cbs.nl/nl-nl/rss-feeds" title="RSS" class="social" role="listitem">
+                            <i class="ci ci-rss" aria-hidden="true"></i>
+                            <span class="visually-hidden">RSS</span>
+                        </a>
+                </div>
+            </div>
+            <div id="sitelinks" class="col-12 col-lg-3 my-3 pt-2 my-lg-0 pt-lg-0">
+                <ul>
+                        <li>
+                            <a href="/nl-nl/publicatieplanning">Publicatieplanning</a>
+                        </li>
+                        <li>
+                            <a href="/nl-nl/over-ons/dit-zijn-wij/onze-organisatie/privacy">Privacy</a>
+                        </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</footer>
+<footer id="finish" class="container py-5">
+    <div class="d-flex">
+        <div id="payoff">Voor wat er <strong>feitelijk</strong> gebeurt</div>
+        <div class="text-end">© CBS 2026</div>
+    </div>
+</footer>
+    <script nonce="r8zHxsq3ipGxDQLbKAeO/xs1DNxWWrd3W5tzCPxqLSU=" src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@17.3.0/dist/lazyload.min.js" integrity="sha256-aso6FuYiAL+sfnyWzf4aJcSP8cmukPUFaTb3ZsmulSY=" crossorigin="anonymous"></script>
+    
+        <script nonce="r8zHxsq3ipGxDQLbKAeO/xs1DNxWWrd3W5tzCPxqLSU=" src="https://www.cbs.nl/content/js/cbs-v5/cbs.min.js"></script>
+    
+    
+    <script nonce="r8zHxsq3ipGxDQLbKAeO/xs1DNxWWrd3W5tzCPxqLSU=" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <button tabindex="0" id="gfb-button">Uw mening</button>
+
+<!-- Mopinion Pastea.se start -->
+<script nonce="r8zHxsq3ipGxDQLbKAeO/xs1DNxWWrd3W5tzCPxqLSU=" type="text/javascript">
+    (function () {
+        var id = "0hKjknX8sDlwkxS2UPuSVYXJsi3fxhR0se9Bmyvr";
+        var js = document.createElement("script");
+        js.setAttribute("type", "text/javascript");
+        js.setAttribute("src", "//deploy.mopinion.com/js/pastease.js");
+        js.async = true; document.getElementsByTagName("head")[0].appendChild(js);
+        var t = setInterval(function () {
+            try {
+                Pastease.load(id);
+                clearInterval(t)
+            } catch (e) { }
+        }, 50)
+    }
+    )();
+    document.getElementById("gfb-button").addEventListener("click", function () {
+        srv.openModal(true, '5bab7930cf3555874c42446bea1d4f653b1a5f76');
+    });
+</script>
+<!-- Mopinion Pastea.se end -->
+</body>
+</html>
